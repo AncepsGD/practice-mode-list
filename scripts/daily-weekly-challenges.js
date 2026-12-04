@@ -17,6 +17,33 @@ const DailyWeeklyChallenges = (() => {
       : null;
   }
 
+  function getVictorCompletion(value) {
+    const match = String(value || "").trim().match(
+      /^(\d{4}-\d{2}-\d{2})(?:[T ](\d{2}):(\d{2})(?::(\d{2})(\.\d{1,3})?)?(Z|[+-]\d{2}:\d{2})?)?$/i
+    );
+    if (!match) return null;
+
+    const dateKey = getDateKey(match[1]);
+    if (!dateKey) return null;
+    if (match[2] === undefined) return { dateKey, timestamp: null };
+
+    const hours = Number(match[2]);
+    const minutes = Number(match[3]);
+    const seconds = Number(match[4] || 0);
+    if (hours > 23 || minutes > 59 || seconds > 59) return null;
+
+    const timeZone = match[6] || "Z";
+    const timestamp = Date.parse(
+      `${dateKey}T${match[2]}:${match[3]}${match[4] ? `:${match[4]}${match[5] || ""}` : ""}${timeZone}`
+    );
+    if (!Number.isFinite(timestamp)) return null;
+
+    return {
+      dateKey: new Date(timestamp).toISOString().slice(0, 10),
+      timestamp,
+    };
+  }
+
   function shiftDate(dateKey, days) {
     const date = new Date(`${dateKey}T00:00:00Z`);
     date.setUTCDate(date.getUTCDate() + days);
@@ -219,7 +246,7 @@ const DailyWeeklyChallenges = (() => {
     });
   }
 
-  function collectEvent(levels, type, startDate, today) {
+  function collectEvent(levels, type, startDate, today, now) {
     const period = getPeriod(type, startDate);
     const level = getChallengeLevel(levels, type, period.startDate, today);
     const players = new Map();
@@ -238,12 +265,14 @@ const DailyWeeklyChallenges = (() => {
 
     (Array.isArray(level.victors) ? level.victors : []).forEach((victor) => {
       if (!isEligibleVictor(victor)) return;
-      const completionDate = getDateKey(victor.date);
+      const completion = getVictorCompletion(victor.date);
+      const completionDate = completion?.dateKey;
       if (!completionDate
         || completionDate < CHALLENGE_START_DATE
         || completionDate > today
         || completionDate < period.startDate
-        || completionDate >= period.endDate) {
+        || completionDate >= period.endDate
+        || (completion.timestamp !== null && completion.timestamp > now.getTime())) {
         return;
       }
 
@@ -299,8 +328,8 @@ const DailyWeeklyChallenges = (() => {
   function getEventSummary(levels, type, startDate, now = new Date()) {
     const today = getDateKey(now.toISOString());
     return today
-      ? collectEvent(levels, type, startDate, today)
-      : collectEvent(levels, type, startDate, CHALLENGE_START_DATE);
+      ? collectEvent(levels, type, startDate, today, now)
+      : collectEvent(levels, type, startDate, CHALLENGE_START_DATE, now);
   }
 
   function getPlayerBonusTotals(levels, now = new Date()) {
@@ -312,8 +341,12 @@ const DailyWeeklyChallenges = (() => {
     (Array.isArray(levels) ? levels : []).forEach((level) => {
       (Array.isArray(level.victors) ? level.victors : []).forEach((victor) => {
         if (!isEligibleVictor(victor)) return;
-        const date = getDateKey(victor.date);
-        if (!date || date < CHALLENGE_START_DATE || date > today) return;
+        const completion = getVictorCompletion(victor.date);
+        const date = completion?.dateKey;
+        if (!date
+          || date < CHALLENGE_START_DATE
+          || date > today
+          || (completion.timestamp !== null && completion.timestamp > now.getTime())) return;
         dailyPeriods.add(date);
         weeklyPeriods.add(getWeekStartDate(date));
       });
@@ -338,7 +371,7 @@ const DailyWeeklyChallenges = (() => {
 
     function applyPeriodBonuses(type, periodStarts) {
       periodStarts.forEach((startDate) => {
-        const event = collectEvent(levels, type, startDate, today);
+        const event = collectEvent(levels, type, startDate, today, now);
         const rewards = REWARDS[type];
         event.participants.forEach((player) => {
           addBonus(player.name, type, "completion", rewards.completion);

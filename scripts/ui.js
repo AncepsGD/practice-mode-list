@@ -2423,7 +2423,7 @@ function renderDailyWeeklyChallenges() {
   if (rules && challenges.length) {
     const dailyRewards = challenges.find((challenge) => challenge.type === 'daily').rewards;
     const weeklyRewards = challenges.find((challenge) => challenge.type === 'weekly').rewards;
-    rules.textContent = `Daily and weekly awards stack. Ties share record awards. Victor dates are read as UTC calendar days; exact times are not used. Scoring starts ${DailyWeeklyChallenges.getChallengeStartDate()}.`;
+    rules.textContent = `Daily and weekly awards stack. Ties share record awards. Victor timestamps are evaluated in UTC; date-only entries remain supported. Scoring starts ${DailyWeeklyChallenges.getChallengeStartDate()}.`;
   }
 
   if (!challengeRefreshTimer) {
