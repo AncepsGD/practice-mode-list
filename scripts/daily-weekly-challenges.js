@@ -1,8 +1,8 @@
 const DailyWeeklyChallenges = (() => {
   const CHALLENGE_START_DATE = "2026-12-02";
   const REWARDS = Object.freeze({
-    daily: Object.freeze({ completion: 50, fastestTime: 100, lowestAttempts: 100 }),
-    weekly: Object.freeze({ completion: 100, fastestTime: 250, lowestAttempts: 250 }),
+    daily: Object.freeze({ completion: 40, fastestTime: 80, lowestAttempts: 80 }),
+    weekly: Object.freeze({ completion: 80, fastestTime: 200, lowestAttempts: 200 }),
   });
   const DAILY_MINIMUM_WEIGHT = 0.25;
   const ACTIVE_ASSIGNMENTS_STORAGE_KEY = "pml_active_challenge_assignments";
@@ -392,10 +392,144 @@ const DailyWeeklyChallenges = (() => {
     return totals;
   }
 
+  function getLevelVictorChallengeBonuses(levels, level, now = new Date()) {
+    const breakdowns = new Map();
+    const victors = Array.isArray(level?.victors) ? level.victors : [];
+    victors.forEach((victor) => {
+      breakdowns.set(victor, {
+        daily: { completion: 0, fastestTime: 0, lowestAttempts: 0 },
+        weekly: { completion: 0, fastestTime: 0, lowestAttempts: 0 },
+        totalPoints: 0,
+      });
+    });
+
+    const today = getDateKey(now.toISOString());
+    if (!today || today < CHALLENGE_START_DATE || !level) return breakdowns;
+    const getLevelKey = (candidate) => {
+      const id = String(candidate?.id ?? "").trim();
+      return id
+        ? `id:${id}`
+        : `name:${String(candidate?.name || "").trim().toLowerCase()}`;
+    };
+    const levelKey = getLevelKey(level);
+    const periodStarts = { daily: new Set(), weekly: new Set() };
+
+    victors.forEach((victor) => {
+      if (!isEligibleVictor(victor)) return;
+      const completion = getVictorCompletion(victor.date);
+      const date = completion?.dateKey;
+      if (!date
+        || date < CHALLENGE_START_DATE
+        || date > today
+        || (completion.timestamp !== null && completion.timestamp > now.getTime())) return;
+      periodStarts.daily.add(date);
+      periodStarts.weekly.add(getWeekStartDate(date));
+    });
+
+    function addBonus(victor, type, category, points) {
+      const breakdown = breakdowns.get(victor);
+      if (!breakdown) return;
+      breakdown[type][category] += points;
+      breakdown.totalPoints += points;
+    }
+
+    ["daily", "weekly"].forEach((type) => {
+      periodStarts[type].forEach((startDate) => {
+        const challengeLevel = getChallengeLevel(levels, type, startDate, today);
+        if (!challengeLevel || getLevelKey(challengeLevel) !== levelKey) return;
+        const period = getPeriod(type, startDate);
+        const recordsByPlayer = new Map();
+
+        (Array.isArray(challengeLevel.victors) ? challengeLevel.victors : []).forEach((victor, index) => {
+          if (!isEligibleVictor(victor)) return;
+          const completion = getVictorCompletion(victor.date);
+          const date = completion?.dateKey;
+          if (!date
+            || date < period.startDate
+            || date >= period.endDate
+            || date < CHALLENGE_START_DATE
+            || date > today
+            || (completion.timestamp !== null && completion.timestamp > now.getTime())) return;
+
+          const playerKey = String(victor.name || "").trim().toLowerCase();
+          if (!recordsByPlayer.has(playerKey)) recordsByPlayer.set(playerKey, []);
+          recordsByPlayer.get(playerKey).push({
+            victor,
+            index,
+            sortTime: completion.timestamp ?? Date.parse(`${date}T00:00:00Z`),
+            seconds: Number(victor.seconds),
+            attempts: Number(victor.attempts),
+          });
+        });
+
+        const playerRecords = [...recordsByPlayer.values()].map((records) => {
+          records.sort((a, b) => a.sortTime - b.sortTime || a.index - b.index);
+          const times = records
+            .map((record) => record.seconds)
+            .filter((seconds) => Number.isFinite(seconds) && seconds > 0);
+          const attempts = records
+            .map((record) => record.attempts)
+            .filter((value) => Number.isFinite(value) && value > 0);
+          return {
+            records,
+            bestTime: times.length ? Math.min(...times) : null,
+            fewestAttempts: attempts.length ? Math.min(...attempts) : null,
+          };
+        });
+
+        const fastestTime = playerRecords
+          .map((player) => player.bestTime)
+          .filter((seconds) => Number.isFinite(seconds) && seconds > 0)
+          .reduce((best, seconds) => best === null || seconds < best ? seconds : best, null);
+        const fewestAttempts = playerRecords
+          .map((player) => player.fewestAttempts)
+          .filter((attempts) => Number.isFinite(attempts) && attempts > 0)
+          .reduce((best, attempts) => best === null || attempts < best ? attempts : best, null);
+        const rewards = REWARDS[type];
+
+        playerRecords.forEach((player) => {
+          const firstRecord = player.records[0];
+          addBonus(firstRecord.victor, type, "completion", rewards.completion);
+
+          if (fastestTime !== null && player.bestTime === fastestTime) {
+            const winningRecord = player.records.find((record) => record.seconds === player.bestTime);
+            addBonus(winningRecord.victor, type, "fastestTime", rewards.fastestTime);
+          }
+          if (fewestAttempts !== null && player.fewestAttempts === fewestAttempts) {
+            const winningRecord = player.records.find((record) => record.attempts === player.fewestAttempts);
+            addBonus(winningRecord.victor, type, "lowestAttempts", rewards.lowestAttempts);
+          }
+        });
+      });
+    });
+
+    return breakdowns;
+  }
+
+  function getNextScoringRefreshAt(levels, now = new Date()) {
+    const nowTimestamp = now.getTime();
+    const today = getDateKey(now.toISOString());
+    if (!today) return nowTimestamp;
+
+    let nextRefreshAt = Date.parse(`${shiftDate(today, 1)}T00:00:00Z`);
+    (Array.isArray(levels) ? levels : []).forEach((level) => {
+      (Array.isArray(level.victors) ? level.victors : []).forEach((victor) => {
+        if (!isEligibleVictor(victor)) return;
+        const completion = getVictorCompletion(victor.date);
+        if (completion?.timestamp > nowTimestamp && completion.timestamp < nextRefreshAt) {
+          nextRefreshAt = completion.timestamp;
+        }
+      });
+    });
+    return nextRefreshAt;
+  }
+
   return {
     getCurrentChallenges,
     getEventSummary,
     getPlayerBonusTotals,
+    getLevelVictorChallengeBonuses,
+    getNextScoringRefreshAt,
     getChallengeStartDate: () => CHALLENGE_START_DATE,
   };
 })();

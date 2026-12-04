@@ -1244,6 +1244,7 @@ function getLevelDetailsMarkup(level) {
   }
 
   const victorPointAwards = buildVictorPointAwards([level], levels);
+  const challengeAwards = DailyWeeklyChallenges.getLevelVictorChallengeBonuses(levels, level);
   return `
     <table class="victors-table">
       <thead>
@@ -1260,7 +1261,15 @@ function getLevelDetailsMarkup(level) {
       <tbody>
         ${level._sortedVictors.map((victor, index) => {
           const award = getVictorPointAward(victorPointAwards, level, victor);
-          const pointsDisplay = `<span class="award-total" tabindex="0" aria-label="${award.points.toFixed(1)} points; focus or hover for score breakdown" title="${escapeHTML(getScoreBreakdownTooltip(award))}">${award.points.toFixed(1)}</span>`;
+          const challengeBonus = challengeAwards.get(victor);
+          const challengePoints = Number(challengeBonus?.totalPoints) || 0;
+          const challengeLabel = challengePoints > 0
+            ? `<small class="challenge-points-note" title="${escapeHTML(getChallengeBonusTooltip(challengeBonus))}">+${challengePoints.toFixed(1)} D/W</small>`
+            : '';
+          const accessiblePoints = challengePoints > 0
+            ? `${(award.points + challengePoints).toFixed(1)} total points, including ${challengePoints.toFixed(1)} daily/weekly challenge points`
+            : `${award.points.toFixed(1)} points`;
+          const pointsDisplay = `<span class="award-total" tabindex="0" aria-label="${accessiblePoints}; focus or hover for score breakdown" title="${escapeHTML(getScoreBreakdownTooltip(award, challengeBonus))}">${award.points.toFixed(1)}</span>${challengeLabel}`;
           return `
             <tr>
               <td>${index + 1}</td>
@@ -1842,7 +1851,7 @@ function toggleExpand(id) {
   button.setAttribute('aria-expanded', String(isOpen));
 }
 
-function getScoreBreakdownTooltip(entry) {
+function getScoreBreakdownTooltip(entry, challengeBonus = null) {
   const lines = [
     `Base level points: ${Number(entry.basePoints ?? entry.points ?? 0).toFixed(1)}`,
     `Performance — time: +${Number(entry.timePerformancePoints || 0).toFixed(1)}, attempts: +${Number(entry.attemptsPerformancePoints || 0).toFixed(1)}`,
@@ -1866,7 +1875,11 @@ function getScoreBreakdownTooltip(entry) {
   if (Number(entry.timelineMultiplier) > 1) {
     lines.push(`Timeline top-1-at-clear multiplier: ${Number(entry.timelineMultiplier).toFixed(1)}x`);
   }
-  lines.push(`Total: ${Number(entry.earnedPoints ?? entry.points ?? 0).toFixed(1)}`);
+  if (Number(challengeBonus?.totalPoints) > 0) {
+    lines.push(...getChallengeBonusTooltip(challengeBonus).split('\n'));
+  }
+  const earnedPoints = Number(entry.earnedPoints ?? entry.points ?? 0);
+  lines.push(`Total: ${(earnedPoints + (Number(challengeBonus?.totalPoints) || 0)).toFixed(1)}`);
   return lines.join('\n');
 }
 
@@ -2282,7 +2295,7 @@ function formatChallengeCountdown(endDate, now) {
   const remaining = [days && `${days}d`, hours && `${hours}h`, minutes && `${minutes}m`, `${seconds}s`]
     .filter(Boolean)
     .join(' ');
-  return `Resets in ${remaining} UTC`;
+  return `Resets in ${remaining}`;
 }
 
 function updateChallengeCountdowns() {

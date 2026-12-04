@@ -467,6 +467,7 @@ function getVictorPointAward(awards, level, victor) {
 function buildLeaderboard(
     lvls,
     timelineLevels = typeof window !== "undefined" ? window.timelineLevels : [],
+    now = new Date(),
 ) {
     const map = {};
     const levelOrder = new Map(
@@ -479,7 +480,7 @@ function buildLeaderboard(
         return (b.points || 0) - (a.points || 0);
     });
     const variantPointAwards = buildVictorPointAwards(orderedLevels, lvls, timelineLevels);
-    const challengeBonusTotals = DailyWeeklyChallenges.getPlayerBonusTotals(lvls);
+    const challengeBonusTotals = DailyWeeklyChallenges.getPlayerBonusTotals(lvls, now);
 
     orderedLevels.forEach((lvl) => {
         const players = (lvl.victors || []).filter(isEligibleVictor);

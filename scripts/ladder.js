@@ -327,6 +327,7 @@ function App() {
   );
   const [showAllSortedLevels, setShowAllSortedLevels] = useState(false);
   const [showAllRatioExposure, setShowAllRatioExposure] = useState(false);
+  const [scoringClock, setScoringClock] = useState(() => new Date());
 
   useEffect(() => {
     try {
@@ -357,6 +358,16 @@ function App() {
         setStatus("error");
       });
   }, []);
+
+  useEffect(() => {
+    if (!verifiedLevels.length) return undefined;
+    const refreshAt = DailyWeeklyChallenges.getNextScoringRefreshAt(verifiedLevels, scoringClock);
+    const timeout = window.setTimeout(
+      () => setScoringClock(new Date()),
+      Math.max(0, refreshAt - scoringClock.getTime()) + 25,
+    );
+    return () => window.clearTimeout(timeout);
+  }, [verifiedLevels, scoringClock]);
 
   const processedVerified = useMemo(
     () => ladderSources ? processRawData(ladderSources.verified) : [],
@@ -414,12 +425,16 @@ function App() {
 
   const leaderboard = useMemo(() => {
     const fullList = buildFullListLeaderboardEntry(levels);
-    const players = PackUtils.applyBonuses(buildLeaderboard(verifiedLevels), packCatalog, verifiedLevels);
+    const players = PackUtils.applyBonuses(
+      buildLeaderboard(verifiedLevels, undefined, scoringClock),
+      packCatalog,
+      verifiedLevels,
+    );
     const scoredFullList = fullList
       ? PackUtils.applyBonuses([fullList], packCatalog, levels)[0]
       : null;
     return scoredFullList ? [scoredFullList, ...players] : players;
-  }, [levels, verifiedLevels, packCatalog]);
+  }, [levels, verifiedLevels, packCatalog, scoringClock]);
 
   const rankedPlayers = useMemo(
     () => leaderboard.filter(player => player.isFullList !== true),
