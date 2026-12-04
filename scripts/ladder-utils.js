@@ -8,6 +8,33 @@ const LEVEL_METRIC_SCHEMA = Object.freeze({
   iaPerSecond: Object.freeze({ unit: "input activity/second", minimum: 0, maximum: 10000 }),
 });
 
+const LADDER_TAG_KEYS = Object.freeze([
+  "counters",
+  "snaps",
+  "alignments",
+  "bossfight",
+  "swifts",
+  "tpsswitches",
+  "spam",
+  "timings",
+  "flow",
+  "memory",
+  "chokepoints",
+]);
+
+function normalizeLadderTags(tags) {
+  if (!Array.isArray(tags)) return [];
+  const normalizedTags = new Set(tags.map(tag => (
+    String(tag ?? "").trim().toLowerCase().replace(/[\s_-]+/g, "")
+  )));
+  return LADDER_TAG_KEYS.filter(tag => normalizedTags.has(tag));
+}
+
+function getLadderTagFeatures(level) {
+  const tags = new Set(normalizeLadderTags(level?.tags));
+  return LADDER_TAG_KEYS.map(tag => tags.has(tag) ? 1 : 0);
+}
+
 function parseLevelMetric(value, schema) {
   const numericValue = schema.unit === "seconds"
     ? (parseTimeToSeconds(value) ?? Number(value))
@@ -207,6 +234,7 @@ function getCalibrationProfile(calibrationLevels) {
       tps: Number(level?.tps),
       iaPerSecond: Number(level?.iaPerSecond),
       tier: String(level?.tier || "").trim().toLowerCase(),
+      tags: new Set(normalizeLadderTags(level?.tags)),
       victorCount: Array.isArray(level?.victors)
         ? level.victors.length
         : Number(level?.victorCount),
@@ -258,6 +286,7 @@ function getNearestCalibrationNeighbors(level, calibrationLevels, excludedField 
   const targetVictorCount = Array.isArray(level?.victors)
     ? level.victors.length
     : Number(level?.victorCount);
+  const targetTags = new Set(normalizeLadderTags(level?.tags));
   const neighbors = [];
 
   for (const candidate of profile.candidates) {
@@ -282,6 +311,15 @@ function getNearestCalibrationNeighbors(level, calibrationLevels, excludedField 
 
     if (candidate.level.is2Player !== level.is2Player) distance += 0.45;
     if (candidate.tier !== targetTier) distance += 0.08;
+    if (targetTags.size || candidate.tags.size) {
+      let sharedTagCount = 0;
+      targetTags.forEach(tag => {
+        if (candidate.tags.has(tag)) sharedTagCount++;
+      });
+      const unionSize = targetTags.size + candidate.tags.size - sharedTagCount;
+      distance += (1 - sharedTagCount / unionSize) * 0.35;
+      comparableSignals++;
+    }
     if (Number.isFinite(targetVictorCount) && Number.isFinite(candidate.victorCount)) {
       distance += Math.abs(Math.log((1 + targetVictorCount) / (1 + candidate.victorCount))) * 0.2;
       comparableSignals++;
@@ -684,6 +722,7 @@ function processRawData(data, options = {}) {
         },
         tier: item.tier || item.tierName || "",
         ratio: typeof item.ratio === "string" ? item.ratio.trim() : "",
+        tags: normalizeLadderTags(item.tags),
         creators: item.creators || item.creator || item.author || "",
         showcaseVideo: item.showcaseVideo || item.showcaseVideoUrl || item.video || "",
         submissions: Array.isArray(item.submissions)
@@ -945,6 +984,7 @@ function buildTimeModelFeatures(level) {
     avgVictorAttempts: getRobustAttemptBaseline(victorAttempts),
     hasWrTime: level.wrTime ? 1 : 0,
     hasWrAttempts: level.wrAttempts ? 1 : 0,
+    tagFeatures: getLadderTagFeatures(level),
   };
 }
 
@@ -958,6 +998,7 @@ function timeModelVector(features) {
     features.avgVictorAttempts || 0,
     features.hasWrTime,
     features.hasWrAttempts,
+    ...features.tagFeatures,
   ];
 }
 
@@ -986,6 +1027,7 @@ function buildAttemptModelFeatures(level) {
     Number.isFinite(length) && length > 0 ? 1 : 0,
     level.is2Player === true ? 1 : 0,
     Math.log1p(Math.max(0, victorCount)),
+    ...getLadderTagFeatures(level),
   ];
 }
 
@@ -1119,9 +1161,10 @@ function buildGlobalTimeModel(levels) {
   const totalWeight = rows.reduce((sum, row) => sum + row.weight, 0);
   const meanTime = rows.reduce((sum, row) => sum + row.weight * Math.log(Math.max(row.y, 1e-6)), 0)
     / Math.max(totalWeight, 1e-6);
+  const featureCount = timeModelVector(buildTimeModelFeatures(levels[0] || {})).length;
   return {
-    weights: [Math.exp(meanTime), 0, 0, 0, 0, 0, 0, 0],
-    featureCount: timeModelVector(buildTimeModelFeatures(levels[0] || {})).length,
+    weights: [Math.exp(meanTime), ...Array(featureCount - 1).fill(0)],
+    featureCount,
     scaler: null,
   };
 }
@@ -1461,6 +1504,8 @@ function calculateSkillComponentsUncached(levels, playerName) {
     endurance: [],
     coordination: [],
   };
+  const tagTimeRatios = Object.fromEntries(LADDER_TAG_KEYS.map(tag => [tag, []]));
+  const tagAttemptRatios = Object.fromEntries(LADDER_TAG_KEYS.map(tag => [tag, []]));
   const gamemodeRatios = Object.fromEntries(
     Object.keys(GAMEMODE_RATIO_NAMES).map(mode => [mode, []])
   );
@@ -1654,6 +1699,12 @@ function calculateSkillComponentsUncached(levels, playerName) {
       attemptRatios.push(attemptRatioLog);
       attemptWeights.push(confidenceWeight);
     }
+    normalizeLadderTags(lvl.tags).forEach(tag => {
+      tagTimeRatios[tag].push({ ratio: timeRatio, weight: confidenceWeight });
+      if (attemptBaseline && attemptBaseline > 0 && playerEntry.attempts !== null && playerEntry.attempts > 0) {
+        tagAttemptRatios[tag].push({ ratio: attemptRatio, weight: confidenceWeight });
+      }
+    });
   });
 
   const summarizeRatios = (items) => {
@@ -1695,6 +1746,14 @@ function calculateSkillComponentsUncached(levels, playerName) {
   const highTpsScore = summarizeRatios(specializedRatios.highTps);
   const enduranceScore = summarizeRatios(specializedRatios.endurance);
   const coordinationScore = summarizeRatios(specializedRatios.coordination);
+  const tagTimeSkills = Object.fromEntries(LADDER_TAG_KEYS.map(tag => [
+    tag,
+    tagTimeRatios[tag].length ? summarizeRatios(tagTimeRatios[tag]) : null,
+  ]));
+  const tagAttemptSkills = Object.fromEntries(LADDER_TAG_KEYS.map(tag => [
+    tag,
+    tagAttemptRatios[tag].length ? summarizeRatios(tagAttemptRatios[tag]) : null,
+  ]));
   const gamemodes = Object.fromEntries(
     Object.entries(gamemodeRatios).map(([mode, samples]) => [
       mode,
@@ -1735,6 +1794,8 @@ function calculateSkillComponentsUncached(levels, playerName) {
     highTps: highTpsScore,
     endurance: enduranceScore,
     coordination: coordinationScore,
+    tagTimeSkills,
+    tagAttemptSkills,
     consistency: attemptsScore,
     gamemodes,
     speedModes,
@@ -2003,6 +2064,13 @@ function getObservedTimeSkillModifier(components) {
   return 1;
 }
 
+function getLevelTagSkillMultiplier(level, components, skillKey) {
+  const skills = normalizeLadderTags(level?.tags)
+    .map(tag => Number(components?.[skillKey]?.[tag]))
+    .filter(skill => Number.isFinite(skill) && skill > 0);
+  return skills.length ? geometricMean(skills) : null;
+}
+
 function getLevelSkillModifiers(level, components) {
   const dimensionSkillValues = [];
   const skillFitValues = [];
@@ -2015,6 +2083,8 @@ function getLevelSkillModifiers(level, components) {
   if (Number(level.tps) > 0 && components?.highTps) dimensionSkillValues.push(components.highTps);
   if (Number(level.length) > 0 && components?.endurance) dimensionSkillValues.push(components.endurance);
   if (level.is2Player === true && components?.coordination) dimensionSkillValues.push(components.coordination);
+  const tagTimeSkill = getLevelTagSkillMultiplier(level, components, "tagTimeSkills");
+  if (tagTimeSkill !== null) dimensionSkillValues.push(tagTimeSkill);
   dimensionSkillValues.forEach(skill => addSkillFit(1 / skill));
   const dimensionSkillModifier = dimensionSkillValues.length
     ? geometricMean(dimensionSkillValues)
@@ -2186,8 +2256,9 @@ function estimateLevelOutcome(level, components, avgTimePerPoint, avgAttemptsPer
   })();
 
   const expectedAttempts = (() => {
+    const tagAttemptSkill = getLevelTagSkillMultiplier(level, components, "tagAttemptSkills") ?? 1;
     const baselineAttempts = baseAttempts && baseAttempts > 0
-      ? baseAttempts * (components && components.attempts ? components.attempts : 1) * famMod
+      ? baseAttempts * (components && components.attempts ? components.attempts : 1) * tagAttemptSkill * famMod
       : null;
     const mergedModelAttempts = modelPredictedAttempts !== null && baselineAttempts !== null
       ? blendPositiveEstimates(modelPredictedAttempts, baselineAttempts, 0.7)
@@ -2208,7 +2279,12 @@ function getTimeScore(playerSeconds, bestSeconds) {
   return Math.min(bestSeconds / playerSeconds, 1);
 }
 
-function projectedMultiplierFor(level, expectedSeconds, expectedAttempts, playerName) {
+function projectedMultiplierFor(
+  level,
+  expectedSeconds,
+  expectedAttempts,
+  playerName,
+) {
   const syntheticPlayer = {
     name: String(playerName || "projected-player").trim() || "projected-player",
     seconds: Number.isFinite(expectedSeconds) && expectedSeconds > 0 ? expectedSeconds : null,
@@ -2226,8 +2302,10 @@ function projectedMultiplierFor(level, expectedSeconds, expectedAttempts, player
     }));
   const candidateName = syntheticPlayer.name.toLowerCase();
   const hasOtherVictor = validEntries.some(victor => victor.name.toLowerCase() !== candidateName);
-  const firstVictorBonus = validEntries.length === 0
+  const completedPlayerNames = new Set(validEntries.map(victor => victor.name.toLowerCase()));
+  const firstVictorBonus = !completedPlayerNames.has(candidateName)
     ? (typeof FIRST_VICTOR_BONUS !== "undefined" ? FIRST_VICTOR_BONUS : 0.1)
+      * VariantUtils.getRepeatMultiplier(completedPlayerNames.size)
     : 0;
 
   const sortedValidEntries = sortVictorsByDate(validEntries);
@@ -2425,7 +2503,12 @@ function buildRecommendations(levels, player, avgTimePerPoint, avgAttemptsPerPoi
       }
 
       const expectedHours = expectedSeconds / 3600;
-      const projectedMult = projectedMultiplierFor(lvl, expectedSeconds, expectedAttempts, player.name);
+      const projectedMult = projectedMultiplierFor(
+        lvl,
+        expectedSeconds,
+        expectedAttempts,
+        player.name,
+      );
       const currentPoints = isRebeat ? currentCompletion.points : 0;
       const repeatMultiplier = isRebeat
         ? VariantUtils.getNextRepeatMultiplier(player, lvl.name)

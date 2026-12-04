@@ -13,7 +13,7 @@
   <link rel="manifest" href="/public/site.webmanifest?v=20261104" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
     crossorigin="anonymous" referrerpolicy="no-referrer" />
-  <link rel="stylesheet" href="styles/styles.css?v=20261124-17" />
+  <link rel="stylesheet" href="styles/styles.css?v=20261203-10" />
 </head>
 
 <body>
@@ -36,6 +36,9 @@
         </button>
         <button class="nav-btn" onclick="showPage('verifications', this)">
           <span class="nav-icon"><i class="fa-solid fa-circle-check"></i></span><span class="nav-label">Unverified</span>
+        </button>
+        <button class="nav-btn" onclick="showPage('challenges', this)">
+          <span class="nav-icon"><i class="fa-solid fa-calendar-day"></i></span><span class="nav-label">Challenges</span>
         </button>
         <button class="nav-btn" onclick="showPage('todo', this)">
           <span class="nav-icon"><i class="fa-solid fa-list-check"></i></span><span class="nav-label">To-Do</span>
@@ -144,6 +147,13 @@
       </table>
     </div>
 
+    <div id="page-challenges" class="page">
+      <div class="challenge-page-header">
+        <h2>Daily &amp; Weekly Challenges</h2>
+      </div>
+      <div id="challenges-container" class="challenges-grid" aria-live="polite"></div>
+    </div>
+
     <div id="page-packs" class="page">
       <div class="section-header">
         <div class="line"></div>
@@ -151,7 +161,7 @@
       <div class="packs-header">
         <div>
           <h2>Packs</h2>
-          <p class="packs-subtitle">Earn 1–10 bonus points per completed level, based on its list points, plus 50 bonus points for completing the entire pack.</p>
+          <p class="packs-subtitle">Earn 1–10 bonus points per completed level, based on its list points. Completing a pack brings its base total reward to 150–200 points, based on the pack's average difficulty.</p>
         </div>
         <div class="packs-player-control">
           <label class="leaderboard-label" for="packs-player-select">View progress for</label>
@@ -465,14 +475,15 @@
 
   <script src="scripts/format.js?v=20261124-1"></script>
   <script src="scripts/variant-utils.js?v=20261123-6"></script>
-  <script src="scripts/leaderboard-utils.js?v=20261123-9"></script>
+  <script src="scripts/leaderboard-utils.js?v=20261202-1"></script>
+  <script src="scripts/daily-weekly-challenges.js?v=20261203-2"></script>
   <script src="scripts/ladder-rank-utils.js?v=20261123-5"></script>
   <script src="scripts/packs.js"></script>
   <script src="scripts/pack-utils.js?v=20261123-6"></script>
-  <script src="scripts/data.js?v=20261124-4"></script>
+  <script src="scripts/data.js?v=20261202-1"></script>
   <script src="scripts/editor-state-utils.js"></script>
   <script src="scripts/video-player.js"></script>
-  <script src="scripts/ui.js?v=20261124-29"></script>
+  <script src="scripts/ui.js?v=20261203-3"></script>
   <script src="scripts/app-init.js?v=20261124-1"></script>
 </body>
 

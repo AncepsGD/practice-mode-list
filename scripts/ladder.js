@@ -2,6 +2,19 @@ const { useMemo, useState, useEffect } = React;
 const MIN_UNVERIFIED_ROUTE_HOURS = 8 / 60;
 const UNVERIFIED_BASELINE_LEVEL = "Aeternus";
 const LADDER_STATE_STORAGE_KEY = "pml_ladder_state";
+const LADDER_TAG_SKILL_LABELS = Object.freeze({
+  counters: "Counters",
+  snaps: "Snaps",
+  alignments: "Alignments",
+  bossfight: "Bossfight",
+  swifts: "Swifts",
+  tpsswitches: "TPS Switches",
+  spam: "Spam",
+  timings: "Timings",
+  flow: "Flow",
+  memory: "Memory",
+  chokepoints: "Chokepoints",
+});
 const ROUTE_SORT_ORDERS = new Set([
   "efficiency",
   "time",
@@ -9,6 +22,7 @@ const ROUTE_SORT_ORDERS = new Set([
   "skill",
   "attempts",
   "safest",
+  "balanced",
   "hardest",
   "established",
 ]);
@@ -97,6 +111,49 @@ function getSafestRouteValue(recommendation) {
   return points / Math.max(hours, 0.001);
 }
 
+function normalizeRouteMetric(recommendations, getValue) {
+  const values = recommendations.map(getValue);
+  let min = Infinity;
+  let max = -Infinity;
+  for (const value of values) {
+    if (!Number.isFinite(value)) continue;
+    min = Math.min(min, value);
+    max = Math.max(max, value);
+  }
+  if (!Number.isFinite(min) || !Number.isFinite(max)) return () => 0;
+  if (max === min) return () => 1;
+  return value => Number.isFinite(value) ? (value - min) / (max - min) : 0;
+}
+
+function attachBalancedRouteScores(recommendations) {
+  const safestNormalizer = normalizeRouteMetric(recommendations, getSafestRouteValue);
+  const skillNormalizer = normalizeRouteMetric(
+    recommendations,
+    recommendation => Number(recommendation.skillFit) || 0,
+  );
+  const victorNormalizer = normalizeRouteMetric(
+    recommendations,
+    recommendation => Number(recommendation.victorCount) || 0,
+  );
+  const confidenceNormalizer = normalizeRouteMetric(
+    recommendations,
+    recommendation => Number(recommendation.wrConfidence) || 0,
+  );
+
+  return recommendations.map(recommendation => {
+    const safestScore = safestNormalizer(getSafestRouteValue(recommendation));
+    const skillScore = skillNormalizer(Number(recommendation.skillFit) || 0);
+    const establishedScore = (
+      victorNormalizer(Number(recommendation.victorCount) || 0)
+      + confidenceNormalizer(Number(recommendation.wrConfidence) || 0)
+    ) / 2;
+    return {
+      ...recommendation,
+      balancedRouteScore: (safestScore + skillScore + establishedScore) / 3,
+    };
+  });
+}
+
 function compareRouteRecommendations(a, b, sortOrder, ascending) {
   const comparePrimary = (aValue, bValue) => compareRouteValues(aValue, bValue, ascending);
   const comparePoints = () => compareRouteValues(a.projectedPoints, b.projectedPoints, false);
@@ -118,6 +175,9 @@ function compareRouteRecommendations(a, b, sortOrder, ascending) {
   if (sortOrder === "safest") {
     return comparePrimary(getSafestRouteValue(a), getSafestRouteValue(b)) || compareValue() || compareName();
   }
+  if (sortOrder === "balanced") {
+    return comparePrimary(a.balancedRouteScore, b.balancedRouteScore) || compareValue() || compareName();
+  }
   if (sortOrder === "hardest") {
     return comparePrimary(a.effectiveBasePoints ?? a.basePoints ?? a.points, b.effectiveBasePoints ?? b.basePoints ?? b.points)
       || compareRouteValues(a.rank, b.rank, true)
@@ -136,11 +196,15 @@ function buildSortedRoute(recommendations, sortOrder, ascending, pointsNeeded, l
   const sortRecommendations = (a, b) => compareRouteRecommendations(a, b, sortOrder, ascending);
   const lockedIds = new Set(lockedLevelIds.map(id => String(id).trim().toLowerCase()));
   const removedIds = new Set(removedLevelIds.map(id => String(id).trim().toLowerCase()));
-  const orderedRecommendations = [...recommendations]
+  let orderedRecommendations = [...recommendations]
     .filter(rec => {
       const id = String(rec.id || rec.level).trim().toLowerCase();
       return lockedIds.has(id) || !removedIds.has(id);
-    })
+    });
+  if (sortOrder === "balanced") {
+    orderedRecommendations = attachBalancedRouteScores(orderedRecommendations);
+  }
+  orderedRecommendations = orderedRecommendations
     .sort((a, b) => {
       const aLocked = lockedIds.has(String(a.id || a.level).trim().toLowerCase());
       const bLocked = lockedIds.has(String(b.id || b.level).trim().toLowerCase());
@@ -504,6 +568,8 @@ function App() {
       highTps: 1,
       endurance: 1,
       coordination: 1,
+      tagTimeSkills: {},
+      tagAttemptSkills: {},
       consistency: 1,
       gamemodes: {},
       speedModes: {},
@@ -526,6 +592,8 @@ function App() {
     ["Time", skillComponents.speed, true],
     ["Attempts", skillComponents.attempts, true],
     ["Endurance", skillComponents.endurance],
+    ...Object.entries(LADDER_TAG_SKILL_LABELS)
+      .map(([tag, label]) => [label, skillComponents.tagTimeSkills?.[tag] ?? 1]),
     ...Object.entries(skillComponents.gamemodes || {})
       .map(([mode, skill]) => [GAMEMODE_RATIO_NAMES[mode] || mode, skill]),
     ...Object.entries(skillComponents.speedModes || {})
@@ -971,6 +1039,7 @@ function App() {
               <option value="safest">Safest value</option>
               <option value="points">Adjusted points</option>
               <option value="skill">Best skill fit</option>
+              <option value="balanced">Balanced</option>
               <option value="hardest">Hardest first</option>
               <option value="established">Established</option>
             </select>

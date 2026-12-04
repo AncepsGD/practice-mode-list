@@ -55,6 +55,28 @@ document.addEventListener('click', (event) => {
   }
 });
 
+document.addEventListener('click', (event) => {
+  const thumbnailButton = event.target.closest('.challenge-card-thumbnail-link');
+  if (!thumbnailButton) return;
+
+  const levelIndex = Number(thumbnailButton.dataset.challengeLevelIndex);
+  const level = Number.isInteger(levelIndex) ? levels[levelIndex] : null;
+  if (!level) {
+    console.error('Could not find the challenge level in the main list.');
+    return;
+  }
+
+  const listButton = [...document.querySelectorAll('.nav-btn')]
+    .find((button) => button.getAttribute('onclick') === "showPage('list', this)");
+  if (!listButton) {
+    console.error('Could not find the main list navigation button.');
+    return;
+  }
+
+  showPage('list', listButton);
+  jumpToMainListLevel(level);
+});
+
 const pageScrollButtonThreshold = 300;
 
 function updatePageScrollButtonVisibility() {
@@ -102,70 +124,6 @@ function formatDuration(seconds) {
   if (m) parts.push(`${m}m`);
   if (s || parts.length === 0) parts.push(`${s}s`);
   return parts.join(' ');
-}
-
-function getRatioStatisticsMarkup(ratio) {
-  const tokens = [];
-  const tokenPattern = /(?:^|\s)(0\.5X|1X|2X|3X|4X|IM|NM|[A-Z]+)(\d+(?:\.\d+)?)\((\d+)\)/gi;
-  for (const match of String(ratio || '').matchAll(tokenPattern)) {
-    tokens.push({
-      key: match[1].toUpperCase(),
-      percent: match[2],
-      count: match[3],
-    });
-  }
-
-  if (!tokens.length) return '';
-
-  const modeLabels = {
-    C: 'Cube',
-    SH: 'Ship',
-    B: 'Ball',
-    U: 'UFO',
-    W: 'Wave',
-    R: 'Robot',
-    SP: 'Spider',
-    SW: 'Swing',
-  };
-  const groups = [
-    { label: 'Gamemodes', keys: Object.keys(modeLabels), format: key => modeLabels[key] || key },
-    { label: 'Play', keys: ['D', 'S', 'IM', 'NM'], format: key => ({ D: 'Dual', S: 'Solo', IM: 'Inverse Mirror', NM: 'Normal Mirror' })[key] },
-    { label: 'Speed', keys: ['0.5X', '1X', '2X', '3X', '4X'], format: key => key.toLowerCase() },
-  ];
-
-  return `
-    <section class="ratio-statistics" aria-label="Ratio statistics">
-      <table class="victors-table ratio-statistics-table">
-        <tbody>
-        ${groups.map(group => {
-          const groupTokens = tokens.filter(token => group.keys.includes(token.key));
-          if (!groupTokens.length) return '';
-          const groupRows = [];
-          for (let index = 0; index < groupTokens.length; index += 6) {
-            groupRows.push(groupTokens.slice(index, index + 6));
-          }
-          return `
-            <tr class="ratio-statistics-group-row">
-              <th colspan="6">${group.label}</th>
-            </tr>
-            ${groupRows.map(row => `
-              <tr>
-                ${row.map(token => `
-                  <td class="ratio-statistics-entry">
-                    <strong>${group.format(token.key)}</strong>
-                    <span>${token.percent}%</span>
-                    <small>${token.count} changes</small>
-                  </td>
-                `).join('')}
-                ${Array.from({ length: 6 - row.length }, () => '<td></td>').join('')}
-              </tr>
-            `).join('')}
-          `;
-        }).join('')}
-        </tbody>
-      </table>
-    </section>
-  `;
 }
 
 const TARGETED_LEVELS_STORAGE_KEY = 'pml_targeted_levels';
@@ -242,12 +200,13 @@ function getTargetedLevelsFromData(sourceLevels) {
   return (sourceLevels || []).filter((level) => keyed.has(getTargetedLevelKey(level)));
 }
 
-function getTodoTierRankRange(level) {
-  const tier = String(level?.tier || '').trim().toLowerCase();
+function getMainListTierRankRange(level) {
+  const tier = String(level?.tier || level?.tierName || '').trim().toLowerCase();
   if (!tier) return null;
 
   const tierRanks = levels
-    .filter((mainLevel) => !mainLevel.isVariant && String(mainLevel?.tier || '').trim().toLowerCase() === tier)
+    .filter((mainLevel) => !mainLevel.isVariant
+      && String(mainLevel?.tier || mainLevel?.tierName || '').trim().toLowerCase() === tier)
     .map((mainLevel) => Number(mainLevel.displayRank ?? mainLevel.rank))
     .filter((rank) => Number.isFinite(rank));
 
@@ -286,7 +245,7 @@ function renderTargetedLevels() {
       const isMainList = levels.some((item) => getTargetedLevelKey(item) === getTargetedLevelKey(lvl));
       const sourceLabel = isMainList ? 'Main List' : 'Unverified';
       const buttonText = 'Remove Target';
-      const tierRankRange = !isMainList ? getTodoTierRankRange(lvl) : null;
+      const tierRankRange = !isMainList ? getMainListTierRankRange(lvl) : null;
       const rankLabel = isMainList && lvl.isVariant
         ? ''
         : isMainList && Number.isFinite(Number(lvl.displayRank ?? lvl.rank))
@@ -1045,6 +1004,8 @@ let virtualLevelRenderScheduled = false;
 let virtualLevelViewportWidth = window.innerWidth;
 let thumbnailObserver = null;
 let timelineLoadPromise = null;
+let topLevelBackgroundSignature = null;
+let topLevelBackgroundRequest = 0;
 
 function escapeHTML(value) {
   return String(value ?? '')
@@ -1157,6 +1118,66 @@ function getThumbnailMarkup(level) {
   thumbnailCache.set(cacheKey, markup);
   return markup;
 }
+
+function updateTopLevelBackground() {
+  const topLevel = levels.find((level) =>
+    !level.isVariant && Number(level.displayRank ?? level.rank) === 1
+  );
+  const root = document.documentElement;
+
+  if (!topLevel) {
+    if (topLevelBackgroundSignature !== '') {
+      topLevelBackgroundSignature = '';
+      topLevelBackgroundRequest += 1;
+      root.style.removeProperty('--top-level-bg-image');
+    }
+    return;
+  }
+
+  const explicitThumbnail = String(topLevel.thumbnail || '').trim();
+  const victorVideoUrls = (topLevel.victors || [])
+    .map(victor => victor.victorVideoUrl)
+    .filter(Boolean);
+  const generatedThumbnails = window.getThumbnailUrlSequence
+    ? window.getThumbnailUrlSequence(
+      '',
+      topLevel.showcaseVideoUrl || '',
+      '',
+      topLevel.id,
+      victorVideoUrls
+    )
+    : [];
+  const thumbnails = [...new Set([explicitThumbnail, ...generatedThumbnails].filter(Boolean))];
+  const signature = JSON.stringify(thumbnails);
+
+  if (signature === topLevelBackgroundSignature) return;
+  topLevelBackgroundSignature = signature;
+  const request = ++topLevelBackgroundRequest;
+
+  if (!thumbnails.length) {
+    root.style.removeProperty('--top-level-bg-image');
+    return;
+  }
+
+  let index = 0;
+  const image = new Image();
+  const tryNextThumbnail = () => {
+    if (request !== topLevelBackgroundRequest) return;
+    if (index >= thumbnails.length) {
+      root.style.removeProperty('--top-level-bg-image');
+      return;
+    }
+    image.src = thumbnails[index++];
+  };
+  image.onload = () => {
+    if (request === topLevelBackgroundRequest) {
+      root.style.setProperty('--top-level-bg-image', `url(${JSON.stringify(image.src)})`);
+    }
+  };
+  image.onerror = tryNextThumbnail;
+  tryNextThumbnail();
+}
+
 function openVideoModal(url) {
   const modal = document.getElementById('video-modal');
   const iframe = document.getElementById('video-modal-iframe');
@@ -1258,7 +1279,6 @@ function getLevelDetailsMarkup(level) {
         }).join('')}
       </tbody>
     </table>
-    ${getRatioStatisticsMarkup(level.ratio)}
   `;
 }
 
@@ -1521,6 +1541,7 @@ function renderLevels(data) {
   const container = document.getElementById('levels-container');
   unobserveLazyThumbnails(container);
   renderedLevelsByCardKey.clear();
+  updateTopLevelBackground();
 
   if (!data.length) {
     virtualLevelGroups = [];
@@ -1825,6 +1846,7 @@ function getScoreBreakdownTooltip(entry) {
   const lines = [
     `Base level points: ${Number(entry.basePoints ?? entry.points ?? 0).toFixed(1)}`,
     `Performance — time: +${Number(entry.timePerformancePoints || 0).toFixed(1)}, attempts: +${Number(entry.attemptsPerformancePoints || 0).toFixed(1)}`,
+    `Personal-best improvement bonus: +${Number(entry.personalBestImprovementBonus || 0).toFixed(1)}`,
     `First victor bonus: +${Number(entry.firstVictorBonus || 0).toFixed(1)}`,
     `Record bonuses — fastest time: +${Number(entry.timeRecordBonus || 0).toFixed(1)}, fewest attempts: +${Number(entry.attemptsRecordBonus || 0).toFixed(1)}`,
   ];
@@ -1838,10 +1860,29 @@ function getScoreBreakdownTooltip(entry) {
   if (Number(entry.repeatMultiplier) < 1) {
     lines.push(`Repeat completion multiplier: ${(Number(entry.repeatMultiplier) * 100).toFixed(2)}%`);
   }
+  if (Number(entry.firstVictorMultiplier) < 1) {
+    lines.push(`First victor bonus multiplier: ${(Number(entry.firstVictorMultiplier) * 100).toFixed(2)}%`);
+  }
   if (Number(entry.timelineMultiplier) > 1) {
     lines.push(`Timeline top-1-at-clear multiplier: ${Number(entry.timelineMultiplier).toFixed(1)}x`);
   }
   lines.push(`Total: ${Number(entry.earnedPoints ?? entry.points ?? 0).toFixed(1)}`);
+  return lines.join('\n');
+}
+
+function getChallengeBonusTooltip(breakdown) {
+  if (!breakdown || !breakdown.totalPoints) return '';
+  const lines = [];
+  ['daily', 'weekly'].forEach((type) => {
+    const awards = breakdown[type];
+    const total = awards.completion + awards.fastestTime + awards.lowestAttempts;
+    if (!total) return;
+    const label = type === 'daily' ? 'Daily' : 'Weekly';
+    lines.push(
+      `${label}: completion +${awards.completion}, fastest time +${awards.fastestTime}, fewest attempts +${awards.lowestAttempts}`,
+    );
+  });
+  lines.push(`Total challenge bonus: ${breakdown.totalPoints} points`);
   return lines.join('\n');
 }
 
@@ -1854,6 +1895,7 @@ function aggregateLeaderboardCompletions(completions) {
     'timePerformancePoints',
     'attemptsPerformancePoints',
     'recordBonusPoints',
+    'personalBestImprovementBonus',
     'firstVictorBonus',
     'timeRecordBonus',
     'attemptsRecordBonus',
@@ -1915,6 +1957,7 @@ function renderLeaderboard(data) {
       const hardestLabel = hardestCompletion
         ? `<span class="hardest-completion-primary">${escapeHTML(truncateDisplayText(hardestCompletion.name, 32))}</span><span class="hardest-completion-secondary">${escapeHTML(hardestCompletion.tier || 'Unknown')} · ${Number(hardestCompletion.points || 0).toFixed(0)} pts</span>`
         : '<span class="hardest-completion-primary">None</span>';
+      const challengeTooltip = getChallengeBonusTooltip(p.dailyWeeklyBonusBreakdown);
       const orderedLevelsMarkup = groupedCompletionDetails.map((entry) => `
         <li class="completion-order-item">
           <span class="completion-order-name">${escapeHTML(truncateDisplayText(entry.name, 32))}</span>
@@ -1930,7 +1973,7 @@ function renderLeaderboard(data) {
         <tr class="leaderboard-row">
           <td class="rank-td">${p.rank ?? sortedData.indexOf(p) + 1}</td>
           <td><span class="player-name">${getPlayerCountryFlagMarkup(p.name)}${escapeHTML(p.name)}</span></td>
-          <td><span class="score-val">${p.points.toFixed(1)}</span></td>
+          <td><span class="score-val"${challengeTooltip ? ` title="${escapeHTML(challengeTooltip)}"` : ''}>${p.points.toFixed(1)}</span></td>
           <td class="completion-cell">
             <div class="completion-summary-row">
               <div class="completion-stat-pill">
@@ -2104,7 +2147,7 @@ function renderPacks(packs, players) {
             <h3>${escapeHTML(pack.name)}</h3>
             <p>${progress.completedCount} / ${pack.levels.length} levels</p>
           </div>
-          <span class="pack-points" title="Each level awards 1–10 points based on its list points; completing the pack adds 50 points.">${progress.bonusPoints.toFixed(1)} / ${progress.maxBonusPoints.toFixed(1)} pts</span>
+          <span class="pack-points" title="Each level awards 1–10 points based on its list points; completing the pack brings its base total reward to 150–200 points based on average difficulty.">${progress.bonusPoints.toFixed(1)} / ${progress.maxBonusPoints.toFixed(1)} pts</span>
         </div>
         <div class="pack-progress-track" role="progressbar" aria-label="${escapeHTML(pack.name)} progress" aria-valuemin="0" aria-valuemax="${pack.levels.length}" aria-valuenow="${progress.completedCount}">
           <span style="width: ${percentage}%"></span>
@@ -2200,7 +2243,7 @@ function requestEditorOpen() {
   if (!editorScriptPromise) {
     editorScriptPromise = new Promise((resolve, reject) => {
       const script = document.createElement("script");
-      script.src = "scripts/editor.js?v=20261124-5";
+      script.src = "scripts/editor.js?v=20261202-2";
       script.onload = resolve;
       script.onerror = () => {
         editorScriptPromise = null;
@@ -2225,6 +2268,170 @@ function requestEditorOpen() {
 }
 
 window.openEditMenu = requestEditorOpen;
+
+let challengeRefreshTimer = null;
+
+function formatChallengeCountdown(endDate, now) {
+  const endTime = Date.parse(`${endDate}T00:00:00Z`);
+  if (!Number.isFinite(endTime)) return '';
+  const totalSeconds = Math.max(0, Math.floor((endTime - now.getTime()) / 1000));
+  const days = Math.floor(totalSeconds / 86400);
+  const hours = Math.floor((totalSeconds % 86400) / 3600);
+  const minutes = Math.floor((totalSeconds % 3600) / 60);
+  const seconds = totalSeconds % 60;
+  const remaining = [days && `${days}d`, hours && `${hours}h`, minutes && `${minutes}m`, `${seconds}s`]
+    .filter(Boolean)
+    .join(' ');
+  return `Resets in ${remaining} UTC`;
+}
+
+function updateChallengeCountdowns() {
+  const page = document.getElementById('page-challenges');
+  if (!page?.classList.contains('active')) return;
+
+  const now = new Date();
+  const countdowns = Array.from(page.querySelectorAll('.challenge-time-left'));
+  const hasExpired = countdowns.some((countdown) => {
+    const endTime = Date.parse(`${countdown.dataset.endDate}T00:00:00Z`);
+    return Number.isFinite(endTime) && endTime <= now.getTime();
+  });
+  if (hasExpired) {
+    renderDailyWeeklyChallenges();
+    return;
+  }
+
+  countdowns.forEach((countdown) => {
+    countdown.textContent = formatChallengeCountdown(countdown.dataset.endDate, now);
+  });
+}
+
+function getChallengeThumbnailMarkup(level) {
+  const levelId = String(level.id || '').trim();
+  const victorVideoUrls = (Array.isArray(level.victors) ? level.victors : [])
+    .map((victor) => victor.victorVideoUrl)
+    .filter(Boolean);
+  const candidates = [
+    String(level.thumbnail || '').trim(),
+    ...(window.getThumbnailUrlSequence
+      ? window.getThumbnailUrlSequence(
+        '',
+        level.showcaseVideoUrl || '',
+        '',
+        levelId,
+        victorVideoUrls,
+      )
+      : []),
+    ...(levelId
+      ? [`https://levelthumbs.prevter.me/thumbnail/${encodeURIComponent(levelId)}/small`]
+      : []),
+    ...(levelId
+      ? [
+        `https://raw.githubusercontent.com/AncepsGD/practice-mode-list/main/thumbnails/${encodeURIComponent(levelId)}.webp`,
+        `https://raw.githubusercontent.com/AncepsGD/practice-mode-list/main/thumbnails/${encodeURIComponent(levelId)}.png`,
+      ]
+      : []),
+  ].filter(Boolean);
+  const uniqueCandidates = [...new Set(candidates)];
+  if (!uniqueCandidates.length) return '';
+
+  const [thumbnail, ...fallbacks] = uniqueCandidates;
+  const levelIndex = levels.indexOf(level);
+  const rank = Number(level.displayRank ?? level.rank) || '—';
+  const points = Number(level.points || 0).toFixed(1);
+  return `
+    <button class="challenge-card-thumbnail-link" type="button" data-challenge-level-index="${levelIndex}" aria-label="Find ${escapeHTML(level.name)} in the list. Rank ${rank}, ${points} list points.">
+      <img class="challenge-card-thumbnail" src="${escapeHTML(thumbnail)}" data-fallbacks="${encodeURIComponent(JSON.stringify(fallbacks))}" alt="" aria-hidden="true" loading="lazy" decoding="async" onerror="tryPackThumbnailFallback(this)">
+      <span class="challenge-card-rank" aria-hidden="true">#${rank} · ${points} pts</span>
+      <span class="challenge-card-thumbnail-hint"><i class="fa-solid fa-arrow-down" aria-hidden="true"></i> View in list</span>
+    </button>
+  `;
+}
+
+function renderChallengeCard(challenge, now) {
+  const summary = DailyWeeklyChallenges.getEventSummary(
+    levels,
+    challenge.type,
+    challenge.startDate,
+    now,
+  );
+  const inclusiveEndDate = new Date(`${challenge.endDate}T00:00:00Z`);
+  inclusiveEndDate.setUTCDate(inclusiveEndDate.getUTCDate() - 1);
+  const lastDate = inclusiveEndDate.toISOString().slice(0, 10);
+  const periodText = challenge.type === 'daily'
+    ? `${challenge.startDate} UTC`
+    : `${challenge.startDate} – ${lastDate} UTC`;
+  const rewards = challenge.rewards;
+  const fastest = summary.fastestTimeSeconds === null
+    ? 'No recorded time'
+    : `${summary.fastestPlayers.map(escapeHTML).join(', ')} · ${summary.fastestTimeSeconds.toFixed(2)}s`;
+  const fewestAttempts = summary.lowestAttempts === null
+    ? 'No recorded attempts'
+    : `${summary.lowestAttemptsPlayers.map(escapeHTML).join(', ')} · ${summary.lowestAttempts.toLocaleString()}`;
+  const level = challenge.level;
+  const title = challenge.type === 'daily' ? 'Daily Challenge' : 'Weekly Challenge';
+  const countdown = `<span class="challenge-time-left" title="Time until the UTC reset" data-end-date="${challenge.endDate}">${formatChallengeCountdown(challenge.endDate, now)}</span>`;
+
+  return `
+    <article class="challenge-card ${challenge.type}">
+      ${level ? getChallengeThumbnailMarkup(level) : ''}
+      ${level ? '' : `
+        <div class="challenge-card-heading">
+          <span class="challenge-title">${title}</span>
+          ${countdown}
+        </div>
+      `}
+      ${level ? `
+        <div class="challenge-level-heading">
+          <h3 class="challenge-level-name">${escapeHTML(level.name)}</h3>
+        </div>
+        <p class="challenge-period">
+          <span class="challenge-period-label">
+            <span class="challenge-title">${title}</span>
+            <span>${periodText}</span>
+          </span>
+          ${countdown}
+        </p>
+        <div class="challenge-stats">
+          <div class="challenge-stat">
+            <span class="challenge-stat-label">Participants</span>
+            <strong class="challenge-stat-value">${summary.participants.length}</strong>
+          </div>
+          <div class="challenge-stat">
+            <span class="challenge-stat-label">Fastest time</span>
+            <strong class="challenge-stat-value">${fastest}</strong>
+          </div>
+          <div class="challenge-stat">
+            <span class="challenge-stat-label">Fewest attempts</span>
+            <strong class="challenge-stat-value">${fewestAttempts}</strong>
+          </div>
+        </div>
+        <p class="challenge-rewards">
+          Completion +${rewards.completion} · Fastest +${rewards.fastestTime} · Fewest attempts +${rewards.lowestAttempts}
+        </p>
+      ` : '<p class="challenge-level-meta">No levels are available for this challenge yet.</p>'}
+    </article>
+  `;
+}
+
+function renderDailyWeeklyChallenges() {
+  const container = document.getElementById('challenges-container');
+  if (!container) return;
+  const now = new Date();
+  const challenges = DailyWeeklyChallenges.getCurrentChallenges(levels, now);
+  container.innerHTML = challenges.map((challenge) => renderChallengeCard(challenge, now)).join('');
+  const rules = document.getElementById('challenge-rules');
+  if (rules && challenges.length) {
+    const dailyRewards = challenges.find((challenge) => challenge.type === 'daily').rewards;
+    const weeklyRewards = challenges.find((challenge) => challenge.type === 'weekly').rewards;
+    rules.textContent = `Daily and weekly awards stack. Ties share record awards. Victor dates are read as UTC calendar days; exact times are not used. Scoring starts ${DailyWeeklyChallenges.getChallengeStartDate()}.`;
+  }
+
+  if (!challengeRefreshTimer) {
+    challengeRefreshTimer = window.setInterval(() => {
+      updateChallengeCountdowns();
+    }, 1000);
+  }
+}
 
 function showPage(name, btn) {
   document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
@@ -2255,6 +2462,7 @@ function showPage(name, btn) {
     renderPacks(PACKS, leaderboard);
   }
   if (name === 'timeline') initializeTimeline();
+  if (name === 'challenges') renderDailyWeeklyChallenges();
   scheduleVirtualLevelRender();
 }
 
@@ -2430,7 +2638,11 @@ function getUnverifiedEstimatedRank(level) {
     && typeof LadderUtils.getEstimatedRankRange === 'function'
     ? LadderUtils.getEstimatedRankRange({ ...level, isUnverified: true }, levels, [])
     : null;
-  const rank = Number.isFinite(prediction?.estimatedRank) ? prediction.estimatedRank : null;
+  const estimatedRank = Number.isFinite(prediction?.estimatedRank) ? prediction.estimatedRank : null;
+  const tierRankRange = getMainListTierRankRange(level);
+  const rank = estimatedRank !== null && tierRankRange
+    ? Math.max(tierRankRange.min, Math.min(tierRankRange.max, estimatedRank))
+    : estimatedRank;
   if (key) unverifiedEstimatedRankCache.set(key, { signature, rank, calibrationLevels: levels });
   return rank;
 }

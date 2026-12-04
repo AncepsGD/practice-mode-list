@@ -1046,7 +1046,7 @@ function addVictorRow() {
         <input class="form-input sm" data-field="name" type="text" placeholder="Name">
       </div>
       <div class="form-group">
-        <label class="form-label sm">Date</label>
+        <label class="form-label sm">Completion Date</label>
         <input class="form-input sm" data-field="date" type="text" placeholder="YYYY-MM-DD">
       </div>
       <div class="form-group">

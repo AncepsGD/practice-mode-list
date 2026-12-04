@@ -405,6 +405,9 @@ function processRawData(data, options = {}) {
   if (document.getElementById("page-timeline").classList.contains("active")) {
     initializeTimeline();
   }
+  if (document.getElementById("page-challenges").classList.contains("active")) {
+    renderDailyWeeklyChallenges();
+  }
 
   if (verificationsDataReady) {
     window.verifications = markPendingVictorLevels(window.verifications);

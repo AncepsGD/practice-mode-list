@@ -1,7 +1,8 @@
 const PackUtils = (() => {
   const MIN_LEVEL_BONUS = 1;
   const MAX_LEVEL_BONUS = 10;
-  const COMPLETION_BONUS = 50;
+  const MIN_PACK_TOTAL = 150;
+  const MAX_PACK_TOTAL = 200;
 
   function normalizeLevelName(name) {
     return String(name || "")
@@ -17,12 +18,41 @@ const PackUtils = (() => {
   }
 
   function getLevelBonus(levelPoints, minLevelPoints, maxLevelPoints) {
-    if (maxLevelPoints <= minLevelPoints) return MAX_LEVEL_BONUS;
-    const difficultyRatio = Math.max(
+    const difficultyRatio = getDifficultyRatio(levelPoints, minLevelPoints, maxLevelPoints);
+    return MIN_LEVEL_BONUS + difficultyRatio * (MAX_LEVEL_BONUS - MIN_LEVEL_BONUS);
+  }
+
+  function getDifficultyRatio(levelPoints, minLevelPoints, maxLevelPoints) {
+    if (maxLevelPoints <= minLevelPoints) return 1;
+    return Math.max(
       0,
       Math.min(1, (levelPoints - minLevelPoints) / (maxLevelPoints - minLevelPoints))
     );
-    return MIN_LEVEL_BONUS + difficultyRatio * (MAX_LEVEL_BONUS - MIN_LEVEL_BONUS);
+  }
+
+  function getPackCompletionBonus(pack, progressContext) {
+    if (!pack.levels.length) return 0;
+    const difficulties = pack.levels
+      .map((name) => {
+        const points = Number(progressContext.levelByName.get(normalizeLevelName(name))?.points);
+        return Number.isFinite(points) && points > 0
+          ? getDifficultyRatio(points, progressContext.minLevelPoints, progressContext.maxLevelPoints)
+          : null;
+      })
+      .filter((difficulty) => difficulty !== null);
+    const averageDifficulty = difficulties.length
+      ? difficulties.reduce((total, difficulty) => total + difficulty, 0) / difficulties.length
+      : 0;
+    const targetTotal = MIN_PACK_TOTAL + averageDifficulty * (MAX_PACK_TOTAL - MIN_PACK_TOTAL);
+    const levelBonusTotal = pack.levels.reduce((total, name) => {
+      const points = Number(progressContext.levelByName.get(normalizeLevelName(name))?.points) || 0;
+      return total + getLevelBonus(
+        points,
+        progressContext.minLevelPoints,
+        progressContext.maxLevelPoints,
+      );
+    }, 0);
+    return Math.max(0, targetTotal - levelBonusTotal);
   }
 
   function getCompletionBonusMultiplier(player, levelBonuses) {
@@ -127,13 +157,14 @@ const PackUtils = (() => {
       .filter((level) => level.completed)
       .map((level) => level.name);
     const completedCount = completedLevels.length;
-    const isComplete = completedCount === pack.levels.length;
+    const isComplete = pack.levels.length > 0 && completedCount === pack.levels.length;
     const levelBonusPoints = levelBonuses
       .filter((level) => level.completed)
       .reduce((total, level) => total + level.points, 0);
     const maxLevelBonusPoints = levelBonuses.reduce((total, level) => total + level.points, 0);
     const completionMultiplier = getCompletionBonusMultiplier(player, levelBonuses);
-    const completionBonus = isComplete ? COMPLETION_BONUS * completionMultiplier : 0;
+    const completionBonusBase = getPackCompletionBonus(pack, progressContext);
+    const completionBonus = isComplete ? completionBonusBase * completionMultiplier : 0;
     const maxCompletionMultiplier = levelBonuses.length
       ? Math.max(...levelBonuses.map(level => level.variantMultiplier))
       : 1;
@@ -145,7 +176,7 @@ const PackUtils = (() => {
       levelBonusPoints,
       completionBonus,
       bonusPoints: levelBonusPoints + completionBonus,
-      maxBonusPoints: maxLevelBonusPoints + COMPLETION_BONUS * maxCompletionMultiplier,
+      maxBonusPoints: maxLevelBonusPoints + completionBonusBase * maxCompletionMultiplier,
     };
   }
 
@@ -201,24 +232,22 @@ const PackUtils = (() => {
   }
 
   function createRouteBonusScorer(player, packs, levels) {
-    const variantContext = VariantUtils.createPlayerContext(player, levels);
+    const progressContext = createProgressContext(levels);
+    const variantContext = VariantUtils.createPlayerContext(
+      player,
+      levels,
+      progressContext.variantRelations,
+    );
     const completedNames = new Set((player.completionDetails || [])
       .map((completion) => normalizeLevelName(completion.name)));
     const addedVariantNames = [];
-    const levelByName = new Map(levels.map((level) => [
-      normalizeLevelName(level.name),
-      level,
-    ]));
-    const allLevelPoints = levels
-      .map((level) => Number(level.points))
-      .filter((points) => Number.isFinite(points) && points > 0);
-    const minLevelPoints = allLevelPoints.length ? Math.min(...allLevelPoints) : 0;
-    const maxLevelPoints = allLevelPoints.length ? Math.max(...allLevelPoints) : 0;
+    const { levelByName, minLevelPoints, maxLevelPoints } = progressContext;
     const packStates = packs.map((pack) => {
       const levelNames = new Set(pack.levels.map(normalizeLevelName));
       return {
         levelNames,
         completedCount: [...levelNames].filter((name) => completedNames.has(name)).length,
+        completionBonus: getPackCompletionBonus(pack, progressContext),
       };
     });
     const packIndexesByLevel = new Map();
@@ -248,7 +277,7 @@ const PackUtils = (() => {
         const levelPoints = Number(level?.points) || 0;
         points += getLevelBonus(levelPoints, minLevelPoints, maxLevelPoints) * variantMultiplier;
         if (packState.completedCount + 1 === packState.levelNames.size) {
-          points += COMPLETION_BONUS * variantMultiplier;
+          points += packState.completionBonus * variantMultiplier;
         }
       }
       return points;

@@ -81,6 +81,7 @@ const FIRST_VICTOR_BONUS = 0.1;
 const TIME_PERFORMANCE_WEIGHT = 0.7;
 const ATTEMPTS_PERFORMANCE_WEIGHT = 0.3;
 const PERFORMANCE_POINTS_MULTIPLIER = 1.1;
+const PERSONAL_BEST_IMPROVEMENT_MULTIPLIER = 0.5;
 
 function createTimelineLevelLookup(timelineLevels = typeof window !== "undefined" ? window.timelineLevels : []) {
     const levels = Array.isArray(timelineLevels) ? timelineLevels : [];
@@ -183,12 +184,84 @@ function getScoringBaseline(level, players) {
     };
 }
 
+function getPersonalBestImprovementBonuses(players, levelPoints) {
+    const completionsByPlayer = new Map();
+    players.forEach((victor) => {
+        const playerKey = String(victor.name || "").trim().toLowerCase();
+        if (!completionsByPlayer.has(playerKey)) completionsByPlayer.set(playerKey, []);
+        completionsByPlayer.get(playerKey).push(victor);
+    });
+
+    const bonuses = new WeakMap();
+    completionsByPlayer.forEach((completions) => {
+        let previousBestTime = null;
+        let previousBestAttempts = null;
+        let initialBestTime = null;
+        let initialBestAttempts = null;
+        sortVictorsByDate(completions).forEach((victor) => {
+            const seconds = Number(victor.seconds);
+            const attempts = Number(victor.attempts);
+            const timeScoreImprovement = Number.isFinite(seconds)
+                && seconds > 0
+                && previousBestTime !== null
+                && initialBestTime !== null
+                && seconds < previousBestTime
+                ? Math.max(
+                    (previousBestTime - seconds) / initialBestTime,
+                    0,
+                )
+                : 0;
+            const attemptsScoreImprovement = Number.isFinite(attempts)
+                && attempts > 0
+                && previousBestAttempts !== null
+                && initialBestAttempts !== null
+                && attempts < previousBestAttempts
+                ? Math.max(
+                    (previousBestAttempts - attempts) / initialBestAttempts,
+                    0,
+                )
+                : 0;
+            bonuses.set(
+                victor,
+                levelPoints * PERSONAL_BEST_IMPROVEMENT_MULTIPLIER * (
+                    TIME_PERFORMANCE_WEIGHT * timeScoreImprovement
+                    + ATTEMPTS_PERFORMANCE_WEIGHT * attemptsScoreImprovement
+                ),
+            );
+
+            if (Number.isFinite(seconds) && seconds > 0) {
+                if (initialBestTime === null) initialBestTime = seconds;
+                previousBestTime = previousBestTime === null
+                    ? seconds
+                    : Math.min(previousBestTime, seconds);
+            }
+            if (Number.isFinite(attempts) && attempts > 0) {
+                if (initialBestAttempts === null) initialBestAttempts = attempts;
+                previousBestAttempts = previousBestAttempts === null
+                    ? attempts
+                    : Math.min(previousBestAttempts, attempts);
+            }
+        });
+    });
+    return bonuses;
+}
+
 function buildLevelVictorAwards(level, timelineLookup) {
     const players = (level.victors || []).filter(isEligibleVictor);
     const hasMultipleVictors = new Set(
         players.map((victor) => String(victor.name || "").trim().toLowerCase())
     ).size > 1;
-    const firstVictor = sortVictorsByDate(players)[0] || null;
+    const firstCompletionByPlayer = new Map();
+    sortVictorsByDate(players).forEach((victor) => {
+        const playerKey = String(victor.name || "").trim().toLowerCase();
+        if (!firstCompletionByPlayer.has(playerKey)) {
+            firstCompletionByPlayer.set(playerKey, victor);
+        }
+    });
+    const firstVictorMultipliers = new Map();
+    [...firstCompletionByPlayer.values()].forEach((victor, ordinal) => {
+        firstVictorMultipliers.set(victor, VariantUtils.getRepeatMultiplier(ordinal));
+    });
     const baseline = getScoringBaseline(level, players);
     const recordedTimes = players
         .map((victor) => Number(victor.seconds))
@@ -199,6 +272,10 @@ function buildLevelVictorAwards(level, timelineLookup) {
     const bestTimeSeconds = recordedTimes.length ? Math.min(...recordedTimes) : null;
     const lowestAttempts = recordedAttempts.length ? Math.min(...recordedAttempts) : null;
     const levelPoints = Number(level.points) || 0;
+    const personalBestImprovementBonuses = getPersonalBestImprovementBonuses(
+        players,
+        levelPoints,
+    );
     const levelAwards = new WeakMap();
 
     players.forEach((victor) => {
@@ -240,11 +317,22 @@ function buildLevelVictorAwards(level, timelineLookup) {
             && attempts > 0
             ? levelPoints * LOWEST_ATTEMPTS_BONUS * Math.min(lowestAttempts / attempts, 1)
             : 0;
-        const firstVictorBonus = victor === firstVictor
-            ? levelPoints * FIRST_VICTOR_BONUS
+        const playerKey = String(victor.name || "").trim().toLowerCase();
+        const isFirstCompletionForPlayer = firstCompletionByPlayer.get(playerKey) === victor;
+        const firstVictorMultiplier = isFirstCompletionForPlayer
+            ? firstVictorMultipliers.get(victor) ?? 1
+            : 1;
+        const firstVictorBonus = isFirstCompletionForPlayer
+            ? levelPoints * FIRST_VICTOR_BONUS * firstVictorMultiplier
             : 0;
+        const personalBestImprovementBonus = personalBestImprovementBonuses.get(victor) || 0;
         const recordBonusPoints = timeRecordBonus + attemptsRecordBonus;
-        const points = (performancePoints + recordBonusPoints + firstVictorBonus) * timelineMultiplier;
+        const points = (
+            performancePoints
+            + recordBonusPoints
+            + firstVictorBonus
+            + personalBestImprovementBonus
+        ) * timelineMultiplier;
 
         levelAwards.set(victor, {
             points,
@@ -255,6 +343,8 @@ function buildLevelVictorAwards(level, timelineLookup) {
             attemptsPerformancePoints,
             recordBonusPoints,
             firstVictorBonus,
+            personalBestImprovementBonus,
+            firstVictorMultiplier,
             timeRecordBonus,
             attemptsRecordBonus,
             timelineMultiplier,
@@ -310,10 +400,15 @@ function applyCompletionAwardMultipliers(award, multipliers) {
     const repeatMultiplier = multipliers?.repeatMultiplier ?? 1;
     const totalMultiplier = variantMultiplier * repeatMultiplier;
     const timelineMultiplier = award.timelineMultiplier ?? 1;
+    const timelineAdjustedPersonalBestBonus = award.personalBestImprovementBonus * timelineMultiplier;
+    const personalBestImprovementBonus = timelineAdjustedPersonalBestBonus * variantMultiplier;
+    const points = (
+        award.points - timelineAdjustedPersonalBestBonus
+    ) * totalMultiplier + personalBestImprovementBonus;
     return {
         ...award,
-        points: award.points * totalMultiplier,
-        multiplier: award.multiplier * totalMultiplier,
+        points,
+        multiplier: award.basePoints > 0 ? points / award.basePoints : 0,
         variantMultiplier,
         repeatMultiplier,
         timelineMultiplier,
@@ -322,6 +417,7 @@ function applyCompletionAwardMultipliers(award, multipliers) {
         attemptsPerformancePoints: award.attemptsPerformancePoints * timelineMultiplier * totalMultiplier,
         recordBonusPoints: award.recordBonusPoints * timelineMultiplier * totalMultiplier,
         firstVictorBonus: award.firstVictorBonus * timelineMultiplier * totalMultiplier,
+        personalBestImprovementBonus,
         timeRecordBonus: award.timeRecordBonus * timelineMultiplier * totalMultiplier,
         attemptsRecordBonus: award.attemptsRecordBonus * timelineMultiplier * totalMultiplier,
     };
@@ -360,6 +456,8 @@ function getVictorPointAward(awards, level, victor) {
         attemptsPerformancePoints: 0,
         recordBonusPoints: 0,
         firstVictorBonus: 0,
+        personalBestImprovementBonus: 0,
+        firstVictorMultiplier: 1,
         timeRecordBonus: 0,
         attemptsRecordBonus: 0,
         timelineMultiplier: 1,
@@ -381,6 +479,7 @@ function buildLeaderboard(
         return (b.points || 0) - (a.points || 0);
     });
     const variantPointAwards = buildVictorPointAwards(orderedLevels, lvls, timelineLevels);
+    const challengeBonusTotals = DailyWeeklyChallenges.getPlayerBonusTotals(lvls);
 
     orderedLevels.forEach((lvl) => {
         const players = (lvl.victors || []).filter(isEligibleVictor);
@@ -420,12 +519,14 @@ function buildLeaderboard(
                 basePoints: award.basePoints,
                 variantMultiplier: award.variantMultiplier ?? 1,
                 repeatMultiplier: award.repeatMultiplier ?? 1,
+                firstVictorMultiplier: award.firstVictorMultiplier ?? 1,
                 earnedPoints: award.points,
                 performancePoints: award.performancePoints,
                 timePerformancePoints: award.timePerformancePoints,
                 attemptsPerformancePoints: award.attemptsPerformancePoints,
                 recordBonusPoints: award.recordBonusPoints,
                 firstVictorBonus: award.firstVictorBonus,
+                personalBestImprovementBonus: award.personalBestImprovementBonus,
                 timeRecordBonus: award.timeRecordBonus,
                 attemptsRecordBonus: award.attemptsRecordBonus,
                 timelineMultiplier: award.timelineMultiplier ?? 1,
@@ -436,6 +537,14 @@ function buildLeaderboard(
                 listIndex: levelOrder.get(levelName.toLowerCase()) ?? Number.MAX_SAFE_INTEGER,
             });
         });
+    });
+
+    Object.values(map).forEach((player) => {
+        const challengeBonuses = challengeBonusTotals.get(player.name.toLowerCase());
+        if (!challengeBonuses) return;
+        player.dailyWeeklyBonusBreakdown = challengeBonuses;
+        player.dailyWeeklyBonusPoints = challengeBonuses.totalPoints;
+        player.points += challengeBonuses.totalPoints;
     });
 
     return Object.values(map)
