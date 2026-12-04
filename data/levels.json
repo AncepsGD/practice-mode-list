@@ -2611,6 +2611,85 @@
   },
   {
     "rank": 82,
+    "name": "Infernoplex",
+    "creators": "cheapyyyyy",
+    "id": "141735424",
+    "length": "3m 16s",
+    "tps": 240,
+    "precision": 849.35,
+    "iaPerSecond": "",
+    "ratio": "C44.4(6) R23.3(2) SP15.9(3) SH10.5(2) W3.5(3) U2.4(1) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 1X35.5(6) 2X23.5(8) 4X16.7(6) 0.5X15.5(4) 3X8.8(6)",
+    "twoPlayer": "",
+    "showcaseVideo": "https://youtu.be/FLeS4LOky5A?si=6ui-mDhGxobFJgAN",
+    "image": "https://youtu.be/FLeS4LOky5A?si=oQ_elDbHAWM6wvuo",
+    "packs": [
+      "Main Level Pack"
+    ],
+    "victors": [
+      {
+        "name": "RMGD",
+        "date": "2026-06-20",
+        "time": "1h 12m 12s",
+        "attempts": 4609,
+        "video": "https://youtu.be/ari54omUgc4"
+      },
+      {
+        "name": "arBug",
+        "date": "2026-07-19",
+        "time": "2h 32m 53s",
+        "attempts": 9166,
+        "video": "https://youtu.be/Gd8f20KTJeQ?si=SMJPd0EyxzqQ8mjk"
+      },
+      {
+        "name": "kyle1saurus",
+        "date": "2026-11-08",
+        "time": "1h 10m 23s",
+        "attempts": 4554,
+        "video": "https://youtu.be/DO-0FJ_9Uso"
+      },
+      {
+        "name": "Name",
+        "date": "2026-08-10",
+        "time": "1h 21m 58s",
+        "attempts": 5317,
+        "video": "https://youtu.be/yy-2_UwjeGk"
+      },
+      {
+        "name": "Aiden2644",
+        "date": "2026-09-20",
+        "time": "1h 22m 27s",
+        "attempts": 5644,
+        "video": "https://youtu.be/1vmP3w6qEKE"
+      },
+      {
+        "name": "RMGD",
+        "date": "2026-10-18",
+        "time": "56m 54s",
+        "attempts": 3662,
+        "video": "https://youtu.be/nUob82pfviA"
+      },
+      {
+        "name": "Aiden2644",
+        "date": "2026-11-01",
+        "time": "1h 9m 46s",
+        "attempts": 5143,
+        "video": "https://youtu.be/Fcu8476kArY"
+      },
+      {
+        "name": "kyle1saurus",
+        "date": "2026-08-08",
+        "time": "1h 12m 19s",
+        "attempts": 3829,
+        "video": "https://youtu.be/4SBBv0jmIxY"
+      }
+    ],
+    "scoringBaseline": {
+      "timeSeconds": 4332,
+      "attempts": 3829
+    }
+  },
+  {
+    "rank": 83,
     "name": "Bloodiest Water",
     "creators": "Skyyee, RMGD",
     "id": "144311881",
@@ -2647,7 +2726,7 @@
     }
   },
   {
-    "rank": 83,
+    "rank": 84,
     "name": "Blood in the Water (Unnerfed)",
     "creators": "Skyyee",
     "id": "83078578",
@@ -2746,85 +2825,6 @@
     "scoringBaseline": {
       "timeSeconds": 2658,
       "attempts": 4364
-    }
-  },
-  {
-    "rank": 84,
-    "name": "Infernoplex",
-    "creators": "cheapyyyyy",
-    "id": "141735424",
-    "length": "3m 16s",
-    "tps": 240,
-    "precision": 849.35,
-    "iaPerSecond": "",
-    "ratio": "C44.4(6) R23.3(2) SP15.9(3) SH10.5(2) W3.5(3) U2.4(1) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 1X35.5(6) 2X23.5(8) 4X16.7(6) 0.5X15.5(4) 3X8.8(6)",
-    "twoPlayer": "",
-    "showcaseVideo": "https://youtu.be/FLeS4LOky5A?si=6ui-mDhGxobFJgAN",
-    "image": "https://youtu.be/FLeS4LOky5A?si=oQ_elDbHAWM6wvuo",
-    "packs": [
-      "Main Level Pack"
-    ],
-    "victors": [
-      {
-        "name": "RMGD",
-        "date": "2026-06-20",
-        "time": "1h 12m 12s",
-        "attempts": 4609,
-        "video": "https://youtu.be/ari54omUgc4"
-      },
-      {
-        "name": "arBug",
-        "date": "2026-07-19",
-        "time": "2h 32m 53s",
-        "attempts": 9166,
-        "video": "https://youtu.be/Gd8f20KTJeQ?si=SMJPd0EyxzqQ8mjk"
-      },
-      {
-        "name": "kyle1saurus",
-        "date": "2026-11-08",
-        "time": "1h 10m 23s",
-        "attempts": 4554,
-        "video": "https://youtu.be/DO-0FJ_9Uso"
-      },
-      {
-        "name": "Name",
-        "date": "2026-08-10",
-        "time": "1h 21m 58s",
-        "attempts": 5317,
-        "video": "https://youtu.be/yy-2_UwjeGk"
-      },
-      {
-        "name": "Aiden2644",
-        "date": "2026-09-20",
-        "time": "1h 22m 27s",
-        "attempts": 5644,
-        "video": "https://youtu.be/1vmP3w6qEKE"
-      },
-      {
-        "name": "RMGD",
-        "date": "2026-10-18",
-        "time": "56m 54s",
-        "attempts": 3662,
-        "video": "https://youtu.be/nUob82pfviA"
-      },
-      {
-        "name": "Aiden2644",
-        "date": "2026-11-01",
-        "time": "1h 9m 46s",
-        "attempts": 5143,
-        "video": "https://youtu.be/Fcu8476kArY"
-      },
-      {
-        "name": "kyle1saurus",
-        "date": "2026-08-08",
-        "time": "1h 12m 19s",
-        "attempts": 3829,
-        "video": "https://youtu.be/4SBBv0jmIxY"
-      }
-    ],
-    "scoringBaseline": {
-      "timeSeconds": 4332,
-      "attempts": 3829
     }
   },
   {
