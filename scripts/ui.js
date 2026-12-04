@@ -2363,7 +2363,7 @@ function renderChallengeCard(challenge, now) {
   const rewards = challenge.rewards;
   const fastest = summary.fastestTimeSeconds === null
     ? 'No recorded time'
-    : `${summary.fastestPlayers.map(escapeHTML).join(', ')} · ${summary.fastestTimeSeconds.toFixed(2)}s`;
+    : `${summary.fastestPlayers.map(escapeHTML).join(', ')} · ${formatDuration(summary.fastestTimeSeconds)}`;
   const fewestAttempts = summary.lowestAttempts === null
     ? 'No recorded attempts'
     : `${summary.lowestAttemptsPlayers.map(escapeHTML).join(', ')} · ${summary.lowestAttempts.toLocaleString()}`;
