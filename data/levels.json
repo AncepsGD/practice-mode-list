@@ -1129,7 +1129,8 @@
       "gamemode:cube": false,
       "gamemode:ship": false
     },
-    "showcaseVideo": "https://www.youtube.com/watch?v=GqZU2H0PdcE",
+    "twoPlayer": "",
+    "showcaseVideo": "https://www.youtube.com/watch?v=rR-zHWFCPDI",
     "image": "",
     "packs": [],
     "victors": [
