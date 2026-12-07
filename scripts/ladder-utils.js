@@ -739,6 +739,7 @@ function processRawData(data, options = {}) {
         victors,
         creator: item.creators,
         is2Player: Boolean(
+          (Array.isArray(item.tags) && item.tags.some(tag => String(tag).trim().toUpperCase() === "2P")) ||
           item.twoPlayer === true ||
           item.twoPlayer === "2 Player" ||
           item.twoPlayer === "2P" ||

@@ -59,7 +59,6 @@ function normalizeEditorItem(item, fallbackRank = null) {
       ratio: "",
       tags: [],
       tagOverrides: {},
-      twoPlayer: "",
       showcaseVideo: "",
       image: "",
       packs: [],
@@ -83,7 +82,7 @@ function normalizeEditorItem(item, fallbackRank = null) {
   const variantOf = readString(item.variantOf);
   const showcaseVideo = readString(item.showcaseVideo, item.showcaseVideoUrl, item.video, item.showcase);
   const image = readString(item.image, item.thumbnail, item.thumb, item.levelImage);
-  const twoPlayer = item.twoPlayer === true || item.twoPlayer === "2 Player" || item.twoPlayer === "2P" || item.twoPlayer === "true" || item.is2Player === true ? "2 Player" : "";
+  const legacyTwoPlayer = item.twoPlayer === true || item.twoPlayer === "2 Player" || item.twoPlayer === "2P" || item.twoPlayer === "true" || item.is2Player === true;
   const rank = Number.isFinite(Number(item.rank)) ? Number(item.rank) : fallbackRank;
   const rawTps = item.tps ?? item.TPS ?? item.tpsValue;
   const normalizedTps = rawTps === null || rawTps === undefined || (typeof rawTps === "string" && rawTps.trim() === "") || Number(rawTps) === 0 ? "" : String(Number(rawTps));
@@ -105,7 +104,10 @@ function normalizeEditorItem(item, fallbackRank = null) {
     ? String(iaPerSecondValue)
     : "";
   const ratio = typeof item.ratio === "string" ? item.ratio.trim() : "";
-  const tags = normalizeManualLevelTags(item.tags);
+  const tags = normalizeManualLevelTags([
+    ...(Array.isArray(item.tags) ? item.tags : []),
+    ...(legacyTwoPlayer ? ["2P"] : []),
+  ]);
   const tagOverrides = normalizeLevelTagOverrides(item.tagOverrides);
   const victors = Array.isArray(item.victors) ? item.victors : [];
   const rawTier = readString(item.tier, item.tierName);
@@ -132,7 +134,6 @@ function normalizeEditorItem(item, fallbackRank = null) {
     ratio,
     tags,
     tagOverrides,
-    twoPlayer,
     showcaseVideo,
     image,
     packs: Array.isArray(item.packs) ? item.packs : [],
@@ -143,11 +144,18 @@ function normalizeEditorItem(item, fallbackRank = null) {
   };
 }
 
-function getAutomaticTagLabelsFromForm() {
+function getAutomaticTagLabelsFromForm(selectedTags = null) {
+  const manualTags = normalizeManualLevelTags(selectedTags === null
+    ? Array.from(
+      document.querySelectorAll("#level-tags-options input[data-manual-tag]:checked"),
+      (input) => input.dataset.manualTag,
+    )
+    : selectedTags);
   return new Set(getLevelTagDefinitions({
     length: document.getElementById("f-length").value,
     ratio: document.getElementById("f-ratio").value,
-    tags: [],
+    tags: manualTags,
+    is2Player: manualTags.includes("2P"),
   }).filter(({ type }) => type === "auto").map(({ label }) => label));
 }
 
@@ -164,12 +172,14 @@ function renderLevelTagOptions(selectedTags = [], tagOverrides = {}) {
   const container = document.getElementById("level-tags-options");
   if (!container) return;
 
-  const calculatedTags = getAutomaticTagLabelsFromForm();
   const selectedManualTags = new Set(normalizeManualLevelTags(selectedTags));
+  const is2Player = selectedManualTags.has("2P");
+  const calculatedTags = getAutomaticTagLabelsFromForm([...selectedManualTags]);
   const overrides = normalizeLevelTagOverrides(tagOverrides);
   const automaticOptions = AUTOMATIC_LEVEL_TAG_OPTIONS.map(({ key, label }) => {
     const automaticChecked = calculatedTags.has(label);
-    const hasOverride = Object.prototype.hasOwnProperty.call(overrides, key);
+    const isDualSuppressed = is2Player && key === "dual";
+    const hasOverride = !isDualSuppressed && Object.prototype.hasOwnProperty.call(overrides, key);
     const overrideMatchesAutomatic = hasOverride && overrides[key] === automaticChecked;
     const mode = !hasOverride || overrideMatchesAutomatic
       ? "auto"
@@ -179,18 +189,21 @@ function renderLevelTagOptions(selectedTags = [], tagOverrides = {}) {
     const checked = mode === "auto" ? automaticChecked : mode === "include";
     return `
       <label class="level-tag-option">
-        <input type="checkbox" data-auto-tag-key="${escapeEditorText(key)}" data-auto-tag-mode="${mode}" aria-label="${escapeEditorText(label)}" ${checked ? "checked" : ""} />
+        <input type="checkbox" data-auto-tag-key="${escapeEditorText(key)}" data-auto-tag-mode="${mode}" aria-label="${escapeEditorText(label)}" ${isDualSuppressed ? "disabled" : ""} ${checked ? "checked" : ""} />
         <span>${escapeEditorText(label)}</span>
         <span class="level-tag-state${mode === "auto" ? "" : " level-tag-state-overridden"}" aria-hidden="true">${mode === "auto" ? "Auto" : "Override"}</span>
       </label>
     `;
   });
-  const manualOptions = MANUAL_LEVEL_TAGS.map((tag) => `
-    <label class="level-tag-option">
-      <input type="checkbox" data-manual-tag="${escapeEditorText(tag)}" aria-label="${escapeEditorText(tag)}" ${selectedManualTags.has(tag) ? "checked" : ""} />
-      <span>${escapeEditorText(tag)}</span>
-    </label>
-  `);
+  const manualOptions = MANUAL_LEVEL_TAGS.map((tag) => {
+    const displayLabel = tag === "2P" ? "2 Player" : tag;
+    return `
+      <label class="level-tag-option">
+        <input type="checkbox" data-manual-tag="${escapeEditorText(tag)}" aria-label="${escapeEditorText(displayLabel)}" ${selectedManualTags.has(tag) ? "checked" : ""} />
+        <span>${escapeEditorText(displayLabel)}</span>
+      </label>
+    `;
+  });
   container.innerHTML = [...automaticOptions, ...manualOptions].join("");
 }
 
@@ -198,10 +211,23 @@ function updateAutomaticTagCheckboxes() {
   const container = document.getElementById("level-tags-options");
   if (!container) return;
 
+  const is2Player = normalizeManualLevelTags(Array.from(
+    container.querySelectorAll("input[data-manual-tag]:checked"),
+    (input) => input.dataset.manualTag,
+  )).includes("2P");
   const calculatedTags = getAutomaticTagLabelsFromForm();
   container.querySelectorAll("input[data-auto-tag-key]").forEach((input) => {
     const option = AUTOMATIC_LEVEL_TAG_OPTIONS.find(({ key }) => key === input.dataset.autoTagKey);
     if (!option) return;
+
+    const isDualSuppressed = is2Player && option.key === "dual";
+    input.disabled = isDualSuppressed;
+    if (isDualSuppressed) {
+      input.checked = false;
+      input.dataset.autoTagMode = "auto";
+      updateTagOptionState(input);
+      return;
+    }
 
     const automaticChecked = calculatedTags.has(option.label);
     const mode = input.dataset.autoTagMode;
@@ -232,7 +258,11 @@ document.getElementById("f-length")?.addEventListener("input", updateAutomaticTa
 document.getElementById("f-ratio")?.addEventListener("input", updateAutomaticTagCheckboxes);
 document.getElementById("level-tags-options")?.addEventListener("change", (event) => {
   const input = event.target;
-  if (!(input instanceof HTMLInputElement) || !input.dataset.autoTagKey) return;
+  if (!(input instanceof HTMLInputElement)) return;
+  if (!input.dataset.autoTagKey) {
+    if (input.dataset.manualTag === "2P") updateAutomaticTagCheckboxes();
+    return;
+  }
 
   const option = AUTOMATIC_LEVEL_TAG_OPTIONS.find(({ key }) => key === input.dataset.autoTagKey);
   if (!option) return;
@@ -334,7 +364,7 @@ function estimateRankFromLevel() {
     precision: document.getElementById("f-precision").value,
     iaPerSecond: document.getElementById("f-ia-per-second").value,
     ratio: document.getElementById("f-ratio").value,
-    is2Player: document.getElementById("f-twoplayer").value === "2 Player",
+    is2Player: readLevelTagSelectionsFromForm().tags.includes("2P"),
     isUnverified: editingSource === "verifications",
     victors: Array.from(document.querySelectorAll("#victors-list .victor-entry")).map(entry => ({
       name: entry.querySelector('[data-field="name"]').value,
@@ -801,7 +831,6 @@ function moveVerificationToMain(index) {
     ratio: formItem.ratio,
     tags: formItem.tags,
     tagOverrides: formItem.tagOverrides,
-    twoPlayer: formItem.twoPlayer,
     showcaseVideo: formItem.showcaseVideo,
     image: formItem.image,
     victors,
@@ -890,7 +919,6 @@ function moveCurrentLevelToVerifications() {
     ratio: formItem.ratio,
     tags: formItem.tags,
     tagOverrides: formItem.tagOverrides,
-    twoPlayer: formItem.twoPlayer,
     showcaseVideo: formItem.showcaseVideo,
     image: formItem.image,
     tier: formItem.tier || level.tier || "",
@@ -964,7 +992,6 @@ function openLevelForm(index) {
       ratio: "",
       tags: [],
       tagOverrides: {},
-      twoPlayer: "",
       showcaseVideo: "",
       image: "",
       victors: [],
@@ -1002,7 +1029,6 @@ function openLevelForm(index) {
   document.getElementById("f-precision").value = normalizedItem.precision || "";
   document.getElementById("f-ia-per-second").value = normalizedItem.iaPerSecond || "";
   document.getElementById("f-ratio").value = normalizedItem.ratio || "";
-  document.getElementById("f-twoplayer").value = normalizedItem.twoPlayer || "";
   document.getElementById("f-showcase").value = normalizedItem.showcaseVideo || "";
   document.getElementById("f-image").value = normalizedItem.image || "";
   document.getElementById("f-packs").value = (normalizedItem.packs || []).join(", ");
@@ -1175,7 +1201,6 @@ function readLevelFormItem(data, existingItem, validateRankRange = true) {
     iaPerSecond: Number.isFinite(parsedIaPerSecond) && parsedIaPerSecond > 0 ? parsedIaPerSecond : "",
     ratio: document.getElementById("f-ratio").value.trim(),
     ...readLevelTagSelectionsFromForm(),
-    twoPlayer: document.getElementById("f-twoplayer").value,
     showcaseVideo: document.getElementById("f-showcase").value.trim(),
     image: document.getElementById("f-image").value.trim(),
     packs: [...new Set(document.getElementById("f-packs").value.split(",").map((pack) => pack.trim()).filter(Boolean))],

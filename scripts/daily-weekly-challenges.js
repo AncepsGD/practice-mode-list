@@ -5,7 +5,13 @@ const DailyWeeklyChallenges = (() => {
     weekly: Object.freeze({ completion: 80, fastestTime: 200, lowestAttempts: 200 }),
   });
   const DAILY_MINIMUM_WEIGHT = 0.25;
+  const DAILY_WEIGHT_RANK_RANGE = 512;
   const ACTIVE_ASSIGNMENTS_STORAGE_KEY = "pml_active_challenge_assignments";
+  const FIXED_CHALLENGE_LEVELS = Object.freeze({
+    "weekly:2026-11-30": "135264499",
+    "weekly:2026-12-07": "92269608",
+    "daily:2026-12-07": "131538234",
+  });
   let memoryActiveAssignments = {};
 
   function getDateKey(value) {
@@ -84,38 +90,49 @@ const DailyWeeklyChallenges = (() => {
     return hash >>> 0;
   }
 
-  function createRandom(seed) {
-    let state = seed;
-    return () => {
-      state = (state + 0x6D2B79F5) >>> 0;
-      let value = state;
-      value = Math.imul(value ^ (value >>> 15), value | 1);
-      value ^= value + Math.imul(value ^ (value >>> 7), value | 61);
-      return ((value ^ (value >>> 14)) >>> 0) / 4294967296;
-    };
+  function getFixedChallengeLevel(levels, type, startDate) {
+    const levelId = FIXED_CHALLENGE_LEVELS[`${type}:${startDate}`];
+    if (!levelId) return null;
+    return (Array.isArray(levels) ? levels : [])
+      .find((level) => String(level?.id ?? "").trim() === levelId) || null;
   }
 
   function selectChallengeLevel(levels, type, startDate) {
+    const fixedLevel = getFixedChallengeLevel(levels, type, startDate);
+    if (fixedLevel) return fixedLevel;
+
     const sortedLevels = getSortedLevels(levels);
     if (!sortedLevels.length) return null;
-    const random = createRandom(hashSeed(`${type}:${startDate}`));
 
+    let candidates;
     if (type === "weekly") {
-      const topHalf = sortedLevels.slice(0, Math.ceil(sortedLevels.length / 2));
-      return topHalf[Math.floor(random() * topHalf.length)];
+      candidates = sortedLevels.slice(0, Math.ceil(sortedLevels.length / 2));
+    } else {
+      candidates = sortedLevels;
     }
 
-    const weights = sortedLevels.map((_, index) => (
-      DAILY_MINIMUM_WEIGHT
-      + (1 - DAILY_MINIMUM_WEIGHT) * (sortedLevels.length === 1 ? 1 : index / (sortedLevels.length - 1))
-    ));
-    const target = random() * weights.reduce((total, weight) => total + weight, 0);
-    let cumulativeWeight = 0;
-    for (let index = 0; index < sortedLevels.length; index += 1) {
-      cumulativeWeight += weights[index];
-      if (target < cumulativeWeight) return sortedLevels[index];
-    }
-    return sortedLevels[sortedLevels.length - 1];
+    let selectedLevel = null;
+    let bestScore = Infinity;
+    candidates.forEach((level) => {
+      const rank = Number(level.displayRank ?? level.rank);
+      const rankPosition = Number.isFinite(rank) && rank > 0
+        ? Math.min(rank - 1, DAILY_WEIGHT_RANK_RANGE - 1) / (DAILY_WEIGHT_RANK_RANGE - 1)
+        : 1;
+      const weight = type === "daily"
+        ? DAILY_MINIMUM_WEIGHT + (1 - DAILY_MINIMUM_WEIGHT) * rankPosition
+        : 1;
+      const levelId = String(level.id ?? "").trim();
+      const levelKey = levelId
+        ? `id:${levelId}`
+        : `name:${String(level.name || "").trim().toLowerCase()}`;
+      const randomValue = (hashSeed(`${type}:${startDate}:${levelKey}`) + 1) / 4294967297;
+      const score = -Math.log(randomValue) / weight;
+      if (score < bestScore) {
+        selectedLevel = level;
+        bestScore = score;
+      }
+    });
+    return selectedLevel;
   }
 
   function createAssignment(type, startDate, level) {
@@ -207,6 +224,18 @@ const DailyWeeklyChallenges = (() => {
 
     const key = `${type}:${startDate}`;
     const assignments = loadActiveAssignments(today);
+    const fixedLevel = getFixedChallengeLevel(levels, type, startDate);
+    if (fixedLevel) {
+      assignments[key] = createAssignment(type, startDate, fixedLevel);
+      memoryActiveAssignments = assignments;
+      try {
+        window.localStorage.setItem(ACTIVE_ASSIGNMENTS_STORAGE_KEY, JSON.stringify(assignments));
+      } catch (error) {
+        console.error("Could not save the fixed challenge assignment.", error);
+      }
+      return fixedLevel;
+    }
+
     const savedAssignment = assignments[key];
     if (savedAssignment) {
       const level = findAssignedLevel(levels, savedAssignment);

@@ -369,6 +369,25 @@ function App() {
     return () => window.clearTimeout(timeout);
   }, [verifiedLevels, scoringClock]);
 
+  const challengeTypesByLevel = useMemo(() => {
+    const challengeTypes = new Map();
+    const addChallengeType = (key, type) => {
+      if (!key) return;
+      const types = challengeTypes.get(key) || [];
+      if (!types.includes(type)) challengeTypes.set(key, [...types, type]);
+    };
+
+    DailyWeeklyChallenges.getCurrentChallenges(verifiedLevels, scoringClock)
+      .forEach(({ type, level }) => {
+        if (!level) return;
+        const id = String(level.id ?? "").trim();
+        const name = String(level.name || "").trim().toLowerCase();
+        if (id) addChallengeType(`id:${id}`, type);
+        if (name) addChallengeType(`name:${name}`, type);
+      });
+    return challengeTypes;
+  }, [verifiedLevels, scoringClock]);
+
   const processedVerified = useMemo(
     () => ladderSources ? processRawData(ladderSources.verified) : [],
     [ladderSources]
@@ -1125,6 +1144,11 @@ function App() {
                   <tbody>
                     {displayedPath.map((rec, idx) => {
                       const recId = String(rec.id || rec.level);
+                      const levelNameKey = String(rec.level || "").trim().toLowerCase();
+                      const challengeTypes = challengeTypesByLevel.get(`id:${recId}`)
+                        || challengeTypesByLevel.get(`name:${levelNameKey}`)
+                        || [];
+                      const shouldShowChallengeTypes = !rec.isRebeat || includeRebeats || rebeatsOnly;
                       const isLocked = lockedLevelIds.includes(recId);
                       const isRemoved = removedLevelIds.includes(recId);
                       const keyVal = `${recId}-${idx}`;
@@ -1195,6 +1219,15 @@ function App() {
                                 (Rebeat)
                               </span>
                             )}
+                            {shouldShowChallengeTypes && challengeTypes.map(type => (
+                              <span
+                                className={`optimizer-level-status optimizer-level-status-${type}`}
+                                key={type}
+                                title={`Current ${type} challenge`}
+                              >
+                                ({type === "daily" ? "Daily" : "Weekly"})
+                              </span>
+                            ))}
                           </td>
                           <td>{rec.victorCount}</td>
                           <td>{rec.basePoints.toFixed(1)}</td>

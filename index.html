@@ -5,12 +5,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>The Practice Mode List</title>
-  <link rel="icon" type="image/png" href="/public/favicon-96x96.png?v=20261104" sizes="96x96" />
-  <link rel="icon" type="image/svg+xml" href="/public/favicon.svg?v=20261104" />
-  <link rel="shortcut icon" href="/public/favicon.ico?v=20261104" />
-  <link rel="apple-touch-icon" sizes="180x180" href="/public/apple-touch-icon.png?v=20261104" />
+  <link rel="icon" type="image/png" href="/public/favicon-96x96.png?v=20261206" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="/public/favicon.svg?v=20261206" />
+  <link rel="shortcut icon" href="/public/favicon.ico?v=20261206" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/public/apple-touch-icon.png?v=20261206" />
   <meta name="apple-mobile-web-app-title" content="PML" />
-  <link rel="manifest" href="/public/site.webmanifest?v=20261104" />
+  <link rel="manifest" href="/public/site.webmanifest?v=20261206" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
     crossorigin="anonymous" referrerpolicy="no-referrer" />
   <link rel="stylesheet" href="styles/styles.css?v=20261203-10" />
@@ -20,7 +20,7 @@
   <div class="container">
     <header>
       <h1>
-        <img class="site-logo" src="/public/favicon-96x96.png?v=20261104" alt="" />
+        <img class="site-logo" src="/public/logo.png" alt="" />
         The <span class="word-practice">Practice</span>
         <span class="word-mode">Mode</span> List
       </h1>
@@ -72,6 +72,7 @@
                 <option value="precision">Precision</option>
                 <option value="iaPerSecond">Input Activity</option>
                 <option value="earliestDate">Earliest Date</option>
+                <option value="timeSinceLastVictor">Time Since Last Victor</option>
                 <option value="id">ID</option>
               </optgroup>
               <optgroup label="Length">
@@ -200,6 +201,7 @@
                 <option value="precision">Precision</option>
                 <option value="iaPerSecond">Input Activity</option>
                 <option value="earliestDate">Earliest Date</option>
+                <option value="timeSinceLastVictor">Time Since Last Victor</option>
                 <option value="id">ID</option>
               </optgroup>
               <optgroup label="Length">
@@ -257,7 +259,7 @@
         <div class="line"></div>
       </div>
       <div class="optimizer-frame-wrap">
-        <iframe class="optimizer-frame" data-src="ladder.html?v=20261124-3" title="Practice Mode List Optimized Ladder"></iframe>
+        <iframe class="optimizer-frame" data-src="ladder.html?v=20261207-3" title="Practice Mode List Optimized Ladder"></iframe>
       </div>
     </div>
   </div>
@@ -400,13 +402,6 @@
             </select>
           </div>
           <div class="form-group">
-            <label class="form-label">2-Player?</label>
-            <select class="form-select" id="f-twoplayer">
-              <option value="">No</option>
-              <option value="2 Player">Yes</option>
-            </select>
-          </div>
-          <div class="form-group">
             <label class="form-label">Showcase Video URL</label>
             <input class="form-input" id="f-showcase" type="text" placeholder="https://..." />
           </div>
@@ -476,14 +471,14 @@
   <script src="scripts/format.js?v=20261124-1"></script>
   <script src="scripts/variant-utils.js?v=20261123-6"></script>
   <script src="scripts/leaderboard-utils.js?v=20261202-1"></script>
-  <script src="scripts/daily-weekly-challenges.js?v=20261203-2"></script>
+  <script src="scripts/daily-weekly-challenges.js?v=20261207-3"></script>
   <script src="scripts/ladder-rank-utils.js?v=20261123-5"></script>
   <script src="scripts/packs.js"></script>
   <script src="scripts/pack-utils.js?v=20261123-6"></script>
   <script src="scripts/data.js?v=20261202-1"></script>
   <script src="scripts/editor-state-utils.js"></script>
   <script src="scripts/video-player.js"></script>
-  <script src="scripts/ui.js?v=20261203-3"></script>
+  <script src="scripts/ui.js?v=20261206-7"></script>
   <script src="scripts/app-init.js?v=20261124-1"></script>
 </body>
 

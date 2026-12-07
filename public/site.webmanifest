@@ -3,19 +3,19 @@
   "short_name": "PML",
   "icons": [
     {
-      "src": "/public/web-app-manifest-192x192.png?v=20261104",
+      "src": "/public/web-app-manifest-192x192.png?v=20261206",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "maskable"
     },
     {
-      "src": "/public/web-app-manifest-512x512.png?v=20261104",
+      "src": "/public/web-app-manifest-512x512.png?v=20261206",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
     }
   ],
-  "theme_color": "#ffffff",
-  "background_color": "#161617",
+  "theme_color": "#501056",
+  "background_color": "#501056",
   "display": "standalone"
 }

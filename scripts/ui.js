@@ -336,7 +336,7 @@ const LIST_SORT_SPEED_MULTIPLIERS = new Map([['0.5X', 0.5], ['1X', 1], ['2X', 2]
 const LIST_SORT_SPEED_PATTERN = /(?:^|\s)(0\.5X|1X|2X|3X|4X)(\d+(?:\.\d+)?)\(\d+\)/gi;
 const LIST_SORT_KEYS = [
   'rank', 'name', 'creators', 'victors', 'averageTime', 'averageAttempts',
-  'precision', 'iaPerSecond', 'earliestDate', 'length', ...LIST_SORT_RATIO_KEYS, 'speed', 'id',
+  'precision', 'iaPerSecond', 'earliestDate', 'timeSinceLastVictor', 'length', ...LIST_SORT_RATIO_KEYS, 'speed', 'id',
 ];
 let listSortState = { ...LIST_SORT_DEFAULT_STATE };
 const VERIFICATION_SORT_STORAGE_KEY = 'pml_verification_sort_state';
@@ -350,6 +350,9 @@ function migrateListSortState(parsed) {
     state.key = 'length';
   } else if (state.key === 'fastestSpeed' || state.key === 'slowestSpeed') {
     state.key = 'speed';
+  }
+  if (state.key === 'timeSinceLastVictor') {
+    state.direction = 'desc';
   }
   return LIST_SORT_KEYS.includes(state.key) ? state : null;
 }
@@ -395,6 +398,7 @@ function handleListSortChange() {
   const sortSelect = document.getElementById('list-sort-key');
   if (!sortSelect) return;
   listSortState.key = sortSelect.value;
+  if (listSortState.key === 'timeSinceLastVictor') listSortState.direction = 'desc';
   if (listSortState.key === 'length' || listSortState.key === 'speed'
     || listSortState.key === 'precision' || listSortState.key === 'iaPerSecond'
     || LIST_SORT_RATIO_KEYS.includes(listSortState.key)) listSortState.direction = 'desc';
@@ -432,6 +436,26 @@ function getAverageSpeedMultiplier(ratio, direction = 1) {
   return totalPercent > 0
     ? weightedSpeed / totalPercent
     : (direction === 1 ? Number.POSITIVE_INFINITY : Number.NEGATIVE_INFINITY);
+}
+
+function getLatestVictor(item) {
+  if (!Array.isArray(item?.victors) || !item.victors.length) return null;
+  let latestVictor = null;
+  let latestValue = null;
+  for (const victor of item.victors) {
+    const value = typeof getVictorSortValue === 'function'
+      ? getVictorSortValue(victor)
+      : (Date.parse(String(victor.date || '').trim()) || null);
+    if (value !== null && Number.isFinite(value) && (latestValue === null || value >= latestValue)) {
+      latestVictor = victor;
+      latestValue = value;
+    }
+  }
+  return latestVictor ? { victor: latestVictor, dateValue: latestValue } : null;
+}
+
+function getLatestVictorDateValue(item) {
+  return getLatestVictor(item)?.dateValue ?? null;
 }
 
 function getListSortValue(item, key, direction = 1) {
@@ -487,6 +511,10 @@ function getListSortValue(item, key, direction = 1) {
         return direction === 1 ? Number.POSITIVE_INFINITY : Number.NEGATIVE_INFINITY;
       }
       return earliest;
+    }
+    case 'timeSinceLastVictor': {
+      return getLatestVictorDateValue(item)
+        ?? (direction === 1 ? Number.POSITIVE_INFINITY : Number.NEGATIVE_INFINITY);
     }
     case 'length': {
       const seconds = parseDurationToSeconds(item.length) ?? parseDurationToSeconds(item.levelLength);
@@ -726,6 +754,7 @@ function getLevelTagDefinitions(level) {
   const tags = [];
   const ratio = String(level?.ratio || "");
   const overrides = normalizeLevelTagOverrides(level?.tagOverrides);
+  const is2Player = level?.is2Player === true || normalizeManualLevelTags(level?.tags).includes("2P");
   const calculatedTags = new Map();
   const addAutomaticTag = (key, label, title) => {
     calculatedTags.set(key, { label, title, type: "auto" });
@@ -753,7 +782,7 @@ function getLevelTagDefinitions(level) {
     .map(({ tag }) => tag);
 
   const dualCoverage = getRatioSortValue(ratio, "D", "percent");
-  if (dualCoverage >= AUTOMATIC_LEVEL_TAG_THRESHOLDS.dualCoveragePercent) {
+  if (!is2Player && dualCoverage >= AUTOMATIC_LEVEL_TAG_THRESHOLDS.dualCoveragePercent) {
     addAutomaticTag(
       "dual",
       "Dual",
@@ -796,6 +825,7 @@ function getLevelTagDefinitions(level) {
 
   tags.push(...gamemodeTags);
   AUTOMATIC_LEVEL_TAG_OPTIONS.slice(GAMEMODE_LEVEL_TAGS.length).forEach((option) => {
+    if (is2Player && option.key === "dual") return;
     const tag = getEffectiveAutomaticTag(option, calculatedTags, overrides);
     if (tag) tags.push(tag);
   });
@@ -825,7 +855,6 @@ const LEVEL_TAG_ICONS = Object.freeze({
   "Fast-Paced": "fa-gauge-high",
   Memory: "fa-brain",
   "2P": "fa-user-group",
-  Unbalanced: "fa-scale-unbalanced",
   Flow: "fa-water",
   Timings: "fa-stopwatch",
   Spam: "fa-burst",
@@ -874,7 +903,6 @@ const LEVEL_TAG_COLORS = Object.freeze({
   Memory: "#f5a9ff",
   Circles: "#ca0000",
   "2P": "#ff5e00",
-  Unbalanced: "#f87171",
   Flow: "#29ffe3",
   Timings: "#a78bfa",
   Spam: "#ff6b6b",
@@ -891,13 +919,14 @@ const LEVEL_TAG_COLORS = Object.freeze({
 
 function getLevelTagsMarkup(level) {
   const tags = getLevelTagDefinitions(level)
-    .filter(({ label }) => !(level.is2Player && (label === "2P" || label === "Dual")));
+    .filter(({ label }) => !(level.is2Player && label === "Dual"));
   if (!tags.length) return "";
   return tags.map(({ label, title, type }) => {
     const color = LEVEL_TAG_COLORS[label] || (type === "auto" ? "#65d8ff" : "#a682ff");
     const iconMarkup = LEVEL_TAG_SVGS[label]
       || `<i class="fa-solid ${LEVEL_TAG_ICONS[label] || "fa-tag"}" aria-hidden="true"></i>`;
-    return `<span class="level-meta-item level-tag level-tag-${type}" style="--level-tag-color:${color}" title="${escapeHTML(title)}">${iconMarkup}<span>${escapeHTML(label)}</span></span>`;
+    const displayLabel = label === "2P" ? "2 Player" : label;
+    return `<span class="level-meta-item level-tag level-tag-${type}" style="--level-tag-color:${color}" title="${escapeHTML(title)}">${iconMarkup}<span>${escapeHTML(displayLabel)}</span></span>`;
   }).join("");
 }
 
@@ -929,7 +958,6 @@ function getLevelMetaMarkup(level, creatorLabel = getLevelCreatorValue(level)) {
 
   const idValue = String(level.id ?? '').trim();
   if (idValue) addMetaItem('id', 'fa-hashtag', idValue);
-  if (level.is2Player) addMetaItem('two-player', 'fa-user-group', '2-Player');
 
   const tagsMarkup = getLevelTagsMarkup(level);
   if (tagsMarkup) metaItems.push(tagsMarkup);
@@ -945,6 +973,16 @@ function getLevelSummaryRows(level) {
       name: level.firstVictor.name,
       label: 'First Victor',
       value: level.firstVictor.date || '—',
+    });
+  }
+
+  const latestVictor = getLatestVictor(level)?.victor;
+  if (latestVictor?.name
+    && (latestVictor.name !== level.firstVictor?.name || latestVictor.date !== level.firstVictor?.date)) {
+    entries.push({
+      name: latestVictor.name,
+      label: 'Last Victor',
+      value: latestVictor.date || '—',
     });
   }
 
@@ -1570,9 +1608,11 @@ function renderLevels(data) {
 
   const displayGroups = [];
   const addedVariantRoots = new Set();
+  const includedLevels = new Set(data);
   data.forEach((level, index) => {
     const sourceIndex = levelIndexes.get(level) ?? index;
     const root = variantRelations.parentByVariant.get(level) || level;
+    if (level !== root && includedLevels.has(root)) return;
     const rootIndex = levelIndexes.get(root) ?? sourceIndex;
     const variantGroupKey = `variant:${normalizeLevelSearchText(root.name)}`;
     if (addedVariantRoots.has(root)) return;
@@ -2596,7 +2636,6 @@ function getUnverifiedRankCacheEntry(level) {
     level.tier,
     level.tierName,
     level.is2Player,
-    level.twoPlayer,
     level.tps,
     level.TPS,
     level.length,
@@ -2894,11 +2933,21 @@ function renderTimeline(data) {
   const cards = sorted.map((entry, index) => {
     const cardClass = index % 2 === 0 ? 'level-card variant-a timeline' : 'level-card variant-b timeline';
     const actionsClass = index % 2 === 0 ? 'actions-col variant-a' : 'actions-col variant-b';
+    const tags = Array.isArray(entry.tags) ? [...entry.tags] : [];
+    const hasTwoPlayerTag = tags.some(tag => String(tag).trim().toUpperCase() === '2P');
+    const legacyTwoPlayer = entry.twoPlayer === true
+      || entry.twoPlayer === '2 Player'
+      || entry.twoPlayer === '2P'
+      || entry.twoPlayer === 'true'
+      || entry.is2Player === true;
+    const is2Player = hasTwoPlayerTag || legacyTwoPlayer;
+    if (is2Player && !hasTwoPlayerTag) tags.push('2P');
     const timelineLevel = {
       ...entry,
       id: entry.id || entry.name,
       creators: entry.creators,
-      is2Player: Boolean(entry.twoPlayer),
+      tags,
+      is2Player,
       thumbnail: entry.image || entry.thumbnail || '',
       showcaseVideoUrl: entry.showcaseVideo || entry.showcaseVideoUrl || '',
     };

@@ -7,7 +7,6 @@ const MANUAL_LEVEL_TAGS = Object.freeze([
   "Memory",
   "Circles",
   "2P",
-  "Unbalanced",
   "Flow",
   "Timings",
   "Spam",
@@ -178,7 +177,10 @@ function normalizeLevelEntry(item) {
     : item.creators || item.creator || item.author || "";
   const showcaseVideoUrl = item.showcaseVideoUrl || item.showcaseVideo || item.video || "";
   const imageValue = item.image || item.thumbnail || item.thumb || "";
-  const twoPlayerValue = item.twoPlayer === true || item.twoPlayer === "2 Player" || item.twoPlayer === "2P" || item.twoPlayer === "true" || item.is2Player === true;
+  const rawTags = normalizeManualLevelTags(item.tags);
+  const legacyTwoPlayerValue = item.twoPlayer === true || item.twoPlayer === "2 Player" || item.twoPlayer === "2P" || item.twoPlayer === "true" || item.is2Player === true;
+  const twoPlayerValue = rawTags.includes("2P") || legacyTwoPlayerValue;
+  const tags = twoPlayerValue && !rawTags.includes("2P") ? [...rawTags, "2P"] : rawTags;
   const rankValue = Number.isFinite(Number(item.rank)) ? Number(item.rank) : null;
   const rawLength = item.length ?? item.levelLength;
   const parsedLength = parseDurationToSeconds(rawLength) ?? Number(rawLength);
@@ -212,7 +214,6 @@ function normalizeLevelEntry(item) {
     creator: creatorsValue,
     creators: creatorsValue,
     is2Player: twoPlayerValue,
-    twoPlayer: twoPlayerValue ? "2 Player" : "",
     showcaseVideoUrl,
     showcaseVideo: showcaseVideoUrl,
     image: autoThumbnail(imageValue),
@@ -226,10 +227,11 @@ function normalizeLevelEntry(item) {
     tps: parsedTps,
     iaPerSecond: normalizedIaPerSecond,
     ratio,
-    tags: normalizeManualLevelTags(item.tags),
+    tags,
     tagOverrides: normalizeLevelTagOverrides(item.tagOverrides),
     rankRange,
   };
+  delete normalized.twoPlayer;
 
   const sortedVictors = sortVictorsByDate(victors);
   const firstVictor = sortedVictors.find((victor) => {
