@@ -109,10 +109,12 @@ h1 {
 }
 
 h1 .site-logo {
-  width: clamp(36px, 6vw, 56px);
-  height: auto;
+  width: clamp(56px, 5vw, 70px);
+  height: clamp(56px, 5vw, 70px);
+  object-fit: contain;
   margin-right: 10px;
   vertical-align: middle;
+  transform: translateY(-5px);
 }
 
 h1 .word-practice {
@@ -831,6 +833,14 @@ nav {
 .victors-table td.stat-cell {
   font-family: var(--font-mono);
   color: var(--mint);
+}
+
+.victors-table .challenge-points-note {
+  display: block;
+  margin-top: 2px;
+  color: var(--text-muted);
+  font-size: 0.75em;
+  white-space: nowrap;
 }
 
 .no-video {
@@ -3667,6 +3677,14 @@ nav {
 
 .optimizer-level-status-pending {
   color: var(--violet-bright);
+}
+
+.optimizer-level-status-daily {
+  color: var(--gold);
+}
+
+.optimizer-level-status-weekly {
+  color: #70aaff;
 }
 
 .optimizer-table tbody td:nth-child(6),
