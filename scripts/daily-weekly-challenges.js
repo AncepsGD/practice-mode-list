@@ -10,6 +10,7 @@ const DailyWeeklyChallenges = (() => {
   const FIXED_CHALLENGE_LEVELS = Object.freeze({
     "weekly:2026-11-30": "135264499",
     "weekly:2026-12-07": "92269608",
+    "daily:2026-12-04": "127059047",
     "daily:2026-12-07": "131538234",
   });
   let memoryActiveAssignments = {};
