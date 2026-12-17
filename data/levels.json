@@ -145,9 +145,18 @@
     "id": "111168619",
     "length": "3m 2s",
     "tps": 1140,
+    "precision": "",
+    "iaPerSecond": "",
     "ratio": "W100(0) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 3X54.5(2) 0.5X45.5(1)",
+    "tags": [
+      "2P"
+    ],
+    "tagOverrides": {},
     "showcaseVideo": "https://youtu.be/eUYtHhjgang?si=HVtAfD4iwknt-3jO",
     "image": "",
+    "packs": [
+      "icedcave Pack"
+    ],
     "victors": [
       {
         "name": "RMGD",
@@ -161,13 +170,7 @@
     "scoringBaseline": {
       "timeSeconds": 37281,
       "attempts": 695759
-    },
-    "packs": [
-      "icedcave Pack"
-    ],
-    "tags": [
-      "2P"
-    ]
+    }
   },
   {
     "rank": 6,
@@ -779,9 +782,19 @@
     "id": "82295785",
     "length": "1m 23s",
     "tps": 5090,
+    "precision": "",
+    "iaPerSecond": "",
     "ratio": "W51.5(5) C33.4(2) SH15.1(3) D8.7(1) S91.3(1) IM0.0(0) NM100.0(0) 0.5X60.5(2) 4X22.6(2) 1X16.9(1)",
+    "tags": [
+      "2P"
+    ],
+    "tagOverrides": {},
     "showcaseVideo": "https://youtu.be/KeB559O9CrQ?si=0Q1krzCmrQSo1Djk",
     "image": "",
+    "packs": [
+      "Legend Pack",
+      "2018 Pack"
+    ],
     "victors": [
       {
         "name": "RMGD",
@@ -794,13 +807,7 @@
     "scoringBaseline": {
       "timeSeconds": 8219,
       "attempts": 106958
-    },
-    "packs": [
-      "Legend Pack"
-    ],
-    "tags": [
-      "2P"
-    ]
+    }
   },
   {
     "rank": 25,
@@ -809,7 +816,7 @@
     "id": "92796375",
     "length": "2m 17s",
     "tps": 15333,
-    "precision": "",
+    "precision": 23561.54,
     "iaPerSecond": "",
     "ratio": "C28(3) SH23.6(2) U17.6(2) B10.8(1) SP8.5(1) R6.2(1) W5.3(2) D11.0(1) S89.0(1) IM0.0(0) NM100.0(0) 1X42.6(1) 0.5X41.7(2) 2X15.5(2) 3X0.3(1)",
     "tags": [
@@ -938,6 +945,13 @@
         "time": "2h 19m 35s",
         "attempts": 64136,
         "video": "https://youtu.be/YgrZCennR0E"
+      },
+      {
+        "name": "RMGD",
+        "date": "2026-12-11",
+        "time": "1h 36m 8s",
+        "attempts": 23352,
+        "video": "https://www.youtube.com/playlist?list=PLYj7F5jnTCM0"
       }
     ],
     "scoringBaseline": {
@@ -1498,7 +1512,8 @@
     "image": "",
     "packs": [
       "Geometry Pack",
-      "PML Day One Pack"
+      "PML Day One Pack",
+      "Repetitive Pack"
     ],
     "victors": [
       {
@@ -2528,6 +2543,35 @@
   },
   {
     "rank": 74,
+    "name": "Xane gets trippy",
+    "creators": "eightos",
+    "id": "151464557",
+    "length": "2m 42s",
+    "tps": 1088,
+    "precision": "",
+    "iaPerSecond": "",
+    "ratio": "C28.8(5) B23.3(3) SH16.9(3) R13.4(6) W11.8(6) U3.9(1) SP1.9(2) D6.5(4) S93.5(4) IM0.0(0) NM100.0(0) 1X37.9(4) 0.5X27.9(7) 2X23.5(10) 4X6.4(3) 3X4.3(4)",
+    "tags": [],
+    "tagOverrides": {},
+    "showcaseVideo": "https://www.youtube.com/watch?v=7A6hw4v-YtQ",
+    "image": "",
+    "packs": [],
+    "victors": [
+      {
+        "name": "kyle1saurus",
+        "date": "2026-12-16",
+        "time": "42m 59s",
+        "attempts": 9322,
+        "video": "https://www.youtube.com/playlist?list=PLZYgtUz_Rsuo"
+      }
+    ],
+    "scoringBaseline": {
+      "timeSeconds": 2579,
+      "attempts": 9322
+    }
+  },
+  {
+    "rank": 75,
     "name": "rare",
     "creators": "greafer",
     "id": "96496947",
@@ -2565,7 +2609,7 @@
     }
   },
   {
-    "rank": 75,
+    "rank": 76,
     "name": "Frostbourne",
     "creators": "ZymGaming",
     "id": "133228371",
@@ -2596,7 +2640,7 @@
     }
   },
   {
-    "rank": 76,
+    "rank": 77,
     "name": "Aftercatabath v3",
     "creators": "kyle1saurus, crmsn, Riot, TheCyberr, & more",
     "id": "153277566",
@@ -2625,7 +2669,7 @@
     }
   },
   {
-    "rank": 77,
+    "rank": 78,
     "name": "Conix vsc copyable 2 (Unnerfed)",
     "creators": "Azends, RMGD",
     "id": "147153434",
@@ -2658,7 +2702,7 @@
     }
   },
   {
-    "rank": 78,
+    "rank": 79,
     "name": "Conix vsc copyable 2",
     "creators": "Azends, RMGD",
     "id": "147149398",
@@ -2696,7 +2740,7 @@
     }
   },
   {
-    "rank": 79,
+    "rank": 80,
     "name": "supreme Machine (ILL)",
     "creators": "IiIOpTiCaLIiI",
     "id": "120324816",
@@ -2732,7 +2776,7 @@
     }
   },
   {
-    "rank": 80,
+    "rank": 81,
     "name": "Noisy Club",
     "creators": "0m4",
     "id": "136994706",
@@ -2770,7 +2814,7 @@
     }
   },
   {
-    "rank": 81,
+    "rank": 82,
     "name": "Violent",
     "creators": "nhauqq, Relayne, & more",
     "id": "95920415",
@@ -2803,15 +2847,22 @@
     }
   },
   {
-    "rank": 82,
+    "rank": 83,
     "name": "Nightmarish (1P)",
     "creators": "Izofdoors, RMGD",
     "id": "146341462",
     "length": "45s",
     "tps": 1300,
+    "precision": "",
+    "iaPerSecond": "",
     "ratio": "W57.6(2) C29.5(2) B9.1(1) SH3.9(1) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 0.5X38.8(8) 1X29.1(7) 4X17.9(7) 3X7.5(6) 2X6.8(7)",
+    "tags": [],
+    "tagOverrides": {},
     "showcaseVideo": "",
     "image": "",
+    "packs": [
+      "SLL Nine Circles Pack"
+    ],
     "victors": [
       {
         "name": "RMGD",
@@ -2824,11 +2875,10 @@
     "scoringBaseline": {
       "timeSeconds": 3482,
       "attempts": 25086
-    },
-    "packs": []
+    }
   },
   {
-    "rank": 83,
+    "rank": 84,
     "name": "Kingdom of Miracalis (ILL)",
     "creators": "gdmiracle, skeletonlol",
     "id": "77452038",
@@ -2857,7 +2907,7 @@
     }
   },
   {
-    "rank": 84,
+    "rank": 85,
     "name": "Divine Geometry II",
     "creators": "ItzZap, Cyrillic",
     "id": "18598734",
@@ -2884,7 +2934,7 @@
     ]
   },
   {
-    "rank": 85,
+    "rank": 86,
     "name": "Discombobulation",
     "creators": "Lasandr_90",
     "id": "121997915",
@@ -2911,7 +2961,36 @@
     ]
   },
   {
-    "rank": 86,
+    "rank": 87,
+    "name": "Pyreasphyxia",
+    "creators": "CornWedge",
+    "id": "148333066",
+    "length": "47s",
+    "tps": 240,
+    "precision": 22278.51,
+    "iaPerSecond": "",
+    "ratio": "C45.1(6) SH18.1(4) W17.6(5) B8.7(2) R3.8(1) U3.4(1) SP3.3(1) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 4X35.5(2) 2X21.4(2) 3X21(4) 0.5X11.5(1) 1X10.6(1)",
+    "tags": [],
+    "tagOverrides": {},
+    "showcaseVideo": "https://www.youtube.com/watch?v=yrUArDry-ek",
+    "image": "",
+    "packs": [],
+    "victors": [
+      {
+        "name": "kyle1saurus",
+        "date": "2026-12-16",
+        "time": "54m 22s",
+        "attempts": 7818,
+        "video": "https://www.youtube.com/playlist?list=PLdZQCZX0TYxc"
+      }
+    ],
+    "scoringBaseline": {
+      "timeSeconds": 3262,
+      "attempts": 7818
+    }
+  },
+  {
+    "rank": 88,
     "name": "Infernoplex",
     "creators": "cheapyyyyy",
     "id": "141735424",
@@ -3005,7 +3084,36 @@
     }
   },
   {
-    "rank": 87,
+    "rank": 89,
+    "name": "SNIPERclub",
+    "creators": "vzSniperwolf",
+    "id": "152268747",
+    "length": "1m 27s",
+    "tps": 240,
+    "precision": "",
+    "iaPerSecond": "",
+    "ratio": "C52(13) SH18.1(7) W11.3(9) U9.6(6) B7.6(9) SP1.5(2) D8.8(2) S91.2(2) IM18.9(11) NM81.1(11) 0.5X45.4(13) 1X38.8(18) 2X10.1(11) 3X5.3(4) 4X0.3(2)",
+    "tags": [],
+    "tagOverrides": {},
+    "showcaseVideo": "https://www.youtube.com/watch?v=yvP6o4lE2Qs",
+    "image": "",
+    "packs": [],
+    "victors": [
+      {
+        "name": "kyle1saurus",
+        "date": "2026-12-13",
+        "time": "52m 10s",
+        "attempts": 6829,
+        "video": "https://www.youtube.com/playlist?list=PLG3anfX7rDcg"
+      }
+    ],
+    "scoringBaseline": {
+      "timeSeconds": 3130,
+      "attempts": 6829
+    }
+  },
+  {
+    "rank": 90,
     "name": "Bloodiest Water",
     "creators": "Skyyee, RMGD",
     "id": "144311881",
@@ -3041,7 +3149,7 @@
     }
   },
   {
-    "rank": 88,
+    "rank": 91,
     "name": "Blood in the Water (Unnerfed)",
     "creators": "Skyyee",
     "id": "83078578",
@@ -3142,7 +3250,7 @@
     }
   },
   {
-    "rank": 89,
+    "rank": 92,
     "name": "Live Kaya Reaction",
     "creators": "AnonIIExt",
     "id": "145332831",
@@ -3171,7 +3279,7 @@
     }
   },
   {
-    "rank": 90,
+    "rank": 93,
     "name": "Exmilitary",
     "creators": "cptsparg",
     "id": "124839843",
@@ -3200,7 +3308,7 @@
     }
   },
   {
-    "rank": 91,
+    "rank": 94,
     "name": "hell to play",
     "creators": "Arsenjeex",
     "id": "114100723",
@@ -3240,7 +3348,7 @@
     }
   },
   {
-    "rank": 92,
+    "rank": 95,
     "name": "Linquited",
     "creators": "Apocalipse",
     "id": "82450218",
@@ -3273,7 +3381,7 @@
     }
   },
   {
-    "rank": 93,
+    "rank": 96,
     "name": "The great undoing",
     "creators": "Anceps",
     "id": "147881540",
@@ -3308,7 +3416,7 @@
     }
   },
   {
-    "rank": 94,
+    "rank": 97,
     "name": "Chiangmai",
     "creators": "swansong & more",
     "id": "122897343",
@@ -3348,7 +3456,7 @@
     }
   },
   {
-    "rank": 95,
+    "rank": 98,
     "name": "Animal",
     "creators": "Aasu",
     "id": "145201963",
@@ -3376,7 +3484,7 @@
     ]
   },
   {
-    "rank": 96,
+    "rank": 99,
     "name": "Dead Inside",
     "creators": "adapti, 0483, loligd",
     "id": "147138558",
@@ -3402,7 +3510,7 @@
     }
   },
   {
-    "rank": 97,
+    "rank": 100,
     "name": "56",
     "creators": "syee, vyth",
     "id": "93453235",
@@ -3431,7 +3539,36 @@
     }
   },
   {
-    "rank": 98,
+    "rank": 101,
+    "name": "Surrealistic",
+    "creators": "SylenPaws, GumpingIt",
+    "id": "111168289",
+    "length": "2m 5s",
+    "tps": 240,
+    "precision": "",
+    "iaPerSecond": "",
+    "ratio": "C36.5(20) B22.7(15) SH21(16) W12.5(5) U7.4(11) D25.0(9) S75.0(9) IM31.1(18) NM68.9(18) 1X34.4(6) 0.5X30.4(5) 3X19.1(5) 4X8.7(2) 2X7.5(4)",
+    "tags": [],
+    "tagOverrides": {},
+    "showcaseVideo": "https://www.youtube.com/watch?v=JVVq4MXK3EY",
+    "image": "",
+    "packs": [],
+    "victors": [
+      {
+        "name": "kyle1saurus",
+        "date": "2026-12-15",
+        "time": "48m 51s",
+        "attempts": 4703,
+        "video": "https://www.youtube.com/playlist?list=PLaV2ujsdhfvs"
+      }
+    ],
+    "scoringBaseline": {
+      "timeSeconds": 2931,
+      "attempts": 4703
+    }
+  },
+  {
+    "rank": 102,
     "name": "Chaotic Circles (RMGD)",
     "creators": "RMGD, Kylra",
     "id": "148562055",
@@ -3470,7 +3607,7 @@
     }
   },
   {
-    "rank": 99,
+    "rank": 103,
     "name": "deadly processing",
     "creators": "Caner",
     "id": "144196527",
@@ -3497,7 +3634,7 @@
     }
   },
   {
-    "rank": 100,
+    "rank": 104,
     "name": "Satanic Palm Mutes (ILL)",
     "creators": "IiIOpTiCaLIiI, skeletonlol",
     "id": "122699857",
@@ -3531,7 +3668,7 @@
     }
   },
   {
-    "rank": 101,
+    "rank": 105,
     "name": "Planet Y (Unnerfed)",
     "creators": "adaptivetax, Chronos",
     "id": "136764121",
@@ -3566,7 +3703,7 @@
     }
   },
   {
-    "rank": 102,
+    "rank": 106,
     "name": "Chaotic Circles",
     "creators": "Kylra",
     "id": "15892568",
@@ -3602,7 +3739,7 @@
     }
   },
   {
-    "rank": 103,
+    "rank": 107,
     "name": "flaofret",
     "creators": "hexitine",
     "id": "114091323",
@@ -3636,7 +3773,7 @@
     }
   },
   {
-    "rank": 104,
+    "rank": 108,
     "name": "Glitching Television",
     "creators": "TheHardyGoD",
     "id": "138030707",
@@ -3662,7 +3799,7 @@
     }
   },
   {
-    "rank": 105,
+    "rank": 109,
     "name": "Necropolis v2",
     "creators": "skeletonlol, IIINePtunEIII",
     "id": "80457905",
@@ -3694,7 +3831,7 @@
     }
   },
   {
-    "rank": 106,
+    "rank": 110,
     "name": "Fredrick Survive II",
     "creators": "ZoliReal",
     "id": "151582319",
@@ -3729,7 +3866,7 @@
     }
   },
   {
-    "rank": 107,
+    "rank": 111,
     "name": "Nodependence",
     "creators": "TCTeam, dudodo",
     "id": "108789987",
@@ -3760,7 +3897,7 @@
     }
   },
   {
-    "rank": 108,
+    "rank": 112,
     "name": "Goldenous (Unnerfed)",
     "creators": "xristpro & more",
     "id": "125861426",
@@ -3786,7 +3923,7 @@
     "precision": 858.45
   },
   {
-    "rank": 109,
+    "rank": 113,
     "name": "PARALLEL UNIVERSE (Old)",
     "creators": "SilenceDTM",
     "id": "148108528",
@@ -3832,7 +3969,7 @@
     }
   },
   {
-    "rank": 110,
+    "rank": 114,
     "name": "Realm of 2010 (1P)",
     "creators": "BunnyClowmy",
     "id": "148304188",
@@ -3857,7 +3994,7 @@
     "packs": []
   },
   {
-    "rank": 111,
+    "rank": 115,
     "name": "joke submission",
     "creators": "maxfs",
     "id": "67854544",
@@ -3887,7 +4024,7 @@
     ]
   },
   {
-    "rank": 112,
+    "rank": 116,
     "name": "Hard Flying 3",
     "creators": "MakiaYT",
     "id": "144280574",
@@ -3936,7 +4073,7 @@
     }
   },
   {
-    "rank": 113,
+    "rank": 117,
     "name": "Snow Dynasty",
     "creators": "P4rax",
     "id": "138152649",
@@ -3986,7 +4123,7 @@
     }
   },
   {
-    "rank": 114,
+    "rank": 118,
     "name": "IFBTMMLSASTIWDIG",
     "creators": "Alitheia & more",
     "id": "135872989",
@@ -4015,7 +4152,7 @@
     }
   },
   {
-    "rank": 115,
+    "rank": 119,
     "name": "Eddies Castle",
     "creators": "EddiesEpic",
     "id": "129113296",
@@ -4049,7 +4186,7 @@
     ]
   },
   {
-    "rank": 116,
+    "rank": 120,
     "name": "Pricey Circles",
     "creators": "Bukkk",
     "id": "79833207",
@@ -4089,7 +4226,7 @@
     }
   },
   {
-    "rank": 117,
+    "rank": 121,
     "name": "regularity",
     "creators": "Starz879",
     "id": "134439124",
@@ -4118,7 +4255,43 @@
     ]
   },
   {
-    "rank": 118,
+    "rank": 122,
+    "name": "Relife 2019",
+    "creators": "AuraXalaiv, Migueword",
+    "id": "153923604",
+    "length": "3m 18s",
+    "tps": 240,
+    "precision": 680,
+    "iaPerSecond": "",
+    "ratio": "SH32(15) C24.6(11) W17.7(11) B9.3(5) R9.2(4) U7.1(4) D3.9(37) S96.1(37) IM0.0(0) NM100.0(0) 0.5X70.9(16) 2X13.9(9) 1X9.5(4) 3X5.8(9)",
+    "tags": [],
+    "tagOverrides": {},
+    "showcaseVideo": "https://www.youtube.com/watch?v=i7wPy4H9hYA",
+    "image": "",
+    "packs": [],
+    "victors": [
+      {
+        "name": "SparklyJolt",
+        "date": "2021-08-06",
+        "time": "",
+        "attempts": 0,
+        "video": "https://x.com/SparklyJolt/status/1423685874718490627"
+      },
+      {
+        "name": "kyle1saurus",
+        "date": "2026-12-13",
+        "time": "51m 6s",
+        "attempts": 6952,
+        "video": "https://www.youtube.com/playlist?list=PLDGLFY9mpv2s"
+      }
+    ],
+    "scoringBaseline": {
+      "timeSeconds": 3066,
+      "attempts": 6952
+    }
+  },
+  {
+    "rank": 123,
     "name": "The Disturbance",
     "creators": "cheapyyyyy",
     "id": "142171106",
@@ -4187,7 +4360,36 @@
     ]
   },
   {
-    "rank": 119,
+    "rank": 124,
+    "name": "Sphere Eye",
+    "creators": "Apocalipse",
+    "id": "81780918",
+    "length": "1m 22s",
+    "tps": 315,
+    "precision": "",
+    "iaPerSecond": "",
+    "ratio": "C66.3(15) SH17.2(11) B10.6(9) U5.9(7) D0.0(0) S100.0(0) IM0.2(6) NM99.8(6) 1X42.4(11) 0.5X27.4(8) 3X19.9(7) 2X10.4(12)",
+    "tags": [],
+    "tagOverrides": {},
+    "showcaseVideo": "https://www.youtube.com/watch?v=fuU56nLRue8",
+    "image": "",
+    "packs": [],
+    "victors": [
+      {
+        "name": "kyle1saurus",
+        "date": "2026-12-09",
+        "time": "44m 32s",
+        "attempts": 3756,
+        "video": "https://youtu.be/33AD3HDAXMM"
+      }
+    ],
+    "scoringBaseline": {
+      "timeSeconds": 2672,
+      "attempts": 3756
+    }
+  },
+  {
+    "rank": 125,
     "name": "Slaughterhouse II",
     "creators": "IcEDCave",
     "id": "27690219",
@@ -4232,7 +4434,7 @@
     ]
   },
   {
-    "rank": 120,
+    "rank": 126,
     "name": "Bad Times G",
     "creators": "Danyko & more",
     "id": "63711033",
@@ -4266,7 +4468,7 @@
     "precision": 356.5
   },
   {
-    "rank": 121,
+    "rank": 127,
     "name": "Rampant Circles (1P)",
     "creators": "NXISE",
     "id": "https://cdn.discordapp.com/attachments/1533548909090177105/1553914146339295353/Rampant_Circles_1P.gmd?ex=6abafad2&is=6ab9a952&hm=6422afe677d68d0383b7e262ea8debb5eba9fbbb2904a238fb572feb560adc2a&",
@@ -4292,7 +4494,7 @@
     }
   },
   {
-    "rank": 122,
+    "rank": 128,
     "name": "XANE GETS SEQUELL",
     "creators": "ProgNostico",
     "id": "138689383",
@@ -4317,7 +4519,7 @@
     "packs": []
   },
   {
-    "rank": 123,
+    "rank": 129,
     "name": "BtSk Legend (RMGD)",
     "creators": "BtSiK",
     "id": "144178276",
@@ -4342,7 +4544,7 @@
     "packs": []
   },
   {
-    "rank": 124,
+    "rank": 130,
     "name": "Green World",
     "creators": "thegqc, saRy & more",
     "id": "101089817",
@@ -4390,7 +4592,7 @@
     }
   },
   {
-    "rank": 125,
+    "rank": 131,
     "name": "Marble Caverns",
     "creators": "VoidedArchive",
     "id": "126401253",
@@ -4415,7 +4617,7 @@
     "packs": []
   },
   {
-    "rank": 126,
+    "rank": 132,
     "name": "Satans Circles Redux (1P)",
     "creators": "ItzCheesy",
     "id": "145491516",
@@ -4470,7 +4672,7 @@
     }
   },
   {
-    "rank": 127,
+    "rank": 133,
     "name": "Porq Legend IV",
     "creators": "Porqkyp",
     "id": "73866070",
@@ -4517,7 +4719,35 @@
     }
   },
   {
-    "rank": 128,
+    "rank": 134,
+    "name": "Plushie Legend",
+    "creators": "realplushieee",
+    "id": "148765252",
+    "length": "1m 36s",
+    "tps": 660,
+    "iaPerSecond": "",
+    "ratio": "W37.6(6) SH37.2(5) B18.8(2) C4.6(1) U1.8(1) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 0.5X69.4(2) 3X30(2) 1X0.6(1)",
+    "showcaseVideo": "https://youtu.be/9Er7NGnQACg",
+    "image": "",
+    "packs": [
+      "Legend Pack"
+    ],
+    "victors": [
+      {
+        "name": "Anceps",
+        "date": "2026-11-05",
+        "time": "35m 13s",
+        "attempts": 98591,
+        "video": "https://youtu.be/kkkCsB-STho"
+      }
+    ],
+    "scoringBaseline": {
+      "timeSeconds": 2113,
+      "attempts": 98591
+    }
+  },
+  {
+    "rank": 135,
     "name": "World Render",
     "creators": "AngelEffect",
     "id": "118059486",
@@ -4580,7 +4810,7 @@
     }
   },
   {
-    "rank": 129,
+    "rank": 136,
     "name": "GXXDNXGHT",
     "creators": "glitchi",
     "id": "126063960",
@@ -4620,7 +4850,7 @@
     }
   },
   {
-    "rank": 130,
+    "rank": 137,
     "name": "Rikkachet Love",
     "creators": "AngelEffect",
     "id": "120306904",
@@ -4669,7 +4899,7 @@
     "precision": 330.4
   },
   {
-    "rank": 131,
+    "rank": 138,
     "name": "Io",
     "creators": "HIROST",
     "id": "141700670",
@@ -4705,7 +4935,7 @@
     }
   },
   {
-    "rank": 132,
+    "rank": 139,
     "name": "Zap legend",
     "creators": "ItzZap",
     "id": "150312967",
@@ -4736,7 +4966,7 @@
     ]
   },
   {
-    "rank": 133,
+    "rank": 140,
     "name": "Ton 618 PML",
     "creators": "Arctic, Pooooooooooooch",
     "id": "151188698",
@@ -4778,7 +5008,7 @@
     }
   },
   {
-    "rank": 134,
+    "rank": 141,
     "name": "Planet Y",
     "creators": "adapti, chronosify2",
     "id": "138001198",
@@ -4810,7 +5040,7 @@
     }
   },
   {
-    "rank": 135,
+    "rank": 142,
     "name": "chordjack famr",
     "creators": "Redacted Player #1",
     "id": "144615435",
@@ -4849,7 +5079,7 @@
     "packs": []
   },
   {
-    "rank": 136,
+    "rank": 143,
     "name": "YTRAKUSS (1P)",
     "creators": "Sleepypann, ItsRobianny",
     "id": "147560896",
@@ -4883,7 +5113,7 @@
     }
   },
   {
-    "rank": 137,
+    "rank": 144,
     "name": "Cyber Raptor (Unnerfed)",
     "creators": "Robotition & more",
     "id": "86038554",
@@ -4960,7 +5190,7 @@
     }
   },
   {
-    "rank": 138,
+    "rank": 145,
     "name": "Perdition",
     "creators": "SylenPaws",
     "id": "145109287",
@@ -5009,7 +5239,7 @@
     }
   },
   {
-    "rank": 139,
+    "rank": 146,
     "name": "1450",
     "creators": "1450",
     "id": "141611055",
@@ -5036,7 +5266,7 @@
     }
   },
   {
-    "rank": 140,
+    "rank": 147,
     "name": "Slaughterhouse II (RMGD)",
     "creators": "icedcave, RMGD",
     "id": "146193959",
@@ -5064,7 +5294,7 @@
     ]
   },
   {
-    "rank": 141,
+    "rank": 148,
     "name": "Incommodiousness",
     "creators": "Thycket & more",
     "id": "79449270",
@@ -5107,17 +5337,24 @@
     "precision": 326.8
   },
   {
-    "rank": 142,
+    "rank": 149,
     "name": "Dehumanization Dance",
     "creators": "Nick24, Anaya",
     "id": "145928521",
     "length": "6m 19s",
     "tps": 240,
+    "precision": "",
     "iaPerSecond": "",
     "ratio": "C50.7(64) W49.3(64) D85.4(64) S14.6(64) IM0.0(0) NM100.0(0) 0.5X50.7(65) 3X49.3(64)",
+    "tags": [
+      "2P"
+    ],
+    "tagOverrides": {},
     "showcaseVideo": "",
     "image": "",
-    "packs": [],
+    "packs": [
+      "Sakupen Pack"
+    ],
     "victors": [
       {
         "name": "kyle1saurus",
@@ -5130,13 +5367,10 @@
     "scoringBaseline": {
       "timeSeconds": 5028,
       "attempts": 37264
-    },
-    "tags": [
-      "2P"
-    ]
+    }
   },
   {
-    "rank": 143,
+    "rank": 150,
     "name": "ICE Carbon Destiny",
     "creators": "Chicharito52",
     "id": "141594975",
@@ -5187,20 +5421,23 @@
     }
   },
   {
-    "rank": 144,
+    "rank": 151,
     "name": "John Wave Trials",
     "creators": "Mr. Happy Junior, OddMod",
     "id": "144285423",
     "length": "2m 10s",
     "tps": 4000,
+    "precision": "",
     "iaPerSecond": "",
     "ratio": "W99(1) C1(1) D9.0(1) S91.0(1) IM0.0(0) NM100.0(0) 0.5X44.2(4) 1X16.5(2) 3X16(3) 4X14.9(1) 2X8.4(3)",
+    "tags": [],
+    "tagOverrides": {},
     "showcaseVideo": "",
     "image": "",
     "packs": [
       "Brainrotted Pack",
       "SupremeSDB's Favorite Pack",
-      "One Gamemode Pack"
+      "One Gamemode Pack II"
     ],
     "victors": [
       {
@@ -5238,7 +5475,7 @@
     }
   },
   {
-    "rank": 145,
+    "rank": 152,
     "name": "Singularity (Redacted Player #1)",
     "creators": "070, Redacted Player #1",
     "id": "139503221",
@@ -5266,35 +5503,7 @@
     ]
   },
   {
-    "rank": 146,
-    "name": "Plushie Legend",
-    "creators": "realplushieee",
-    "id": "148765252",
-    "length": "1m 36s",
-    "tps": 660,
-    "iaPerSecond": "",
-    "ratio": "W37.6(6) SH37.2(5) B18.8(2) C4.6(1) U1.8(1) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 0.5X69.4(2) 3X30(2) 1X0.6(1)",
-    "showcaseVideo": "https://youtu.be/9Er7NGnQACg",
-    "image": "",
-    "packs": [
-      "Legend Pack"
-    ],
-    "victors": [
-      {
-        "name": "Anceps",
-        "date": "2026-11-05",
-        "time": "35m 13s",
-        "attempts": 98591,
-        "video": "https://youtu.be/kkkCsB-STho"
-      }
-    ],
-    "scoringBaseline": {
-      "timeSeconds": 2113,
-      "attempts": 98591
-    }
-  },
-  {
-    "rank": 147,
+    "rank": 153,
     "name": "Ouranophobia",
     "creators": "V420PER",
     "id": "137533659",
@@ -5325,17 +5534,22 @@
     }
   },
   {
-    "rank": 148,
+    "rank": 154,
     "name": "Monochrome Wave in Hell",
     "creators": "Gurt63, kyle1saurus",
     "id": "150911244",
     "length": "9m 47s",
     "tps": 240,
+    "precision": "",
     "iaPerSecond": "",
     "ratio": "W100(0) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 0.5X81.5(37) 4X8.4(18) 1X5.1(24) 2X2.9(24) 3X2.2(24)",
+    "tags": [],
+    "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=ZIEIPePFVcM",
     "image": "",
-    "packs": [],
+    "packs": [
+      "One Gamemode Pack II"
+    ],
     "victors": [
       {
         "name": "kyle1saurus",
@@ -5351,7 +5565,7 @@
     }
   },
   {
-    "rank": 149,
+    "rank": 155,
     "name": "InFierNoPoLis",
     "creators": "IIZebII, kyle1saurus",
     "id": "150907536",
@@ -5377,7 +5591,7 @@
     }
   },
   {
-    "rank": 150,
+    "rank": 156,
     "name": "a message to rainn",
     "creators": "DubbyBall",
     "id": "79406868",
@@ -5404,7 +5618,7 @@
     }
   },
   {
-    "rank": 151,
+    "rank": 157,
     "name": "The Last Hour",
     "creators": "iterremotin, jojo989",
     "id": "148827742",
@@ -5445,7 +5659,7 @@
     }
   },
   {
-    "rank": 152,
+    "rank": 158,
     "name": "supreme t7b 7din",
     "creators": "RMGD, kyle1saurus",
     "id": "151002517",
@@ -5471,7 +5685,7 @@
     }
   },
   {
-    "rank": 153,
+    "rank": 159,
     "name": "Wrath of the Anubis",
     "creators": "KidJolly, kyle1saurus",
     "id": "150634809",
@@ -5500,7 +5714,7 @@
     ]
   },
   {
-    "rank": 154,
+    "rank": 160,
     "name": "silent lake of lava",
     "creators": "2tim, kyle1saurus",
     "id": "151048687",
@@ -5529,7 +5743,7 @@
     ]
   },
   {
-    "rank": 155,
+    "rank": 161,
     "name": "silent processing (swiftsneak)",
     "creators": "swiftsneak",
     "id": "130480063",
@@ -5558,7 +5772,7 @@
     "precision": 927.2
   },
   {
-    "rank": 156,
+    "rank": 162,
     "name": "Sonic Processing",
     "creators": "",
     "id": "126401161",
@@ -5590,7 +5804,7 @@
     ]
   },
   {
-    "rank": 157,
+    "rank": 163,
     "name": "Deadtone Symphony",
     "creators": "cheapyyyyy, kyle1saurus",
     "id": "147176256",
@@ -5617,7 +5831,7 @@
     ]
   },
   {
-    "rank": 158,
+    "rank": 164,
     "name": "Colorless Television",
     "creators": "TheHardyGoD",
     "id": "136163536",
@@ -5644,7 +5858,7 @@
     "precision": 1820.84
   },
   {
-    "rank": 159,
+    "rank": 165,
     "name": "The Twilight Zone (ILL)",
     "creators": "IiIOpTiCaLIiI, skeletonlol",
     "id": "122700146",
@@ -5687,16 +5901,22 @@
     }
   },
   {
-    "rank": 160,
+    "rank": 166,
     "name": "von geometry",
     "creators": "RMGD",
     "id": "149999154",
     "length": "5m 13s",
     "tps": 120,
+    "precision": "",
+    "iaPerSecond": "",
     "ratio": "C100(0) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 0.5X100(1)",
+    "tags": [],
+    "tagOverrides": {},
     "showcaseVideo": "",
     "image": "",
-    "packs": [],
+    "packs": [
+      "Repetitive Pack"
+    ],
     "victors": [
       {
         "name": "Anceps",
@@ -5712,7 +5932,7 @@
     }
   },
   {
-    "rank": 161,
+    "rank": 167,
     "name": "6p5 nights pollapo",
     "creators": "sharpiesmell, NotSoExotic",
     "id": "93508252",
@@ -5748,7 +5968,7 @@
     ]
   },
   {
-    "rank": 162,
+    "rank": 168,
     "name": "supremesdb tob odin X",
     "creators": "RMGD",
     "id": "149204805",
@@ -5779,7 +5999,7 @@
     ]
   },
   {
-    "rank": 163,
+    "rank": 169,
     "name": "Nivel de Silencio (ILL)",
     "creators": "2A0L0I3, Zzhansa",
     "id": "140475229",
@@ -5812,7 +6032,7 @@
     }
   },
   {
-    "rank": 164,
+    "rank": 170,
     "name": "Redemption",
     "creators": "AnonIIExt",
     "id": "84209251",
@@ -5838,7 +6058,7 @@
     "precision": 629.5
   },
   {
-    "rank": 165,
+    "rank": 171,
     "name": "water world IN HELL",
     "creators": "cheapyyyyy, kyle1saurus",
     "id": "147351183",
@@ -5864,7 +6084,7 @@
     "precision": 348.6
   },
   {
-    "rank": 166,
+    "rank": 172,
     "name": "Lucidia (Unnerfed)",
     "creators": "2A0L0I3, AuraXalaiv",
     "id": "80523469",
@@ -5935,7 +6155,7 @@
     }
   },
   {
-    "rank": 167,
+    "rank": 173,
     "name": "Ancbath v2 (Impossible)",
     "creators": "Riot & more, Anceps, RMGD",
     "id": "152279181",
@@ -5962,7 +6182,42 @@
     }
   },
   {
-    "rank": 168,
+    "rank": 174,
+    "name": "CyclycLOLcyclyc",
+    "creators": "GDTecnni",
+    "id": "153661876",
+    "length": "4m 25s",
+    "tps": 480,
+    "precision": "",
+    "iaPerSecond": "",
+    "ratio": "W42.9(36) C37.9(17) SH8.1(33) U4.5(20) SP3.1(9) B2.5(8) R1.1(3) D4.8(4) S95.2(4) IM0.0(0) NM100.0(0) 0.5X41.8(23) 2X25.4(18) 1X16.3(7) 3X12.6(14) 4X3.8(11)",
+    "tags": [
+      "Timings",
+      "Alignments"
+    ],
+    "tagOverrides": {
+      "gamemode:ufo": true,
+      "fast-paced": false
+    },
+    "showcaseVideo": "https://youtu.be/NZhRvUW-fG0",
+    "image": "",
+    "packs": [],
+    "victors": [
+      {
+        "name": "Anceps",
+        "date": "2026-12-09",
+        "time": "59m 28s",
+        "attempts": 17353,
+        "video": "https://youtu.be/v3T0NBWidEc"
+      }
+    ],
+    "scoringBaseline": {
+      "timeSeconds": 3568,
+      "attempts": 17353
+    }
+  },
+  {
+    "rank": 175,
     "name": "The Descended (Unnerfed)",
     "creators": "BoomBlox555",
     "id": "77338939",
@@ -5990,7 +6245,7 @@
     ]
   },
   {
-    "rank": 169,
+    "rank": 176,
     "name": "Silent Time Machine",
     "creators": "jojo989",
     "id": "87030038",
@@ -6026,7 +6281,7 @@
     }
   },
   {
-    "rank": 170,
+    "rank": 177,
     "name": "Aleph 0",
     "creators": "VippyGD",
     "id": "152689649",
@@ -6042,7 +6297,9 @@
     "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=v7SS2yCz3tc",
     "image": "",
-    "packs": [],
+    "packs": [
+      "One Gamemode Pack II"
+    ],
     "victors": [
       {
         "name": "Anceps",
@@ -6058,7 +6315,7 @@
     }
   },
   {
-    "rank": 171,
+    "rank": 178,
     "name": "Omega Circles",
     "creators": "HackedHardest",
     "id": "30915305",
@@ -6096,7 +6353,7 @@
     }
   },
   {
-    "rank": 172,
+    "rank": 179,
     "name": "NU Silent Skrillex",
     "creators": "DiosselMusic",
     "id": "73753976",
@@ -6135,7 +6392,7 @@
     }
   },
   {
-    "rank": 173,
+    "rank": 180,
     "name": "Silent Skrillex",
     "creators": "DiosselMusic",
     "id": "73836744",
@@ -6183,7 +6440,7 @@
     }
   },
   {
-    "rank": 174,
+    "rank": 181,
     "name": "Silent Circles",
     "creators": "Cyrillic, TheRealSailent",
     "id": "12169905",
@@ -6199,7 +6456,8 @@
       "Pre-2.1"
     ],
     "tagOverrides": {
-      "gamemode:cube": false
+      "gamemode:cube": false,
+      "fast-paced": true
     },
     "showcaseVideo": "https://youtu.be/gJlP-V1DCfo",
     "image": "",
@@ -6251,6 +6509,13 @@
         "time": "1h 20m 58s",
         "attempts": 31038,
         "video": "https://youtu.be/s0Q4zlv3gQ0"
+      },
+      {
+        "name": "Stereogamer992",
+        "date": "2026-12-16",
+        "time": "47m 5s",
+        "attempts": 36073,
+        "video": "https://www.youtube.com/live/0lpGzua5GAw"
       }
     ],
     "scoringBaseline": {
@@ -6259,7 +6524,7 @@
     }
   },
   {
-    "rank": 175,
+    "rank": 182,
     "name": "Element 111 Rg Full",
     "creators": "Morta1l & more",
     "id": "104558472",
@@ -6291,7 +6556,7 @@
     }
   },
   {
-    "rank": 176,
+    "rank": 183,
     "name": "Deadly Supersonic",
     "creators": "YoshiSDK",
     "id": "78799853",
@@ -6335,7 +6600,7 @@
     ]
   },
   {
-    "rank": 177,
+    "rank": 184,
     "name": "Deadly Silent Club",
     "creators": "gw roadmc2",
     "id": "126241846",
@@ -6384,7 +6649,7 @@
     }
   },
   {
-    "rank": 178,
+    "rank": 185,
     "name": "Parathesia",
     "creators": "slacktoaster",
     "id": "122521696",
@@ -6433,7 +6698,7 @@
     }
   },
   {
-    "rank": 179,
+    "rank": 186,
     "name": "Sad Santa",
     "creators": "070",
     "id": "66424814",
@@ -6498,7 +6763,7 @@
     ]
   },
   {
-    "rank": 180,
+    "rank": 187,
     "name": "kaleidoscope",
     "creators": "SureFir3",
     "id": "146992864",
@@ -6538,7 +6803,67 @@
     }
   },
   {
-    "rank": 181,
+    "rank": 188,
+    "name": "TOY              CAR",
+    "creators": "arlyivy",
+    "id": "88769709",
+    "length": "1m 36s",
+    "tps": 233,
+    "precision": "",
+    "iaPerSecond": "",
+    "ratio": "C77.9(12) SH11.5(9) B10.6(5) D0.0(0) S100.0(0) IM38.0(5) NM62.0(5) 1X100(1)",
+    "tags": [],
+    "tagOverrides": {},
+    "showcaseVideo": "",
+    "image": "",
+    "packs": [],
+    "victors": [
+      {
+        "name": "kyle1saurus",
+        "date": "2026-12-15",
+        "time": "34m 23s",
+        "attempts": 2777,
+        "video": "https://youtu.be/86HxHEQI_sk"
+      }
+    ],
+    "scoringBaseline": {
+      "timeSeconds": 2063,
+      "attempts": 2777
+    }
+  },
+  {
+    "rank": 189,
+    "name": "joy",
+    "creators": "SureFir3",
+    "id": "93963984",
+    "length": "1m 2s",
+    "tps": 241,
+    "precision": "",
+    "iaPerSecond": "",
+    "ratio": "C66.5(1) W33.5(1) D75.6(1) S24.4(1) IM0.0(0) NM100.0(0) 0.5X62.4(2) 4X30.4(6) 3X3.8(1) 1X2.4(4) 2X1(3)",
+    "tags": [
+      "2P"
+    ],
+    "tagOverrides": {},
+    "showcaseVideo": "https://www.youtube.com/watch?v=AjGBHOYY4lA",
+    "image": "",
+    "packs": [],
+    "victors": [
+      {
+        "name": "kyle1saurus",
+        "date": "2026-12-09",
+        "time": "36m 5s",
+        "attempts": 13968,
+        "video": "https://youtu.be/LB1S7NN42WY"
+      }
+    ],
+    "scoringBaseline": {
+      "timeSeconds": 2165,
+      "attempts": 13968
+    }
+  },
+  {
+    "rank": 190,
     "name": "Mid Life Crisis",
     "creators": "Uwuniper",
     "id": "114813427",
@@ -6575,7 +6900,7 @@
     ]
   },
   {
-    "rank": 182,
+    "rank": 191,
     "name": "ephemeral geometry",
     "creators": "sharpiesmell",
     "id": "147765421",
@@ -6619,17 +6944,24 @@
     }
   },
   {
-    "rank": 183,
+    "rank": 192,
     "name": "Bye Level",
     "creators": "jongaminggd",
     "id": "71160956",
     "length": "31s",
     "tps": 360,
+    "precision": "",
     "iaPerSecond": "",
     "ratio": "W48.5(2) C33.5(1) SH17.9(3) D21.5(1) S78.5(0) IM0.0(0) NM100.0(0) 0.5X39.7(5) 1X26.5(4) 4X15.3(3) 2X14.4(4) 3X4.1(2)",
+    "tags": [
+      "2P"
+    ],
+    "tagOverrides": {},
     "showcaseVideo": "https://youtu.be/GRVh6XyrdZE",
     "image": "",
-    "packs": [],
+    "packs": [
+      "SLL Nine Circles Pack"
+    ],
     "victors": [
       {
         "name": "RMGD",
@@ -6650,13 +6982,10 @@
     "scoringBaseline": {
       "timeSeconds": 1215,
       "attempts": 12471
-    },
-    "tags": [
-      "2P"
-    ]
+    }
   },
   {
-    "rank": 184,
+    "rank": 193,
     "name": "Satanic Palm Mutes (ILL, Old)",
     "creators": "IiIOpTiCaLIiI, skeletonlol",
     "id": "https://discord.com/channels/598711655077249054/1426358508592431224/1426358508592431224",
@@ -6690,7 +7019,7 @@
     }
   },
   {
-    "rank": 185,
+    "rank": 194,
     "name": "Rampant Circles (1p, Nerf, Old ILL)",
     "creators": "NXISE",
     "id": "132997477",
@@ -6722,7 +7051,7 @@
     "packs": []
   },
   {
-    "rank": 186,
+    "rank": 195,
     "name": "Relife 2020",
     "creators": "AuraXalaiv",
     "id": "144792056",
@@ -6789,7 +7118,7 @@
     "packs": []
   },
   {
-    "rank": 187,
+    "rank": 196,
     "name": "Scatmans worlD",
     "creators": "le0iumgmd",
     "id": "132758245",
@@ -6822,7 +7151,7 @@
     }
   },
   {
-    "rank": 188,
+    "rank": 197,
     "name": "Formosa (Debuff)",
     "creators": "eightos, Statera",
     "id": "147445175",
@@ -6890,7 +7219,7 @@
     }
   },
   {
-    "rank": 189,
+    "rank": 198,
     "name": "Medusa",
     "creators": "cheapyyyyy",
     "id": "142025716",
@@ -6929,7 +7258,36 @@
     }
   },
   {
-    "rank": 190,
+    "rank": 199,
+    "name": "Crystal Dunes",
+    "creators": "thegqc, scarlllet, 74wk",
+    "id": "95046042",
+    "length": "48s",
+    "tps": 888,
+    "precision": "",
+    "iaPerSecond": "",
+    "ratio": "B37.7(1) C29.1(3) SH19.1(2) W14.1(2) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 0.5X99.9(2) 1X0.1(1)",
+    "tags": [],
+    "tagOverrides": {},
+    "showcaseVideo": "https://www.youtube.com/watch?v=qGyap1eeJJg",
+    "image": "",
+    "packs": [],
+    "victors": [
+      {
+        "name": "kyle1saurus",
+        "date": "2026-12-09",
+        "time": "32m 9s",
+        "attempts": 5258,
+        "video": "https://www.youtube.com/playlist?list=PLE1zgqrnGoRs"
+      }
+    ],
+    "scoringBaseline": {
+      "timeSeconds": 1929,
+      "attempts": 5258
+    }
+  },
+  {
+    "rank": 200,
     "name": "Phone Call",
     "creators": "TheHardyGoD",
     "id": "132952525",
@@ -6962,7 +7320,7 @@
     }
   },
   {
-    "rank": 191,
+    "rank": 201,
     "name": "Silent Out Circles D (Fix)",
     "creators": "7300",
     "id": "139730094",
@@ -7003,7 +7361,7 @@
     }
   },
   {
-    "rank": 192,
+    "rank": 202,
     "name": "Dark Nightmares",
     "creators": "Blazek & more",
     "id": "144851821",
@@ -7048,7 +7406,7 @@
     }
   },
   {
-    "rank": 193,
+    "rank": 203,
     "name": "Satanic Palm Mutes (ILL, No Dual)",
     "creators": "lilOpTiCaLlil",
     "id": "148178761",
@@ -7088,7 +7446,7 @@
     }
   },
   {
-    "rank": 194,
+    "rank": 204,
     "name": "Panic",
     "creators": "Tornabro & more",
     "id": "149615675",
@@ -7114,7 +7472,7 @@
     }
   },
   {
-    "rank": 195,
+    "rank": 205,
     "name": "Monroy Force in Hell",
     "creators": "AserejeJaDeJeOG, kyle1saurus",
     "id": "150579945",
@@ -7143,7 +7501,7 @@
     }
   },
   {
-    "rank": 196,
+    "rank": 206,
     "name": "element 117 ts",
     "creators": "FSLB",
     "id": "138017001",
@@ -7169,7 +7527,7 @@
     }
   },
   {
-    "rank": 197,
+    "rank": 207,
     "name": "Haunted Corridor (Old)",
     "creators": "KaotikJumper & more",
     "id": "124228891",
@@ -7204,7 +7562,7 @@
     ]
   },
   {
-    "rank": 198,
+    "rank": 208,
     "name": "Puhastustules",
     "creators": "1Madjack1",
     "id": "124204880",
@@ -7237,7 +7595,7 @@
     }
   },
   {
-    "rank": 199,
+    "rank": 209,
     "name": "Realm Of Bloodshadow (Old)",
     "creators": "gdmiracle",
     "id": "82545468",
@@ -7275,7 +7633,7 @@
     "precision": 1096.44
   },
   {
-    "rank": 200,
+    "rank": 210,
     "name": "The Crossroads III",
     "creators": "Sequoias",
     "id": "72711828",
@@ -7304,7 +7662,7 @@
     ]
   },
   {
-    "rank": 201,
+    "rank": 211,
     "name": "Thermal Radiation",
     "creators": "Windogs",
     "id": "74208521",
@@ -7361,7 +7719,7 @@
     }
   },
   {
-    "rank": 202,
+    "rank": 212,
     "name": "Deadly Silent Ego",
     "creators": "porygon z",
     "id": "121550287",
@@ -7388,17 +7746,24 @@
     }
   },
   {
-    "rank": 203,
+    "rank": 213,
     "name": "EGYPTIAN HORRORS",
     "creators": "CarterTraywick",
     "id": "146476402",
     "length": "31s",
     "tps": 240,
+    "precision": "",
     "iaPerSecond": "",
     "ratio": "W100(0) D93.9(1) S6.1(0) IM0.0(0) NM100.0(0) 0.5X100(1)",
+    "tags": [
+      "2P"
+    ],
+    "tagOverrides": {},
     "showcaseVideo": "",
     "image": "",
-    "packs": [],
+    "packs": [
+      "One Gamemode Pack II"
+    ],
     "victors": [
       {
         "name": "CarterTraywick",
@@ -7418,13 +7783,10 @@
     "scoringBaseline": {
       "timeSeconds": 3783,
       "attempts": 88257
-    },
-    "tags": [
-      "2P"
-    ]
+    }
   },
   {
-    "rank": 204,
+    "rank": 214,
     "name": "M0NOCHROM3",
     "creators": "averybman, bukitt",
     "id": "126630142",
@@ -7452,52 +7814,7 @@
     ]
   },
   {
-    "rank": 205,
-    "name": "Calcium Hydroxide",
-    "creators": "shirasuQK",
-    "id": "92269608",
-    "length": "43s",
-    "tps": 240,
-    "precision": "",
-    "iaPerSecond": "",
-    "ratio": "W65.8(1) C18.7(1) B8.7(1) SH6.8(1) D82.1(1) S17.9(0) IM0.0(0) NM100.0(0) 0.5X54.8(4) 3X27.6(3) 1X17.6(2)",
-    "tags": [
-      "2P"
-    ],
-    "tagOverrides": {},
-    "showcaseVideo": "https://www.youtube.com/watch?v=aTqmbRhmfOc",
-    "image": "",
-    "packs": [],
-    "victors": [
-      {
-        "name": "kyle1saurus",
-        "date": "2026-08-30",
-        "time": "1h 12m 43s",
-        "attempts": 22343,
-        "video": "https://www.youtube.com/playlist?list=PLbQ2XUgcqehs"
-      },
-      {
-        "name": "RMGD",
-        "date": "2026-09-07",
-        "time": "33m 22s",
-        "attempts": 16148,
-        "video": "https://youtu.be/RvkkbY0xGGk"
-      },
-      {
-        "name": "kyle1saurus",
-        "date": "2026-12-07T01:58:25Z",
-        "time": "17m 7s",
-        "attempts": 4278,
-        "video": "https://youtu.be/D1-xEIalgS0"
-      }
-    ],
-    "scoringBaseline": {
-      "timeSeconds": 2002,
-      "attempts": 16148
-    }
-  },
-  {
-    "rank": 206,
+    "rank": 215,
     "name": "trekking",
     "creators": "DiaCreeper, kangerlussuaq",
     "id": "145636839",
@@ -7524,7 +7841,7 @@
     ]
   },
   {
-    "rank": 207,
+    "rank": 216,
     "name": "Fredrick Survive (Unnerfed)",
     "creators": "ZoliReal",
     "id": "133258360",
@@ -7574,7 +7891,7 @@
     }
   },
   {
-    "rank": 208,
+    "rank": 217,
     "name": "Devilicide",
     "creators": "Yumemalware",
     "id": "139394939",
@@ -7601,7 +7918,7 @@
     "precision": 301.6
   },
   {
-    "rank": 209,
+    "rank": 218,
     "name": "spam experiment",
     "creators": "KaiGuy",
     "id": "139741311",
@@ -7628,7 +7945,7 @@
     }
   },
   {
-    "rank": 210,
+    "rank": 219,
     "name": "CT in Hell",
     "creators": "RMGD, kyle1saurus",
     "id": "150815345",
@@ -7670,7 +7987,7 @@
     }
   },
   {
-    "rank": 211,
+    "rank": 220,
     "name": "Slaughters Hell",
     "creators": "IIZebII",
     "id": "136006378",
@@ -7695,7 +8012,7 @@
     "packs": []
   },
   {
-    "rank": 212,
+    "rank": 221,
     "name": "Silent Nightfall DX",
     "creators": "RMGD",
     "id": "144257309",
@@ -7726,58 +8043,7 @@
     }
   },
   {
-    "rank": 213,
-    "name": "Chaotic Circles XII",
-    "creators": "Nox Eternis",
-    "id": "115930714",
-    "length": "1m 30s",
-    "tps": 540,
-    "precision": "",
-    "iaPerSecond": "",
-    "ratio": "W52.2(3) B19(1) SH14.4(2) R13.9(1) C0.5(0) D7.0(2) S93.0(2) IM2.8(1) NM97.2(1) 0.5X76.2(5) 3X19.8(4) 2X2.3(3) 1X1.7(2)",
-    "tags": [
-      "Circles",
-      "Spam",
-      "Pre-2.1"
-    ],
-    "tagOverrides": {
-      "gamemode:ball": false
-    },
-    "showcaseVideo": "https://www.youtube.com/watch?v=2tiI4851XNo",
-    "image": "",
-    "packs": [
-      "Old Impossible Nine Circles Pack"
-    ],
-    "victors": [
-      {
-        "name": "RMGD",
-        "date": "2026-05-10",
-        "time": "38m 21s",
-        "attempts": 3512,
-        "video": "https://youtu.be/PvJFAYTysCM"
-      },
-      {
-        "name": "Sashozz",
-        "date": "2026-05-11",
-        "time": "21m 57s",
-        "attempts": 5321,
-        "video": "https://www.youtube.com/watch?v=jmXwrw7K2gs"
-      },
-      {
-        "name": "Anceps",
-        "date": "2026-08-04",
-        "time": "18m 40s",
-        "attempts": 10191,
-        "video": "https://youtu.be/b_EMcIAy0NE"
-      }
-    ],
-    "scoringBaseline": {
-      "timeSeconds": 1120,
-      "attempts": 3512
-    }
-  },
-  {
-    "rank": 214,
+    "rank": 222,
     "name": "Citadel in Hell",
     "creators": "realhutoew, kyle1saurus",
     "id": "150495325",
@@ -7806,7 +8072,7 @@
     }
   },
   {
-    "rank": 215,
+    "rank": 223,
     "name": "Silent Nightfall",
     "creators": "RMGD",
     "id": "129974620",
@@ -7849,7 +8115,7 @@
     ]
   },
   {
-    "rank": 216,
+    "rank": 224,
     "name": "The Climax",
     "creators": "rainf0rest",
     "id": "107793172",
@@ -7874,15 +8140,25 @@
     "packs": []
   },
   {
-    "rank": 217,
+    "rank": 225,
     "name": "sailent clubstar",
     "creators": "Nautilus2K",
     "id": "10031383",
     "length": "2m 48s",
     "tps": 251,
+    "precision": 443,
+    "iaPerSecond": "",
     "ratio": "C59.5(11) SH19.4(7) B13.1(7) U5.3(2) W2.7(2) D7.6(4) S92.4(4) IM33.3(63) NM66.7(63) 0.5X64.3(22) 1X28.5(18) 3X5.4(9) 2X1.7(3)",
+    "tags": [],
+    "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=A1qRRZOXO2Y",
     "image": "",
+    "packs": [
+      "Full Runs by 1 Player Pack",
+      "Mirror Portal Pack",
+      "Old Impossible Pack",
+      "Silent Clubstep Pack"
+    ],
     "victors": [
       {
         "name": "HaloZombies",
@@ -7918,30 +8194,38 @@
         "time": "41m 1s",
         "attempts": 4572,
         "video": "https://youtu.be/WoBcst6wmeI"
+      },
+      {
+        "name": "Stereogamer992",
+        "date": "2026-12-12",
+        "time": "26m 14s",
+        "attempts": 10290,
+        "video": "https://youtu.be/P3lIFIld32c"
       }
     ],
     "scoringBaseline": {
       "timeSeconds": 1149,
       "attempts": 1404
-    },
-    "packs": [
-      "Full Runs by 1 Player Pack",
-      "Mirror Portal Pack",
-      "Old Impossible Pack",
-      "Silent Clubstep Pack"
-    ],
-    "precision": 443
+    }
   },
   {
-    "rank": 218,
+    "rank": 226,
     "name": "Sailent Clubstar (HaloZombies)",
     "creators": "HaloZombies, waterlilly, Nautilus2k",
     "id": "89054024",
     "length": "2m 50s",
     "tps": 240,
+    "precision": "",
+    "iaPerSecond": "",
     "ratio": "C59.7(11) SH22(7) B9.5(5) U5.9(2) W2.9(3) D7.5(4) S92.5(4) IM38.7(60) NM61.3(60) 0.5X50.1(25) 1X42.1(24) 3X6(11) 2X1.9(3)",
+    "tags": [],
+    "tagOverrides": {},
     "showcaseVideo": "https://youtu.be/bWqoCZVvLkM",
     "image": "",
+    "packs": [
+      "Silent Clubstep Pack II",
+      "Mirror Portal Pack II"
+    ],
     "victors": [
       {
         "name": "Anceps",
@@ -7954,13 +8238,10 @@
     "scoringBaseline": {
       "timeSeconds": 3691,
       "attempts": 6678
-    },
-    "packs": [
-      "Silent Clubstep Pack II"
-    ]
+    }
   },
   {
-    "rank": 219,
+    "rank": 227,
     "name": "QC Passing Map",
     "creators": "Ko4kuma",
     "id": "146280061",
@@ -7986,7 +8267,7 @@
     }
   },
   {
-    "rank": 220,
+    "rank": 228,
     "name": "Rotveil",
     "creators": "Darksive",
     "id": "145338372",
@@ -8021,7 +8302,7 @@
     ]
   },
   {
-    "rank": 221,
+    "rank": 229,
     "name": "the autumn field",
     "creators": "winterjoe",
     "id": "145795305",
@@ -8048,7 +8329,7 @@
     }
   },
   {
-    "rank": 222,
+    "rank": 230,
     "name": "Silent Cataclysm (crmsn)",
     "creators": "crmsn, Ggb0y",
     "id": "147806058",
@@ -8080,7 +8361,7 @@
     "packs": []
   },
   {
-    "rank": 223,
+    "rank": 231,
     "name": "stuart obstuse demon",
     "creators": "kalculus19 & more",
     "id": "152833010",
@@ -8114,7 +8395,7 @@
     }
   },
   {
-    "rank": 224,
+    "rank": 232,
     "name": "gakkou gurashi (Old)",
     "creators": "fortpat",
     "id": "127057886",
@@ -8159,7 +8440,7 @@
     }
   },
   {
-    "rank": 225,
+    "rank": 233,
     "name": "Swing Nightmare",
     "creators": "TheHardyGoD",
     "id": "135264499",
@@ -8216,7 +8497,7 @@
     }
   },
   {
-    "rank": 226,
+    "rank": 234,
     "name": "kataTARTARUS",
     "creators": "ultraharos",
     "id": "79864749",
@@ -8275,7 +8556,7 @@
     ]
   },
   {
-    "rank": 227,
+    "rank": 235,
     "name": "Golden True (ILL)",
     "creators": "Nikoshi",
     "id": "117388462",
@@ -8309,7 +8590,7 @@
     ]
   },
   {
-    "rank": 228,
+    "rank": 236,
     "name": "Masked Circles XII",
     "creators": "dudodo",
     "id": "151602195",
@@ -8334,7 +8615,7 @@
     }
   },
   {
-    "rank": 229,
+    "rank": 237,
     "name": "Silent Circles XII",
     "creators": "Nox Eternis",
     "id": "80910910",
@@ -8369,7 +8650,7 @@
     ]
   },
   {
-    "rank": 230,
+    "rank": 238,
     "name": "Liquid Crystal",
     "creators": "NeonCatReon",
     "id": "146541333",
@@ -8398,7 +8679,7 @@
     }
   },
   {
-    "rank": 231,
+    "rank": 239,
     "name": "Disorders",
     "creators": "Mufferasu",
     "id": "72005089",
@@ -8425,7 +8706,7 @@
     ]
   },
   {
-    "rank": 232,
+    "rank": 240,
     "name": "129141",
     "creators": "2A0L0I3",
     "id": "80554292",
@@ -8451,7 +8732,7 @@
     }
   },
   {
-    "rank": 233,
+    "rank": 241,
     "name": "The Human Limit",
     "creators": "Sneze & more",
     "id": "151825257",
@@ -8501,17 +8782,51 @@
     }
   },
   {
-    "rank": 234,
+    "rank": 242,
+    "name": "Public ServiceA",
+    "creators": "notesxd",
+    "id": "117072865",
+    "length": "1m 7s",
+    "tps": 1152,
+    "precision": "",
+    "iaPerSecond": "",
+    "ratio": "W45.2(2) C32(4) SH15.3(2) B3.2(1) R2.6(1) U1.7(1) D17.5(4) S82.5(4) IM0.0(0) NM100.0(0) 0.5X37.8(13) 4X32.1(19) 2X18.2(11) 3X7.3(11) 1X4.6(5)",
+    "tags": [],
+    "tagOverrides": {},
+    "showcaseVideo": "https://www.youtube.com/watch?v=1pI1hlhqpDQ",
+    "image": "",
+    "packs": [],
+    "victors": [
+      {
+        "name": "kyle1saurus",
+        "date": "2026-12-11",
+        "time": "30m 42s",
+        "attempts": 5519,
+        "video": "https://youtu.be/-grpsWrXdhA"
+      }
+    ],
+    "scoringBaseline": {
+      "timeSeconds": 1842,
+      "attempts": 5519
+    }
+  },
+  {
+    "rank": 243,
     "name": "Deadly Bloody ClubX",
     "creators": "DeAtHcAvE",
     "id": "139882168",
     "length": "2m 8s",
     "tps": 372,
+    "precision": "",
     "iaPerSecond": "",
     "ratio": "C54.3(3) W30.8(5) B6.3(1) U4.5(1) SH4.2(3) D7.7(2) S92.3(2) IM20.9(50) NM79.1(49) 0.5X54.5(5) 1X25.9(5) 3X19.6(4)",
+    "tags": [],
+    "tagOverrides": {},
     "showcaseVideo": "https://youtu.be/Lvm6b9Q_OBo",
     "image": "",
-    "packs": [],
+    "packs": [
+      "Mirror Portal Pack II"
+    ],
     "victors": [
       {
         "name": "kyle1saurus",
@@ -8527,7 +8842,7 @@
     }
   },
   {
-    "rank": 235,
+    "rank": 244,
     "name": "LiGHtmArE",
     "creators": "eightos",
     "id": "77233362",
@@ -8621,7 +8936,36 @@
     }
   },
   {
-    "rank": 236,
+    "rank": 245,
+    "name": "Catenation",
+    "creators": "Arsenjeex",
+    "id": "151778326",
+    "length": "2m 53s",
+    "tps": 240,
+    "precision": "",
+    "iaPerSecond": "",
+    "ratio": "C49.2(9) R29(8) B12.6(2) SP9.1(2) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 0.5X85.9(4) 4X13.7(3) 1X0.2(1) 2X0.1(1) 3X0.1(1)",
+    "tags": [],
+    "tagOverrides": {},
+    "showcaseVideo": "https://www.youtube.com/watch?v=7h4-3-OzhvI",
+    "image": "",
+    "packs": [],
+    "victors": [
+      {
+        "name": "kyle1saurus",
+        "date": "2026-12-14",
+        "time": "40m 43s",
+        "attempts": 2942,
+        "video": "https://youtu.be/Z9C_F2q3Arg"
+      }
+    ],
+    "scoringBaseline": {
+      "timeSeconds": 2443,
+      "attempts": 2942
+    }
+  },
+  {
+    "rank": 246,
     "name": "Nuclear Factory",
     "creators": "EDSJustin",
     "id": "1286951",
@@ -8648,7 +8992,7 @@
     }
   },
   {
-    "rank": 237,
+    "rank": 247,
     "name": "Silent future funk",
     "creators": "JonathanGD, Delta",
     "id": "95722079",
@@ -8688,7 +9032,7 @@
     "precision": 573.087
   },
   {
-    "rank": 238,
+    "rank": 248,
     "name": "Eves alter ego",
     "creators": "onepiecefan1982",
     "id": "144737004",
@@ -8714,7 +9058,7 @@
     }
   },
   {
-    "rank": 239,
+    "rank": 249,
     "name": "world of enamel",
     "creators": "arlyivy",
     "id": "124188776",
@@ -8739,7 +9083,7 @@
     }
   },
   {
-    "rank": 240,
+    "rank": 250,
     "name": "Isolation",
     "creators": "WatchPiggy",
     "id": "117933191",
@@ -8785,35 +9129,7 @@
     "packs": []
   },
   {
-    "rank": 241,
-    "name": "Silent Theory X",
-    "creators": "SkyDubstep, Cygnus",
-    "id": "82797130",
-    "length": "1m 2s",
-    "tps": 240,
-    "ratio": "U28.3(5) C28(6) W24.7(5) SH12.4(4) R3.4(1) B3.1(1) D3.6(2) S96.4(2) IM5.1(3) NM94.9(3) 0.5X75.1(12) 3X13(7) 2X8.2(6) 1X3.6(2)",
-    "showcaseVideo": "https://www.youtube.com/watch?v=ckegGM7RTsQ",
-    "image": "",
-    "victors": [
-      {
-        "name": "kyle1saurus",
-        "date": "2026-08-28",
-        "time": "31m 10s",
-        "attempts": 5336,
-        "video": "https://www.youtube.com/playlist?list=PLLYPIOyZCs6s"
-      }
-    ],
-    "scoringBaseline": {
-      "timeSeconds": 1870,
-      "attempts": 5336
-    },
-    "packs": [],
-    "tags": [
-      "2P"
-    ]
-  },
-  {
-    "rank": 242,
+    "rank": 251,
     "name": "Anaya Challenge",
     "creators": "RMGD, kyle1saurus",
     "id": "147182584",
@@ -8838,7 +9154,7 @@
     "packs": []
   },
   {
-    "rank": 243,
+    "rank": 252,
     "name": "PURPOSE",
     "creators": "scarlllet, Nagatoro",
     "id": "124304533",
@@ -8863,7 +9179,7 @@
     "packs": []
   },
   {
-    "rank": 244,
+    "rank": 253,
     "name": "Firework 2",
     "creators": "Mittens, kyle1saurus",
     "id": "147468072",
@@ -8888,7 +9204,7 @@
     "packs": []
   },
   {
-    "rank": 245,
+    "rank": 254,
     "name": "See You in 2030!",
     "creators": "Emerald777GD",
     "id": "143963938",
@@ -8923,7 +9239,7 @@
     ]
   },
   {
-    "rank": 246,
+    "rank": 255,
     "name": "howconfusingisthelvl",
     "creators": "akun akun",
     "id": "92922586",
@@ -8950,7 +9266,7 @@
     ]
   },
   {
-    "rank": 247,
+    "rank": 256,
     "name": "wane",
     "creators": "TurboPacks",
     "id": "74641212",
@@ -8991,7 +9307,7 @@
     "precision": 529.9
   },
   {
-    "rank": 248,
+    "rank": 257,
     "name": "IfThanksLevelWasLevel1",
     "creators": "fancydoesgd, Statera",
     "id": "145494521",
@@ -9019,7 +9335,7 @@
     ]
   },
   {
-    "rank": 249,
+    "rank": 258,
     "name": "brokenworld",
     "creators": "lexycat",
     "id": "128871018",
@@ -9044,7 +9360,7 @@
     "packs": []
   },
   {
-    "rank": 250,
+    "rank": 259,
     "name": "Unnenamed 11",
     "creators": "seels & more",
     "id": "141766486",
@@ -9069,7 +9385,7 @@
     "packs": []
   },
   {
-    "rank": 251,
+    "rank": 260,
     "name": "Deadly Silent Nek",
     "creators": "qneksoch",
     "id": "141472840",
@@ -9101,7 +9417,7 @@
     "packs": []
   },
   {
-    "rank": 252,
+    "rank": 261,
     "name": "Disquietude",
     "creators": "Thycket",
     "id": "140724097",
@@ -9173,7 +9489,7 @@
     "precision": 306
   },
   {
-    "rank": 253,
+    "rank": 262,
     "name": "QC Failing Map",
     "creators": "Ko4kuma",
     "id": "129143231",
@@ -9198,7 +9514,7 @@
     "packs": []
   },
   {
-    "rank": 254,
+    "rank": 263,
     "name": "PEUBEAllegianceV211",
     "creators": "nikroplays, EndLevel, K3Cy, kyle1saurus",
     "id": "146818105",
@@ -9223,7 +9539,7 @@
     "packs": []
   },
   {
-    "rank": 255,
+    "rank": 264,
     "name": "H4unt3d C0rr1d0r",
     "creators": "KaotikJumper, kyle1saurus",
     "id": "146692643",
@@ -9248,7 +9564,7 @@
     "packs": []
   },
   {
-    "rank": 256,
+    "rank": 265,
     "name": "REISHIKI is dead",
     "creators": "sincos, kyle1saurus",
     "id": "146887827",
@@ -9273,7 +9589,7 @@
     "packs": []
   },
   {
-    "rank": 257,
+    "rank": 266,
     "name": "An aliens I love you",
     "creators": "Yumemalware",
     "id": "141026525",
@@ -9305,7 +9621,7 @@
     }
   },
   {
-    "rank": 258,
+    "rank": 267,
     "name": "Society (True Unnerfed)",
     "creators": "Neomarbilan, Tusol, & more",
     "id": "144835866",
@@ -9340,7 +9656,7 @@
     "precision": 682.3
   },
   {
-    "rank": 259,
+    "rank": 268,
     "name": "Heliopolis is dead",
     "creators": "MindCap, kyle1saurus, & more",
     "id": "146968555",
@@ -9365,7 +9681,7 @@
     "packs": []
   },
   {
-    "rank": 260,
+    "rank": 269,
     "name": "Deadly Knock",
     "creators": "danmaster007",
     "id": "63708222",
@@ -9393,7 +9709,7 @@
     ]
   },
   {
-    "rank": 261,
+    "rank": 270,
     "name": "Aeternus Hardcore",
     "creators": "Riot & more, RMGD",
     "id": "151143392",
@@ -9418,7 +9734,7 @@
     }
   },
   {
-    "rank": 262,
+    "rank": 271,
     "name": "Agony",
     "creators": "PripyatGD",
     "id": "145293953",
@@ -9443,7 +9759,7 @@
     }
   },
   {
-    "rank": 263,
+    "rank": 272,
     "name": "Moonlit Sky",
     "creators": "TheHardyGoD",
     "id": "146968512",
@@ -9452,9 +9768,13 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "R51.5(3) C16.1(2) SH12.1(2) W10.1(1) B10.1(1) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 0.5X100(1)",
+    "tags": [],
+    "tagOverrides": {},
     "showcaseVideo": "https://youtu.be/7y_X1YyrJpk",
     "image": "",
-    "packs": [],
+    "packs": [
+      "One Gamemode Pack II"
+    ],
     "victors": [
       {
         "name": "kyle1saurus",
@@ -9464,14 +9784,13 @@
         "video": "https://www.youtube.com/playlist?list=PLbKjKTHmdmyU"
       }
     ],
-    "variantOf": "Moonlit Sky (Old)",
     "scoringBaseline": {
       "timeSeconds": 2468,
       "attempts": 3045
     }
   },
   {
-    "rank": 264,
+    "rank": 273,
     "name": "Moonlit Sky (Old)",
     "creators": "TheHardyGoD",
     "id": "134264754",
@@ -9480,6 +9799,8 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "R51.5(3) C16.1(2) SH12.1(2) W10.1(1) B10.1(1) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 0.5X100(1)",
+    "tags": [],
+    "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=4Cror_uno6U",
     "image": "",
     "packs": [],
@@ -9492,13 +9813,14 @@
         "video": "https://www.youtube.com/playlist?list=PLOdSSBkpd6UA"
       }
     ],
+    "variantOf": "Moonlit Sky",
     "scoringBaseline": {
       "timeSeconds": 3601,
       "attempts": 4001
     }
   },
   {
-    "rank": 265,
+    "rank": 274,
     "name": "Parinoid Android",
     "creators": "CallingSai",
     "id": "96413075",
@@ -9532,7 +9854,7 @@
     ]
   },
   {
-    "rank": 266,
+    "rank": 275,
     "name": "Realm Of Bloodshadow (Unnerfed)",
     "creators": "gdmiracle",
     "id": "78706057",
@@ -9591,7 +9913,7 @@
     }
   },
   {
-    "rank": 267,
+    "rank": 276,
     "name": "Deadly Silent Circus (Unnerfed)",
     "creators": "RMGD",
     "id": "152028660",
@@ -9622,7 +9944,7 @@
     }
   },
   {
-    "rank": 268,
+    "rank": 277,
     "name": "Detrimental Effect",
     "creators": "AnonIIExt",
     "id": "88067126",
@@ -9667,7 +9989,7 @@
     }
   },
   {
-    "rank": 269,
+    "rank": 278,
     "name": "RMGD Machine",
     "creators": "Anceps",
     "id": "150242317",
@@ -9694,7 +10016,7 @@
     }
   },
   {
-    "rank": 270,
+    "rank": 279,
     "name": "pizdec",
     "creators": "iiiEvnosiii",
     "id": "59374041",
@@ -9727,7 +10049,7 @@
     }
   },
   {
-    "rank": 271,
+    "rank": 280,
     "name": "LILAC STOP LURKING AND BEAT A LEVEL ALREADY!",
     "creators": "RobTop, RMGD",
     "id": "147156817",
@@ -9766,7 +10088,7 @@
     }
   },
   {
-    "rank": 272,
+    "rank": 281,
     "name": "Death Corridor (True Old)",
     "creators": "KaotikJumper",
     "id": "147459422",
@@ -9825,7 +10147,7 @@
     ]
   },
   {
-    "rank": 273,
+    "rank": 282,
     "name": "Death Corridor (ILL Oldest)",
     "creators": "KaotikJumper",
     "id": "95122145",
@@ -9856,7 +10178,7 @@
     ]
   },
   {
-    "rank": 274,
+    "rank": 283,
     "name": "Sad Santa (Dual Skip)",
     "creators": "070",
     "id": "66424812",
@@ -9883,7 +10205,7 @@
     ]
   },
   {
-    "rank": 275,
+    "rank": 284,
     "name": "Silent Circles (Dual Skip)",
     "creators": "Cyrillic, TheRealSailent",
     "id": "12169905",
@@ -10005,7 +10327,7 @@
     }
   },
   {
-    "rank": 276,
+    "rank": 285,
     "name": "Silent Circles (No Dual)",
     "creators": "Cyrillic, TheRealSailent",
     "id": "127906018",
@@ -10112,7 +10434,7 @@
     }
   },
   {
-    "rank": 277,
+    "rank": 286,
     "name": "The Descended (RMGD)",
     "creators": "Boomblox555",
     "id": "128794273",
@@ -10144,7 +10466,7 @@
     "packs": []
   },
   {
-    "rank": 278,
+    "rank": 287,
     "name": "Evolution is dead",
     "creators": "cheapyyyyy, kyle1saurus",
     "id": "147156243",
@@ -10169,7 +10491,7 @@
     "packs": []
   },
   {
-    "rank": 279,
+    "rank": 288,
     "name": "realm of bloodshadow (Oldest)",
     "creators": "gdmiracle",
     "id": "119141644",
@@ -10212,7 +10534,7 @@
     }
   },
   {
-    "rank": 280,
+    "rank": 289,
     "name": "Silent Skrillex (Dual Skip)",
     "creators": "DiosselMusic",
     "id": "73836744",
@@ -10254,7 +10576,7 @@
     ]
   },
   {
-    "rank": 281,
+    "rank": 290,
     "name": "Silent Skrillex (1P)",
     "creators": "DiosselMusic",
     "id": "148305801",
@@ -10296,7 +10618,7 @@
     }
   },
   {
-    "rank": 282,
+    "rank": 291,
     "name": "D34d C0rr1d0r",
     "creators": "KaotikJumper, kyle1saurus",
     "id": "146713859",
@@ -10325,7 +10647,7 @@
     ]
   },
   {
-    "rank": 283,
+    "rank": 292,
     "name": "Fastest Crash",
     "creators": "AngelEffect",
     "id": "143966555",
@@ -10357,7 +10679,7 @@
     }
   },
   {
-    "rank": 284,
+    "rank": 293,
     "name": "Calamity Fortune V2",
     "creators": "AngelEffect",
     "id": "142655239",
@@ -10411,7 +10733,7 @@
     ]
   },
   {
-    "rank": 285,
+    "rank": 294,
     "name": "Unnamed 666 (Unnerfed)",
     "creators": "TMco & more",
     "id": "106513794",
@@ -10466,14 +10788,17 @@
     }
   },
   {
-    "rank": 286,
-    "name": "Ripple",
+    "rank": 295,
+    "name": "ripple",
     "creators": "eightos",
     "id": "74601642",
     "length": "2m 28s",
     "tps": 240,
+    "precision": 725.34,
     "iaPerSecond": "",
     "ratio": "C41.6(7) W26.5(8) SH22.2(4) B4.4(1) SP4.1(1) U1.2(2) D9.5(1) S90.5(1) IM0.0(0) NM100.0(0) 0.5X88.5(1) 3X5.5(1) 4X5.1(1) 1X1(1)",
+    "tags": [],
+    "tagOverrides": {},
     "showcaseVideo": "https://youtu.be/1ZpBZRSbSU0",
     "image": "https://levelthumbs.prevter.me/thumbnail/74601642Redacted Player #4",
     "packs": [],
@@ -10491,16 +10816,22 @@
         "time": "",
         "attempts": 5208,
         "video": "https://docs.google.com/spreadsheets/d/1UjOiJANf19leeu3cjniQ2Ihc6_wZh-YxwS_pyNLgDYc/edit"
+      },
+      {
+        "name": "arBug",
+        "date": "2026-12-08",
+        "time": "38m 34s",
+        "attempts": 2931,
+        "video": "https://www.youtube.com/watch?v=rEjvQf0HNhY"
       }
     ],
     "scoringBaseline": {
       "timeSeconds": 2771,
       "attempts": 3462
-    },
-    "precision": 725.34
+    }
   },
   {
-    "rank": 287,
+    "rank": 296,
     "name": "riot demise but good",
     "creators": "Vamze",
     "id": "95020808",
@@ -10533,7 +10864,705 @@
     }
   },
   {
-    "rank": 288,
+    "rank": 297,
+    "name": "ANGELICIDE XL",
+    "creators": "lexycat, MadisonYuko, ahnd",
+    "id": "139716683",
+    "length": "3m 21s",
+    "tps": 240,
+    "ratio": "C37.1(69) W26.2(60) SH11.9(30) U9.1(41) B8.1(39) SP4.5(18) R3(9) D21.0(62) S79.0(61) IM0.0(0) NM100.0(0) 4X42.8(26) 3X22.6(29) 0.5X14.4(8) 2X13.3(14) 1X7(8)",
+    "showcaseVideo": "https://www.youtube.com/watch?v=NYNj1j0zwR8",
+    "image": "",
+    "packs": [],
+    "victors": [
+      {
+        "name": "Aiden2644",
+        "date": "2026-10-11",
+        "time": "1h 12m 43s",
+        "attempts": 5792,
+        "video": "https://youtu.be/tk0FyVckY_Q"
+      },
+      {
+        "name": "kyle1saurus",
+        "date": "2026-11-01",
+        "time": "1h 4m 38s",
+        "attempts": 5677,
+        "video": "https://youtu.be/AOgf6slWcvw"
+      }
+    ],
+    "scoringBaseline": {
+      "timeSeconds": 4363,
+      "attempts": 5792
+    }
+  },
+  {
+    "rank": 298,
+    "name": "Angelicide (True Unnerfed)",
+    "creators": "lexycat, MadisonYuko",
+    "id": "152780593",
+    "length": "1m 32s",
+    "tps": 240,
+    "precision": "",
+    "iaPerSecond": "",
+    "ratio": "C34.5(33) W27.7(33) SH12.4(10) U9.5(21) B9.4(23) R3.9(6) SP2.6(8) D21.1(37) S78.9(36) IM0.0(0) NM100.0(0) 4X43.6(17) 3X29.8(17) 0.5X18.1(4) 2X5.8(5) 1X2.7(3)",
+    "showcaseVideo": "https://www.youtube.com/watch?v=r9tKrnX4QsQ",
+    "image": "",
+    "packs": [],
+    "victors": [
+      {
+        "name": "kyle1saurus",
+        "date": "2026-11-21",
+        "time": "41m 8s",
+        "attempts": 4877,
+        "video": "https://youtu.be/MwXpVEmkP38"
+      }
+    ],
+    "scoringBaseline": {
+      "timeSeconds": 2468,
+      "attempts": 4877
+    }
+  },
+  {
+    "rank": 299,
+    "name": "Comet Observatory",
+    "creators": "AnonIIExt",
+    "id": "77110935",
+    "length": "1m 2s",
+    "tps": 240,
+    "ratio": "R26.8(1) SH26.5(3) B15(2) W13(2) U13(1) C5.6(1) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 0.5X59.1(3) 1X31.1(3) 2X7.7(1) 3X2.1(1)",
+    "showcaseVideo": "https://www.youtube.com/watch?v=Ybr00MUXd2g",
+    "image": "",
+    "victors": [
+      {
+        "name": "Shween",
+        "date": "2024-11-01",
+        "time": "",
+        "attempts": 8238,
+        "video": "https://youtu.be/zS7JgCPOf0Q?t=554"
+      },
+      {
+        "name": "RMGD",
+        "date": "2026-04-25",
+        "time": "29m 27s",
+        "attempts": 2111,
+        "video": "https://youtu.be/9cJ_K5-8bhs"
+      },
+      {
+        "name": "Sashozz",
+        "date": "2026-04-20",
+        "time": "29m 50s",
+        "attempts": 2715,
+        "video": "https://youtu.be/uhQqL-bQk34"
+      }
+    ],
+    "scoringBaseline": {
+      "timeSeconds": 1767,
+      "attempts": 2111
+    },
+    "packs": [],
+    "precision": 694.23
+  },
+  {
+    "rank": 300,
+    "name": "Empyrean is dead",
+    "creators": "070, kyle1saurus",
+    "id": "147097702",
+    "length": "3m 2s",
+    "tps": 240,
+    "ratio": "C34.1(12) SH28.4(12) W24.9(9) B12.7(6) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 1X36.2(21) 2X25.8(21) 0.5X16.4(15) 3X16.3(12) 4X5.3(12)",
+    "showcaseVideo": "https://www.youtube.com/watch?v=GUxcWS79BJA",
+    "image": "",
+    "victors": [
+      {
+        "name": "kyle1saurus",
+        "date": "2026-08-16",
+        "time": "39m 5s",
+        "attempts": 4486,
+        "video": "https://youtu.be/HuxLrj_UZE4"
+      }
+    ],
+    "scoringBaseline": {
+      "timeSeconds": 2345,
+      "attempts": 4486
+    },
+    "packs": [
+      "2019 Pack"
+    ]
+  },
+  {
+    "rank": 301,
+    "name": "Eruption",
+    "creators": "hurmichael",
+    "id": "144744379",
+    "length": "1m 8s",
+    "tps": 288,
+    "ratio": "U48(6) SH19.3(5) C14.7(1) W13.2(3) B3.5(2) R1.4(1) D21.4(4) S78.6(4) IM81.0(1) NM19.0(0) 0.5X68(5) 1X19(1) 2X11.5(5) 3X1.4(2)",
+    "showcaseVideo": "https://youtu.be/DwBVih7thfY?si=bM3rnA8zTOqrGaBS",
+    "image": "",
+    "victors": [
+      {
+        "name": "RMGD",
+        "date": "2026-07-12",
+        "time": "23m 32s",
+        "attempts": 1772,
+        "video": "https://youtu.be/y9uVavnjggs?si=if-zJzFZ-Je7oXo-"
+      }
+    ],
+    "scoringBaseline": {
+      "timeSeconds": 1412,
+      "attempts": 1772
+    },
+    "packs": []
+  },
+  {
+    "rank": 302,
+    "name": "IcosihenaNeverClear",
+    "creators": "HaydenDom, tipsx, & more",
+    "id": "146755611",
+    "length": "3m 5s",
+    "tps": 240,
+    "ratio": "C43.2(27) SH25.2(24) B21.3(18) U10.4(6) D0.0(0) S100.0(0) IM11.2(21) NM88.8(21) 1X100(1)",
+    "showcaseVideo": "",
+    "image": "",
+    "victors": [
+      {
+        "name": "kyle1saurus",
+        "date": "2026-08-10",
+        "time": "38m 27s",
+        "attempts": 2364,
+        "video": "https://youtu.be/gTENI3zqzqE"
+      }
+    ],
+    "scoringBaseline": {
+      "timeSeconds": 2307,
+      "attempts": 2364
+    },
+    "packs": []
+  },
+  {
+    "rank": 303,
+    "name": "Silent Acropolis",
+    "creators": "1cicl3",
+    "id": "83061483",
+    "length": "1m 13s",
+    "tps": 360,
+    "ratio": "C27.8(2) SH25.7(2) W19.9(1) B17.5(2) U9.2(1) D14.5(2) S85.5(2) IM2.9(2) NM97.1(2) 4X99.3(1) 0.5X0.7(1)",
+    "showcaseVideo": "https://youtu.be/grPvsJq1BGM?si=JrHgtczQ7LyutDCt",
+    "image": "",
+    "victors": [
+      {
+        "name": "kyle1saurus",
+        "date": "2026-08-05",
+        "time": "51m 17s",
+        "attempts": 2813,
+        "video": "https://youtu.be/q21h65hunV8"
+      }
+    ],
+    "scoringBaseline": {
+      "timeSeconds": 3077,
+      "attempts": 2813
+    },
+    "packs": [
+      "Polis Pack",
+      "1Cicl3 Pack"
+    ]
+  },
+  {
+    "rank": 304,
+    "name": "Silent Jawbreaker (Unnerfed)",
+    "creators": "TheCyberr, jcob, evileyegalaxy",
+    "id": "136063350",
+    "length": "1m 6s",
+    "tps": 240,
+    "ratio": "C41.5(3) W33(2) SH21.3(3) B4.3(1) D3.3(2) S96.7(2) IM0.0(0) NM100.0(0) 0.5X51.1(6) 3X22.8(6) 1X14.8(4) 2X10.9(2) 4X0.5(1)",
+    "showcaseVideo": "https://youtu.be/sMSnsVyGS4o?si=qnBithY3rtrH6jkQ",
+    "image": "",
+    "victors": [
+      {
+        "name": "RMGD",
+        "date": "2026-07-10",
+        "time": "22m 46s",
+        "attempts": 1962,
+        "video": "https://youtu.be/TlYa2DQwl-Y?si=OeFc5CRo03WIbG1f"
+      },
+      {
+        "name": "Stereogamer992",
+        "date": "2026-07-30",
+        "time": "22m 19s",
+        "attempts": 10211,
+        "video": "https://youtu.be/patJkOFYOf8"
+      },
+      {
+        "name": "Anceps",
+        "date": "2026-09-23",
+        "time": "11m 47s",
+        "attempts": 2871,
+        "video": "https://youtu.be/Z20fooXWNrY"
+      },
+      {
+        "name": "Aiden2644",
+        "date": "2026-10-04",
+        "time": "24m 42s",
+        "attempts": 2196,
+        "video": "https://youtu.be/DCKLp_exiXE"
+      }
+    ],
+    "scoringBaseline": {
+      "timeSeconds": 707,
+      "attempts": 1962
+    },
+    "packs": []
+  },
+  {
+    "rank": 305,
+    "name": "Silent Voorhees",
+    "creators": "strhck",
+    "id": "108653117",
+    "length": "2m 11s",
+    "tps": 240,
+    "ratio": "C39.5(17) W22.2(12) SH22(16) B9.8(6) U6.5(7) D4.4(1) S95.6(1) IM0.0(0) NM100.0(0) 0.5X69.2(13) 1X13.1(10) 2X11(13) 3X6.6(10)",
+    "showcaseVideo": "https://youtu.be/YzzBgs91ee0",
+    "image": "",
+    "victors": [
+      {
+        "name": "RMGD",
+        "date": "2026-07-15",
+        "time": "22m 29s",
+        "attempts": 1647,
+        "video": "https://youtu.be/TnLLCbgVJcE"
+      }
+    ],
+    "scoringBaseline": {
+      "timeSeconds": 1349,
+      "attempts": 1647
+    },
+    "packs": []
+  },
+  {
+    "rank": 306,
+    "name": "VERY SAD HUTOEW",
+    "creators": "realhutoew",
+    "id": "76946004",
+    "length": "",
+    "tps": 805,
+    "ratio": "W54(5) C16.2(4) SP16.1(1) SH13.6(2) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 0.5X45.4(4) 4X24.7(3) 2X24(2) 3X4(2) 1X2(1)",
+    "showcaseVideo": "https://youtu.be/r2mSSo7LNVE?si=Gyq95x0PTsPqPpgp",
+    "image": "",
+    "victors": [
+      {
+        "name": "Stereogamer992",
+        "date": "2026-09-19",
+        "time": "31m 8s",
+        "attempts": 14865,
+        "video": "https://youtube.com/live/Gcu3jdfL_0A"
+      },
+      {
+        "name": "RMGD",
+        "date": "2026-09-19",
+        "time": "28m 6s",
+        "attempts": 6701,
+        "video": "https://www.youtube.com/playlist?list=PLVC8k9jc7siE"
+      }
+    ],
+    "scoringBaseline": {
+      "timeSeconds": 1686,
+      "attempts": 6701
+    },
+    "packs": []
+  },
+  {
+    "rank": 307,
+    "name": "Silent Classical VIP",
+    "creators": "gdnucleax, chilliusvgm",
+    "id": "115597288",
+    "length": "1m 52s",
+    "tps": 240,
+    "ratio": "C48.8(4) W22.9(5) B13.1(3) SH9.5(3) U5.7(2) D7.0(2) S93.0(2) IM0.0(0) NM100.0(0) 0.5X54.4(12) 1X31.5(7) 3X13.4(7) 2X0.7(1)",
+    "showcaseVideo": "https://www.youtube.com/watch?v=oP3s3_zlgpk",
+    "image": "",
+    "victors": [
+      {
+        "name": "kyle1saurus",
+        "date": "2026-09-23",
+        "time": "35m 8s",
+        "attempts": 6636,
+        "video": "https://youtu.be/n06NmIvxCPc"
+      },
+      {
+        "name": "Aiden2644",
+        "date": "2026-10-03",
+        "time": "45m 21s",
+        "attempts": 5373,
+        "video": "https://youtu.be/9-pj3NxauMc"
+      },
+      {
+        "name": "RMGD",
+        "date": "2026-10-03",
+        "time": "27m 43s",
+        "attempts": 6750,
+        "video": "https://youtu.be/OUpSqEX8dTY"
+      }
+    ],
+    "scoringBaseline": {
+      "timeSeconds": 2108,
+      "attempts": 6636
+    },
+    "packs": []
+  },
+  {
+    "rank": 308,
+    "name": "CataSkyBath",
+    "creators": "Borpi",
+    "id": "144774758",
+    "length": "4m 26s",
+    "tps": 240,
+    "precision": "",
+    "iaPerSecond": "",
+    "ratio": "W37.5(21) C29.3(18) SH17.7(17) B13(6) U2.2(7) R0.3(1) D2.2(1) S97.8(1) IM3.2(2) NM96.8(2) 0.5X55.1(15) 1X25.6(9) 3X13.8(12) 2X5.5(10)",
+    "showcaseVideo": "https://www.youtube.com/watch?v=YwmJfWgz1jA",
+    "image": "",
+    "packs": [],
+    "victors": [
+      {
+        "name": "kyle1saurus",
+        "date": "2026-10-23",
+        "time": "40m 25s",
+        "attempts": 4208,
+        "video": "https://youtu.be/4ynqPct1fCQ"
+      },
+      {
+        "name": "Aiden2644",
+        "date": "2026-11-21",
+        "time": "45m 30s",
+        "attempts": 4504,
+        "video": "https://youtu.be/DVzd7sz5Hco"
+      }
+    ],
+    "scoringBaseline": {
+      "timeSeconds": 2425,
+      "attempts": 4208
+    }
+  },
+  {
+    "rank": 309,
+    "name": "Chrysalis",
+    "creators": "Ko4kuma",
+    "id": "120739944",
+    "length": "2m 58s",
+    "tps": 240,
+    "iaPerSecond": "",
+    "ratio": "C62.6(26) SH25.2(10) R6.1(3) U2.7(9) SP1.3(6) W1.1(7) B0.8(4) SW0.2(2) D8.3(2) S91.7(2) IM0.0(0) NM100.0(0) 1X54(2) 4X14.8(3) 2X13.4(3) 3X10.1(3) 0.5X7.7(1)",
+    "showcaseVideo": "https://www.youtube.com/watch?v=Ha5dIdk13f8",
+    "image": "",
+    "packs": [],
+    "victors": [
+      {
+        "name": "kyle1saurus",
+        "date": "2026-11-03",
+        "time": "34m 16s",
+        "attempts": 3176,
+        "video": "https://youtu.be/osIhqTOj_b0"
+      }
+    ],
+    "scoringBaseline": {
+      "timeSeconds": 2056,
+      "attempts": 3176
+    }
+  },
+  {
+    "rank": 310,
+    "name": "Minecraft Nether",
+    "creators": "realhutoew, kyle1saurus",
+    "id": "150969709",
+    "length": "2m 55s",
+    "tps": 277,
+    "iaPerSecond": "",
+    "ratio": "C88.1(12) W7.4(6) SH4.5(6) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 0.5X100(1)",
+    "showcaseVideo": "",
+    "image": "",
+    "packs": [],
+    "victors": [
+      {
+        "name": "kyle1saurus",
+        "date": "2026-10-21",
+        "time": "35m 33s",
+        "attempts": 5304,
+        "video": "https://www.youtube.com/playlist?list=PLPn_DPgKb7Jo"
+      }
+    ],
+    "scoringBaseline": {
+      "timeSeconds": 2133,
+      "attempts": 5304
+    }
+  },
+  {
+    "rank": 311,
+    "name": "EVIL TOWER OF CYBER",
+    "creators": "TheCyberr",
+    "id": "142824813",
+    "length": "1m 3s",
+    "tps": 240,
+    "precision": 363.49,
+    "iaPerSecond": "",
+    "ratio": "",
+    "tags": [
+      "Swifts"
+    ],
+    "tagOverrides": {},
+    "showcaseVideo": "https://www.youtube.com/watch?v=hqB5-7rncdI",
+    "image": "",
+    "packs": [],
+    "victors": [
+      {
+        "name": "kyle1saurus",
+        "date": "2026-11-22",
+        "time": "19m 27s",
+        "attempts": 2212,
+        "video": "https://youtu.be/1Ujx0R7Mpgg"
+      }
+    ],
+    "scoringBaseline": {
+      "timeSeconds": 1535,
+      "attempts": 3340
+    }
+  },
+  {
+    "rank": 312,
+    "name": "Phantom Clubstep",
+    "creators": "AnknownGD, AlexRo2706",
+    "id": "148576147",
+    "length": "1m 27s",
+    "tps": 240,
+    "iaPerSecond": "",
+    "ratio": "C51.4(12) B21.4(8) SH10.6(8) U8.4(5) W7.9(2) R0.1(1) D9.0(1) S91.0(1) IM42.5(17) NM57.5(17) 0.5X53.3(11) 1X33.4(7) 2X9.1(5) 3X4.2(3)",
+    "showcaseVideo": "https://youtu.be/tXlm7jH4ehs",
+    "image": "",
+    "packs": [],
+    "victors": [
+      {
+        "name": "kyle1saurus",
+        "date": "2026-11-19",
+        "time": "34m 9s",
+        "attempts": 3747,
+        "video": "https://youtu.be/jMWz3M3-oag"
+      }
+    ],
+    "scoringBaseline": {
+      "timeSeconds": 2049,
+      "attempts": 3747
+    }
+  },
+  {
+    "rank": 313,
+    "name": "Devils myths (Unnerfed)",
+    "creators": "wesselgd",
+    "id": "121452959",
+    "length": "2m 50s",
+    "tps": 240,
+    "iaPerSecond": "",
+    "ratio": "C45.9(14) R18.5(6) U12.5(3) W8.8(5) B6.6(4) SH6(8) SW1.7(2) D17.2(8) S82.8(8) IM0.0(0) NM100.0(0) 0.5X76.8(7) 2X8.6(4) 4X6.6(1) 3X4.8(3) 1X3.1(1)",
+    "showcaseVideo": "https://www.youtube.com/watch?v=sOyCDnZZAw4",
+    "image": "",
+    "packs": [],
+    "victors": [
+      {
+        "name": "kyle1saurus",
+        "date": "2026-11-19",
+        "time": "36m 48s",
+        "attempts": 2558,
+        "video": "https://youtu.be/A7MHnwLwkpQ"
+      }
+    ],
+    "scoringBaseline": {
+      "timeSeconds": 2208,
+      "attempts": 2558
+    }
+  },
+  {
+    "rank": 314,
+    "name": "Shattered Universe",
+    "creators": "proxy1212",
+    "id": "152150013",
+    "length": "3m 24s",
+    "tps": 240,
+    "precision": "",
+    "iaPerSecond": "",
+    "ratio": "SH49.1(22) C31.9(22) W7.6(7) R5.7(2) B3.2(4) U2.6(6) D3.1(1) S96.9(1) IM0.0(1) NM100.0(1) 1X39.7(16) 0.5X24.9(7) 3X19.5(11) 2X15.9(21)",
+    "tags": [],
+    "tagOverrides": {},
+    "showcaseVideo": "https://www.youtube.com/watch?v=CMPbytPrVcc",
+    "image": "",
+    "packs": [],
+    "victors": [
+      {
+        "name": "kyle1saurus",
+        "date": "2026-12-14",
+        "time": "30m 28s",
+        "attempts": 2232,
+        "video": "https://youtu.be/i01ze9gX4Ic"
+      }
+    ],
+    "scoringBaseline": {
+      "timeSeconds": 1828,
+      "attempts": 2232
+    }
+  },
+  {
+    "rank": 315,
+    "name": "Dreamscapes",
+    "creators": "Vizi",
+    "id": "146202766",
+    "length": "2m 27s",
+    "tps": 240,
+    "iaPerSecond": "",
+    "ratio": "R100(0) D4.2(2) S95.8(2) IM0.0(0) NM100.0(0) 1X61.7(21) 0.5X32.9(13) 2X4(8) 3X1.4(4)",
+    "showcaseVideo": "https://www.youtube.com/watch?v=mj1RAVc9QL4",
+    "image": "",
+    "packs": [
+      "One Gamemode Pack"
+    ],
+    "victors": [
+      {
+        "name": "kyle1saurus",
+        "date": "2026-09-13",
+        "time": "52m 59s",
+        "attempts": 3058,
+        "video": "https://www.youtube.com/playlist?list=PLTzl92X6UDSM"
+      },
+      {
+        "name": "Anceps",
+        "date": "2026-11-09",
+        "time": "26m 37s",
+        "attempts": 2906,
+        "video": "https://youtu.be/Bysaw0PYRFo"
+      }
+    ],
+    "scoringBaseline": {
+      "timeSeconds": 3179,
+      "attempts": 3058
+    },
+    "precision": 277.1
+  },
+  {
+    "rank": 316,
+    "name": "Chaotic Circles XII",
+    "creators": "Nox Eternis",
+    "id": "115930714",
+    "length": "1m 30s",
+    "tps": 540,
+    "precision": "",
+    "iaPerSecond": "",
+    "ratio": "W52.2(3) B19(1) SH14.4(2) R13.9(1) C0.5(0) D7.0(2) S93.0(2) IM2.8(1) NM97.2(1) 0.5X76.2(5) 3X19.8(4) 2X2.3(3) 1X1.7(2)",
+    "tags": [
+      "Circles",
+      "Spam",
+      "Pre-2.1"
+    ],
+    "tagOverrides": {
+      "gamemode:ball": false
+    },
+    "showcaseVideo": "https://www.youtube.com/watch?v=2tiI4851XNo",
+    "image": "",
+    "packs": [
+      "Old Impossible Nine Circles Pack"
+    ],
+    "victors": [
+      {
+        "name": "RMGD",
+        "date": "2026-05-10",
+        "time": "38m 21s",
+        "attempts": 3512,
+        "video": "https://youtu.be/PvJFAYTysCM"
+      },
+      {
+        "name": "Sashozz",
+        "date": "2026-05-11",
+        "time": "21m 57s",
+        "attempts": 5321,
+        "video": "https://www.youtube.com/watch?v=jmXwrw7K2gs"
+      },
+      {
+        "name": "Anceps",
+        "date": "2026-08-04",
+        "time": "18m 40s",
+        "attempts": 10191,
+        "video": "https://youtu.be/b_EMcIAy0NE"
+      },
+      {
+        "name": "kyle1saurus",
+        "date": "2026-12-09",
+        "time": "21m 39s",
+        "attempts": 7209,
+        "video": "https://www.youtube.com/playlist?list=PLfl6dvjODjOY"
+      }
+    ],
+    "scoringBaseline": {
+      "timeSeconds": 1120,
+      "attempts": 3512
+    }
+  },
+  {
+    "rank": 317,
+    "name": "Battle of the Shades (Phase 5)",
+    "creators": "GD virus",
+    "id": "138729631",
+    "length": "1m 2s",
+    "tps": 240,
+    "iaPerSecond": "",
+    "ratio": "C44.8(4) SH35(5) W5.8(1) B4.5(1) U3.8(1) R3.1(1) SP2.9(1) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 0.5X55(3) 1X26.9(4) 3X18(2) 2X0.1(1)",
+    "showcaseVideo": "https://www.youtube.com/watch?v=yDHvPEftBcI",
+    "image": "",
+    "packs": [],
+    "victors": [
+      {
+        "name": "kyle1saurus",
+        "date": "2026-11-05",
+        "time": "12m 15s",
+        "attempts": 995,
+        "video": "https://www.youtube.com/playlist?list=PLGvkEsY_umOc"
+      }
+    ],
+    "scoringBaseline": {
+      "timeSeconds": 735,
+      "attempts": 995
+    }
+  },
+  {
+    "rank": 318,
+    "name": "Battle of the Shades",
+    "creators": "Jester",
+    "id": "13536376",
+    "length": "1m 30s",
+    "tps": 240,
+    "iaPerSecond": "",
+    "ratio": "C25.4(12) SH22.4(16) W19.7(15) SP8.8(9) R7.9(8) U6.5(11) B6.2(7) SW3(3) D18.6(2) S81.4(2) IM0.0(0) NM100.0(0) 3X94.4(2) 1X5.2(2) 2X0.4(1)",
+    "showcaseVideo": "https://youtu.be/DipPvUJ--Sc",
+    "image": "",
+    "packs": [],
+    "victors": [
+      {
+        "name": "RMGD",
+        "date": "2026-06-13",
+        "time": "24m 51s",
+        "attempts": 1875,
+        "video": "https://youtu.be/SPhqUF5Fjs0"
+      },
+      {
+        "name": "kyle1saurus",
+        "date": "2026-11-05",
+        "time": "26m 9s",
+        "attempts": 2579,
+        "video": "https://youtu.be/h3thw62nhvQ"
+      }
+    ],
+    "scoringBaseline": {
+      "timeSeconds": 1491,
+      "attempts": 1875
+    },
+    "precision": 419.3
+  },
+  {
+    "rank": 319,
     "name": "Sakupen End",
     "creators": "Nick24",
     "id": "100856004",
@@ -10547,7 +11576,8 @@
     "showcaseVideo": "https://youtu.be/xJMDlzGyb6c",
     "image": "",
     "packs": [
-      "XL Pack"
+      "XL Pack",
+      "Sakupen Pack"
     ],
     "victors": [
       {
@@ -10768,618 +11798,7 @@
     }
   },
   {
-    "rank": 289,
-    "name": "ANGELICIDE XL",
-    "creators": "lexycat, MadisonYuko, ahnd",
-    "id": "139716683",
-    "length": "3m 21s",
-    "tps": 240,
-    "ratio": "C37.1(69) W26.2(60) SH11.9(30) U9.1(41) B8.1(39) SP4.5(18) R3(9) D21.0(62) S79.0(61) IM0.0(0) NM100.0(0) 4X42.8(26) 3X22.6(29) 0.5X14.4(8) 2X13.3(14) 1X7(8)",
-    "showcaseVideo": "https://www.youtube.com/watch?v=NYNj1j0zwR8",
-    "image": "",
-    "packs": [],
-    "victors": [
-      {
-        "name": "Aiden2644",
-        "date": "2026-10-11",
-        "time": "1h 12m 43s",
-        "attempts": 5792,
-        "video": "https://youtu.be/tk0FyVckY_Q"
-      },
-      {
-        "name": "kyle1saurus",
-        "date": "2026-11-01",
-        "time": "1h 4m 38s",
-        "attempts": 5677,
-        "video": "https://youtu.be/AOgf6slWcvw"
-      }
-    ],
-    "scoringBaseline": {
-      "timeSeconds": 4363,
-      "attempts": 5792
-    }
-  },
-  {
-    "rank": 290,
-    "name": "Angelicide (True Unnerfed)",
-    "creators": "lexycat, MadisonYuko",
-    "id": "152780593",
-    "length": "1m 32s",
-    "tps": 240,
-    "precision": "",
-    "iaPerSecond": "",
-    "ratio": "C34.5(33) W27.7(33) SH12.4(10) U9.5(21) B9.4(23) R3.9(6) SP2.6(8) D21.1(37) S78.9(36) IM0.0(0) NM100.0(0) 4X43.6(17) 3X29.8(17) 0.5X18.1(4) 2X5.8(5) 1X2.7(3)",
-    "showcaseVideo": "https://www.youtube.com/watch?v=r9tKrnX4QsQ",
-    "image": "",
-    "packs": [],
-    "victors": [
-      {
-        "name": "kyle1saurus",
-        "date": "2026-11-21",
-        "time": "41m 8s",
-        "attempts": 4877,
-        "video": "https://youtu.be/MwXpVEmkP38"
-      }
-    ],
-    "scoringBaseline": {
-      "timeSeconds": 2468,
-      "attempts": 4877
-    }
-  },
-  {
-    "rank": 291,
-    "name": "Comet Observatory",
-    "creators": "AnonIIExt",
-    "id": "77110935",
-    "length": "1m 2s",
-    "tps": 240,
-    "ratio": "R26.8(1) SH26.5(3) B15(2) W13(2) U13(1) C5.6(1) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 0.5X59.1(3) 1X31.1(3) 2X7.7(1) 3X2.1(1)",
-    "showcaseVideo": "https://www.youtube.com/watch?v=Ybr00MUXd2g",
-    "image": "",
-    "victors": [
-      {
-        "name": "Shween",
-        "date": "2024-11-01",
-        "time": "",
-        "attempts": 8238,
-        "video": "https://youtu.be/zS7JgCPOf0Q?t=554"
-      },
-      {
-        "name": "RMGD",
-        "date": "2026-04-25",
-        "time": "29m 27s",
-        "attempts": 2111,
-        "video": "https://youtu.be/9cJ_K5-8bhs"
-      },
-      {
-        "name": "Sashozz",
-        "date": "2026-04-20",
-        "time": "29m 50s",
-        "attempts": 2715,
-        "video": "https://youtu.be/uhQqL-bQk34"
-      }
-    ],
-    "scoringBaseline": {
-      "timeSeconds": 1767,
-      "attempts": 2111
-    },
-    "packs": [],
-    "precision": 694.23
-  },
-  {
-    "rank": 292,
-    "name": "Empyrean is dead",
-    "creators": "070, kyle1saurus",
-    "id": "147097702",
-    "length": "3m 2s",
-    "tps": 240,
-    "ratio": "C34.1(12) SH28.4(12) W24.9(9) B12.7(6) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 1X36.2(21) 2X25.8(21) 0.5X16.4(15) 3X16.3(12) 4X5.3(12)",
-    "showcaseVideo": "https://www.youtube.com/watch?v=GUxcWS79BJA",
-    "image": "",
-    "victors": [
-      {
-        "name": "kyle1saurus",
-        "date": "2026-08-16",
-        "time": "39m 5s",
-        "attempts": 4486,
-        "video": "https://youtu.be/HuxLrj_UZE4"
-      }
-    ],
-    "scoringBaseline": {
-      "timeSeconds": 2345,
-      "attempts": 4486
-    },
-    "packs": [
-      "2019 Pack"
-    ]
-  },
-  {
-    "rank": 293,
-    "name": "Eruption",
-    "creators": "hurmichael",
-    "id": "144744379",
-    "length": "1m 8s",
-    "tps": 288,
-    "ratio": "U48(6) SH19.3(5) C14.7(1) W13.2(3) B3.5(2) R1.4(1) D21.4(4) S78.6(4) IM81.0(1) NM19.0(0) 0.5X68(5) 1X19(1) 2X11.5(5) 3X1.4(2)",
-    "showcaseVideo": "https://youtu.be/DwBVih7thfY?si=bM3rnA8zTOqrGaBS",
-    "image": "",
-    "victors": [
-      {
-        "name": "RMGD",
-        "date": "2026-07-12",
-        "time": "23m 32s",
-        "attempts": 1772,
-        "video": "https://youtu.be/y9uVavnjggs?si=if-zJzFZ-Je7oXo-"
-      }
-    ],
-    "scoringBaseline": {
-      "timeSeconds": 1412,
-      "attempts": 1772
-    },
-    "packs": []
-  },
-  {
-    "rank": 294,
-    "name": "IcosihenaNeverClear",
-    "creators": "HaydenDom, tipsx, & more",
-    "id": "146755611",
-    "length": "3m 5s",
-    "tps": 240,
-    "ratio": "C43.2(27) SH25.2(24) B21.3(18) U10.4(6) D0.0(0) S100.0(0) IM11.2(21) NM88.8(21) 1X100(1)",
-    "showcaseVideo": "",
-    "image": "",
-    "victors": [
-      {
-        "name": "kyle1saurus",
-        "date": "2026-08-10",
-        "time": "38m 27s",
-        "attempts": 2364,
-        "video": "https://youtu.be/gTENI3zqzqE"
-      }
-    ],
-    "scoringBaseline": {
-      "timeSeconds": 2307,
-      "attempts": 2364
-    },
-    "packs": []
-  },
-  {
-    "rank": 295,
-    "name": "Silent Acropolis",
-    "creators": "1cicl3",
-    "id": "83061483",
-    "length": "1m 13s",
-    "tps": 360,
-    "ratio": "C27.8(2) SH25.7(2) W19.9(1) B17.5(2) U9.2(1) D14.5(2) S85.5(2) IM2.9(2) NM97.1(2) 4X99.3(1) 0.5X0.7(1)",
-    "showcaseVideo": "https://youtu.be/grPvsJq1BGM?si=JrHgtczQ7LyutDCt",
-    "image": "",
-    "victors": [
-      {
-        "name": "kyle1saurus",
-        "date": "2026-08-05",
-        "time": "51m 17s",
-        "attempts": 2813,
-        "video": "https://youtu.be/q21h65hunV8"
-      }
-    ],
-    "scoringBaseline": {
-      "timeSeconds": 3077,
-      "attempts": 2813
-    },
-    "packs": [
-      "Polis Pack",
-      "1Cicl3 Pack"
-    ]
-  },
-  {
-    "rank": 296,
-    "name": "Silent Jawbreaker (Unnerfed)",
-    "creators": "TheCyberr, jcob, evileyegalaxy",
-    "id": "136063350",
-    "length": "1m 6s",
-    "tps": 240,
-    "ratio": "C41.5(3) W33(2) SH21.3(3) B4.3(1) D3.3(2) S96.7(2) IM0.0(0) NM100.0(0) 0.5X51.1(6) 3X22.8(6) 1X14.8(4) 2X10.9(2) 4X0.5(1)",
-    "showcaseVideo": "https://youtu.be/sMSnsVyGS4o?si=qnBithY3rtrH6jkQ",
-    "image": "",
-    "victors": [
-      {
-        "name": "RMGD",
-        "date": "2026-07-10",
-        "time": "22m 46s",
-        "attempts": 1962,
-        "video": "https://youtu.be/TlYa2DQwl-Y?si=OeFc5CRo03WIbG1f"
-      },
-      {
-        "name": "Stereogamer992",
-        "date": "2026-07-30",
-        "time": "22m 19s",
-        "attempts": 10211,
-        "video": "https://youtu.be/patJkOFYOf8"
-      },
-      {
-        "name": "Anceps",
-        "date": "2026-09-23",
-        "time": "11m 47s",
-        "attempts": 2871,
-        "video": "https://youtu.be/Z20fooXWNrY"
-      },
-      {
-        "name": "Aiden2644",
-        "date": "2026-10-04",
-        "time": "24m 42s",
-        "attempts": 2196,
-        "video": "https://youtu.be/DCKLp_exiXE"
-      }
-    ],
-    "scoringBaseline": {
-      "timeSeconds": 707,
-      "attempts": 1962
-    },
-    "packs": []
-  },
-  {
-    "rank": 297,
-    "name": "Silent Voorhees",
-    "creators": "strhck",
-    "id": "108653117",
-    "length": "2m 11s",
-    "tps": 240,
-    "ratio": "C39.5(17) W22.2(12) SH22(16) B9.8(6) U6.5(7) D4.4(1) S95.6(1) IM0.0(0) NM100.0(0) 0.5X69.2(13) 1X13.1(10) 2X11(13) 3X6.6(10)",
-    "showcaseVideo": "https://youtu.be/YzzBgs91ee0",
-    "image": "",
-    "victors": [
-      {
-        "name": "RMGD",
-        "date": "2026-07-15",
-        "time": "22m 29s",
-        "attempts": 1647,
-        "video": "https://youtu.be/TnLLCbgVJcE"
-      }
-    ],
-    "scoringBaseline": {
-      "timeSeconds": 1349,
-      "attempts": 1647
-    },
-    "packs": []
-  },
-  {
-    "rank": 298,
-    "name": "VERY SAD HUTOEW",
-    "creators": "realhutoew",
-    "id": "76946004",
-    "length": "",
-    "tps": 805,
-    "ratio": "W54(5) C16.2(4) SP16.1(1) SH13.6(2) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 0.5X45.4(4) 4X24.7(3) 2X24(2) 3X4(2) 1X2(1)",
-    "showcaseVideo": "https://youtu.be/r2mSSo7LNVE?si=Gyq95x0PTsPqPpgp",
-    "image": "",
-    "victors": [
-      {
-        "name": "Stereogamer992",
-        "date": "2026-09-19",
-        "time": "31m 8s",
-        "attempts": 14865,
-        "video": "https://youtube.com/live/Gcu3jdfL_0A"
-      },
-      {
-        "name": "RMGD",
-        "date": "2026-09-19",
-        "time": "28m 6s",
-        "attempts": 6701,
-        "video": "https://www.youtube.com/playlist?list=PLVC8k9jc7siE"
-      }
-    ],
-    "scoringBaseline": {
-      "timeSeconds": 1686,
-      "attempts": 6701
-    },
-    "packs": []
-  },
-  {
-    "rank": 299,
-    "name": "Silent Classical VIP",
-    "creators": "gdnucleax, chilliusvgm",
-    "id": "115597288",
-    "length": "1m 52s",
-    "tps": 240,
-    "ratio": "C48.8(4) W22.9(5) B13.1(3) SH9.5(3) U5.7(2) D7.0(2) S93.0(2) IM0.0(0) NM100.0(0) 0.5X54.4(12) 1X31.5(7) 3X13.4(7) 2X0.7(1)",
-    "showcaseVideo": "https://www.youtube.com/watch?v=oP3s3_zlgpk",
-    "image": "",
-    "victors": [
-      {
-        "name": "kyle1saurus",
-        "date": "2026-09-23",
-        "time": "35m 8s",
-        "attempts": 6636,
-        "video": "https://youtu.be/n06NmIvxCPc"
-      },
-      {
-        "name": "Aiden2644",
-        "date": "2026-10-03",
-        "time": "45m 21s",
-        "attempts": 5373,
-        "video": "https://youtu.be/9-pj3NxauMc"
-      },
-      {
-        "name": "RMGD",
-        "date": "2026-10-03",
-        "time": "27m 43s",
-        "attempts": 6750,
-        "video": "https://youtu.be/OUpSqEX8dTY"
-      }
-    ],
-    "scoringBaseline": {
-      "timeSeconds": 2108,
-      "attempts": 6636
-    },
-    "packs": []
-  },
-  {
-    "rank": 300,
-    "name": "CataSkyBath",
-    "creators": "Borpi",
-    "id": "144774758",
-    "length": "4m 26s",
-    "tps": 240,
-    "precision": "",
-    "iaPerSecond": "",
-    "ratio": "W37.5(21) C29.3(18) SH17.7(17) B13(6) U2.2(7) R0.3(1) D2.2(1) S97.8(1) IM3.2(2) NM96.8(2) 0.5X55.1(15) 1X25.6(9) 3X13.8(12) 2X5.5(10)",
-    "showcaseVideo": "https://www.youtube.com/watch?v=YwmJfWgz1jA",
-    "image": "",
-    "packs": [],
-    "victors": [
-      {
-        "name": "kyle1saurus",
-        "date": "2026-10-23",
-        "time": "40m 25s",
-        "attempts": 4208,
-        "video": "https://youtu.be/4ynqPct1fCQ"
-      },
-      {
-        "name": "Aiden2644",
-        "date": "2026-11-21",
-        "time": "45m 30s",
-        "attempts": 4504,
-        "video": "https://youtu.be/DVzd7sz5Hco"
-      }
-    ],
-    "scoringBaseline": {
-      "timeSeconds": 2425,
-      "attempts": 4208
-    }
-  },
-  {
-    "rank": 301,
-    "name": "Chrysalis",
-    "creators": "Ko4kuma",
-    "id": "120739944",
-    "length": "2m 58s",
-    "tps": 240,
-    "iaPerSecond": "",
-    "ratio": "C62.6(26) SH25.2(10) R6.1(3) U2.7(9) SP1.3(6) W1.1(7) B0.8(4) SW0.2(2) D8.3(2) S91.7(2) IM0.0(0) NM100.0(0) 1X54(2) 4X14.8(3) 2X13.4(3) 3X10.1(3) 0.5X7.7(1)",
-    "showcaseVideo": "https://www.youtube.com/watch?v=Ha5dIdk13f8",
-    "image": "",
-    "packs": [],
-    "victors": [
-      {
-        "name": "kyle1saurus",
-        "date": "2026-11-03",
-        "time": "34m 16s",
-        "attempts": 3176,
-        "video": "https://youtu.be/osIhqTOj_b0"
-      }
-    ],
-    "scoringBaseline": {
-      "timeSeconds": 2056,
-      "attempts": 3176
-    }
-  },
-  {
-    "rank": 302,
-    "name": "Minecraft Nether",
-    "creators": "realhutoew, kyle1saurus",
-    "id": "150969709",
-    "length": "2m 55s",
-    "tps": 277,
-    "iaPerSecond": "",
-    "ratio": "C88.1(12) W7.4(6) SH4.5(6) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 0.5X100(1)",
-    "showcaseVideo": "",
-    "image": "",
-    "packs": [],
-    "victors": [
-      {
-        "name": "kyle1saurus",
-        "date": "2026-10-21",
-        "time": "35m 33s",
-        "attempts": 5304,
-        "video": "https://www.youtube.com/playlist?list=PLPn_DPgKb7Jo"
-      }
-    ],
-    "scoringBaseline": {
-      "timeSeconds": 2133,
-      "attempts": 5304
-    }
-  },
-  {
-    "rank": 303,
-    "name": "EVIL TOWER OF CYBER",
-    "creators": "TheCyberr",
-    "id": "142824813",
-    "length": "1m 3s",
-    "tps": 240,
-    "precision": 363.49,
-    "iaPerSecond": "",
-    "ratio": "",
-    "tags": [
-      "Swifts"
-    ],
-    "tagOverrides": {},
-    "showcaseVideo": "https://www.youtube.com/watch?v=hqB5-7rncdI",
-    "image": "",
-    "packs": [],
-    "victors": [
-      {
-        "name": "kyle1saurus",
-        "date": "2026-11-22",
-        "time": "19m 27s",
-        "attempts": 2212,
-        "video": "https://youtu.be/1Ujx0R7Mpgg"
-      }
-    ],
-    "scoringBaseline": {
-      "timeSeconds": 1535,
-      "attempts": 3340
-    }
-  },
-  {
-    "rank": 304,
-    "name": "Phantom Clubstep",
-    "creators": "AnknownGD, AlexRo2706",
-    "id": "148576147",
-    "length": "1m 27s",
-    "tps": 240,
-    "iaPerSecond": "",
-    "ratio": "C51.4(12) B21.4(8) SH10.6(8) U8.4(5) W7.9(2) R0.1(1) D9.0(1) S91.0(1) IM42.5(17) NM57.5(17) 0.5X53.3(11) 1X33.4(7) 2X9.1(5) 3X4.2(3)",
-    "showcaseVideo": "https://youtu.be/tXlm7jH4ehs",
-    "image": "",
-    "packs": [],
-    "victors": [
-      {
-        "name": "kyle1saurus",
-        "date": "2026-11-19",
-        "time": "34m 9s",
-        "attempts": 3747,
-        "video": "https://youtu.be/jMWz3M3-oag"
-      }
-    ],
-    "scoringBaseline": {
-      "timeSeconds": 2049,
-      "attempts": 3747
-    }
-  },
-  {
-    "rank": 305,
-    "name": "Devils myths (Unnerfed)",
-    "creators": "wesselgd",
-    "id": "121452959",
-    "length": "2m 50s",
-    "tps": 240,
-    "iaPerSecond": "",
-    "ratio": "C45.9(14) R18.5(6) U12.5(3) W8.8(5) B6.6(4) SH6(8) SW1.7(2) D17.2(8) S82.8(8) IM0.0(0) NM100.0(0) 0.5X76.8(7) 2X8.6(4) 4X6.6(1) 3X4.8(3) 1X3.1(1)",
-    "showcaseVideo": "https://www.youtube.com/watch?v=sOyCDnZZAw4",
-    "image": "",
-    "packs": [],
-    "victors": [
-      {
-        "name": "kyle1saurus",
-        "date": "2026-11-19",
-        "time": "36m 48s",
-        "attempts": 2558,
-        "video": "https://youtu.be/A7MHnwLwkpQ"
-      }
-    ],
-    "scoringBaseline": {
-      "timeSeconds": 2208,
-      "attempts": 2558
-    }
-  },
-  {
-    "rank": 306,
-    "name": "Dreamscapes",
-    "creators": "Vizi",
-    "id": "146202766",
-    "length": "2m 27s",
-    "tps": 240,
-    "iaPerSecond": "",
-    "ratio": "R100(0) D4.2(2) S95.8(2) IM0.0(0) NM100.0(0) 1X61.7(21) 0.5X32.9(13) 2X4(8) 3X1.4(4)",
-    "showcaseVideo": "https://www.youtube.com/watch?v=mj1RAVc9QL4",
-    "image": "",
-    "packs": [
-      "One Gamemode Pack"
-    ],
-    "victors": [
-      {
-        "name": "kyle1saurus",
-        "date": "2026-09-13",
-        "time": "52m 59s",
-        "attempts": 3058,
-        "video": "https://www.youtube.com/playlist?list=PLTzl92X6UDSM"
-      },
-      {
-        "name": "Anceps",
-        "date": "2026-11-09",
-        "time": "26m 37s",
-        "attempts": 2906,
-        "video": "https://youtu.be/Bysaw0PYRFo"
-      }
-    ],
-    "scoringBaseline": {
-      "timeSeconds": 3179,
-      "attempts": 3058
-    },
-    "precision": 277.1
-  },
-  {
-    "rank": 307,
-    "name": "Battle of the Shades (Phase 5)",
-    "creators": "GD virus",
-    "id": "138729631",
-    "length": "1m 2s",
-    "tps": 240,
-    "iaPerSecond": "",
-    "ratio": "C44.8(4) SH35(5) W5.8(1) B4.5(1) U3.8(1) R3.1(1) SP2.9(1) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 0.5X55(3) 1X26.9(4) 3X18(2) 2X0.1(1)",
-    "showcaseVideo": "https://www.youtube.com/watch?v=yDHvPEftBcI",
-    "image": "",
-    "packs": [],
-    "victors": [
-      {
-        "name": "kyle1saurus",
-        "date": "2026-11-05",
-        "time": "12m 15s",
-        "attempts": 995,
-        "video": "https://www.youtube.com/playlist?list=PLGvkEsY_umOc"
-      }
-    ],
-    "scoringBaseline": {
-      "timeSeconds": 735,
-      "attempts": 995
-    }
-  },
-  {
-    "rank": 308,
-    "name": "Battle of the Shades",
-    "creators": "Jester",
-    "id": "13536376",
-    "length": "1m 30s",
-    "tps": 240,
-    "iaPerSecond": "",
-    "ratio": "C25.4(12) SH22.4(16) W19.7(15) SP8.8(9) R7.9(8) U6.5(11) B6.2(7) SW3(3) D18.6(2) S81.4(2) IM0.0(0) NM100.0(0) 3X94.4(2) 1X5.2(2) 2X0.4(1)",
-    "showcaseVideo": "https://youtu.be/DipPvUJ--Sc",
-    "image": "",
-    "packs": [],
-    "victors": [
-      {
-        "name": "RMGD",
-        "date": "2026-06-13",
-        "time": "24m 51s",
-        "attempts": 1875,
-        "video": "https://youtu.be/SPhqUF5Fjs0"
-      },
-      {
-        "name": "kyle1saurus",
-        "date": "2026-11-05",
-        "time": "26m 9s",
-        "attempts": 2579,
-        "video": "https://youtu.be/h3thw62nhvQ"
-      }
-    ],
-    "scoringBaseline": {
-      "timeSeconds": 1491,
-      "attempts": 1875
-    },
-    "precision": 419.3
-  },
-  {
-    "rank": 309,
+    "rank": 320,
     "name": "Paranoia",
     "creators": "AnonIIExt",
     "id": "112716270",
@@ -11410,7 +11829,7 @@
     }
   },
   {
-    "rank": 310,
+    "rank": 321,
     "name": "Lament",
     "creators": "NeltharioN",
     "id": "148884468",
@@ -11441,7 +11860,7 @@
     }
   },
   {
-    "rank": 311,
+    "rank": 322,
     "name": "HMSCSCCISCCS",
     "creators": "Akyse & more",
     "id": "77341751",
@@ -11468,7 +11887,7 @@
     }
   },
   {
-    "rank": 312,
+    "rank": 323,
     "name": "michael madness",
     "creators": "anxev, kalculus19",
     "id": "151008678",
@@ -11494,7 +11913,7 @@
     }
   },
   {
-    "rank": 313,
+    "rank": 324,
     "name": "The Falling Mysts",
     "creators": "cheapyyyyy",
     "id": "141735413",
@@ -11549,7 +11968,7 @@
     }
   },
   {
-    "rank": 314,
+    "rank": 325,
     "name": "Six Paths of Pain (Old)",
     "creators": "GionniBlood",
     "id": "63117908",
@@ -11619,7 +12038,7 @@
     }
   },
   {
-    "rank": 315,
+    "rank": 326,
     "name": "Six Paths of Pain (Old Redeco)",
     "creators": "GionniBlood, knali2001",
     "id": "69314937",
@@ -11652,7 +12071,7 @@
     }
   },
   {
-    "rank": 316,
+    "rank": 327,
     "name": "Triality",
     "creators": "cheapyyyyy, kyle1saurus",
     "id": "147165197",
@@ -11677,7 +12096,7 @@
     "packs": []
   },
   {
-    "rank": 317,
+    "rank": 328,
     "name": "Rogideon",
     "creators": "Bordonn, JuelzT",
     "id": "73718930",
@@ -11716,7 +12135,7 @@
     "packs": []
   },
   {
-    "rank": 318,
+    "rank": 329,
     "name": "Deadly Circles (Genial)",
     "creators": "Genial",
     "id": "134368013",
@@ -11744,7 +12163,7 @@
     ]
   },
   {
-    "rank": 319,
+    "rank": 330,
     "name": "i n j u r y (Old)",
     "creators": "greafer",
     "id": "83966317",
@@ -11774,7 +12193,7 @@
     "precision": 374.02
   },
   {
-    "rank": 320,
+    "rank": 331,
     "name": "Aggravation",
     "creators": "GDNacho",
     "id": "36411477",
@@ -11788,8 +12207,7 @@
     "showcaseVideo": "https://www.youtube.com/watch?v=4b4Gi0av1tA",
     "image": "",
     "packs": [
-      "Fanmade Exasperation Pack",
-      "2017 Pack"
+      "Fanmade Exasperation Pack"
     ],
     "victors": [
       {
@@ -11813,7 +12231,7 @@
     }
   },
   {
-    "rank": 321,
+    "rank": 332,
     "name": "Rogideon (RMGD)",
     "creators": "Bordonn, JuelzT",
     "id": "143514839",
@@ -11838,7 +12256,7 @@
     "packs": []
   },
   {
-    "rank": 322,
+    "rank": 333,
     "name": "drewn (Buffed)",
     "creators": "Dcat2, Anceps",
     "id": "153375259",
@@ -11872,57 +12290,7 @@
     }
   },
   {
-    "rank": 323,
-    "name": "Galaxy Reactor",
-    "creators": "AnonIIExt",
-    "id": "78862019",
-    "length": "1m 33s",
-    "tps": 240,
-    "precision": "",
-    "iaPerSecond": "",
-    "ratio": "SH41.6(5) W35.2(4) U14.7(1) C8.4(3) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 0.5X57.4(5) 1X24.6(5) 3X12.2(3) 2X5.8(3)",
-    "tags": [],
-    "tagOverrides": {},
-    "showcaseVideo": "https://www.youtube.com/watch?v=oYXke81wbTs",
-    "image": "",
-    "packs": [],
-    "victors": [
-      {
-        "name": "kyle1saurus",
-        "date": "2026-11-11",
-        "time": "28m 4s",
-        "attempts": 2272,
-        "video": "https://youtu.be/KIrFq-YMzaw"
-      },
-      {
-        "name": "Anceps",
-        "date": "2026-11-16",
-        "time": "23m 26s",
-        "attempts": 8751,
-        "video": "https://youtu.be/mDVOUOcfYk0"
-      },
-      {
-        "name": "RMGD",
-        "date": "2026-11-21",
-        "time": "30m 37s",
-        "attempts": 5529,
-        "video": "https://youtu.be/NDOw9JX6chc"
-      },
-      {
-        "name": "Aiden2644",
-        "date": "2026-11-30",
-        "time": "32m 30s",
-        "attempts": 2699,
-        "video": "https://youtu.be/YxXiBN_t5ag"
-      }
-    ],
-    "scoringBaseline": {
-      "timeSeconds": 1684,
-      "attempts": 2272
-    }
-  },
-  {
-    "rank": 324,
+    "rank": 334,
     "name": "Malevolent Necrohol",
     "creators": "EsisOfficial",
     "id": "79754911",
@@ -11961,7 +12329,7 @@
     "packs": []
   },
   {
-    "rank": 325,
+    "rank": 335,
     "name": "Astrala Nightmare (Unnerfed)",
     "creators": "Jax, Cb303, Astrala",
     "id": "96914375",
@@ -11999,7 +12367,7 @@
     }
   },
   {
-    "rank": 326,
+    "rank": 336,
     "name": "A wish to say",
     "creators": "AuraXalaiv",
     "id": "124228880",
@@ -12038,7 +12406,7 @@
     "packs": []
   },
   {
-    "rank": 327,
+    "rank": 337,
     "name": "Noctopolis",
     "creators": "iIZeroGMDIi",
     "id": "130028977",
@@ -12076,7 +12444,36 @@
     }
   },
   {
-    "rank": 328,
+    "rank": 338,
+    "name": "TRAUMA",
+    "creators": "Psycix, Z3rr0s",
+    "id": "149360619",
+    "length": "1m 26s",
+    "tps": 240,
+    "precision": "",
+    "iaPerSecond": "",
+    "ratio": "C74.4(3) W15(8) SH6.6(6) SP2.4(1) U0.9(2) B0.4(1) R0.4(1) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 0.5X76(4) 4X10.9(1) 1X7.2(4) 2X3.5(4) 3X2.4(3)",
+    "tags": [],
+    "tagOverrides": {},
+    "showcaseVideo": "https://www.youtube.com/watch?v=o9ueWxXEvUs",
+    "image": "",
+    "packs": [],
+    "victors": [
+      {
+        "name": "kyle1saurus",
+        "date": "2026-12-13",
+        "time": "28m 51s",
+        "attempts": 2616,
+        "video": "https://youtu.be/jfHVFbYRO1E"
+      }
+    ],
+    "scoringBaseline": {
+      "timeSeconds": 1731,
+      "attempts": 2616
+    }
+  },
+  {
+    "rank": 339,
     "name": "Society (Unnerfed)",
     "creators": "Neomarbilan & more",
     "id": "143160946",
@@ -12134,7 +12531,7 @@
     }
   },
   {
-    "rank": 329,
+    "rank": 340,
     "name": "Azure Cyclone",
     "creators": "realhutoew",
     "id": "75325000",
@@ -12166,7 +12563,7 @@
     "packs": []
   },
   {
-    "rank": 330,
+    "rank": 341,
     "name": "Desperation Dance",
     "creators": "Nick24, Statera",
     "id": "145140898",
@@ -12183,7 +12580,9 @@
     },
     "showcaseVideo": "",
     "image": "",
-    "packs": [],
+    "packs": [
+      "Sakupen Pack"
+    ],
     "victors": [
       {
         "name": "RMGD",
@@ -12213,16 +12612,22 @@
     }
   },
   {
-    "rank": 331,
+    "rank": 342,
     "name": "death corridor lol",
     "creators": "RMGD",
     "id": "142828849",
     "length": "4m 5s",
     "tps": 240,
+    "precision": "",
+    "iaPerSecond": "",
     "ratio": "W99.9(1) C0.1(0) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 2X100(1)",
+    "tags": [],
+    "tagOverrides": {},
     "showcaseVideo": "",
     "image": "",
-    "packs": [],
+    "packs": [
+      "Repetitive Pack"
+    ],
     "victors": [
       {
         "name": "RMGD",
@@ -12245,7 +12650,7 @@
     }
   },
   {
-    "rank": 332,
+    "rank": 343,
     "name": "question processing",
     "creators": "Arsenjeex",
     "id": "116036581",
@@ -12284,7 +12689,7 @@
     "packs": []
   },
   {
-    "rank": 333,
+    "rank": 344,
     "name": "Unnamed 666",
     "creators": "TMco & more",
     "id": "75284290",
@@ -12314,6 +12719,13 @@
         "time": "32m 47s",
         "attempts": 2089,
         "video": "https://youtu.be/UYpORl5GXJc"
+      },
+      {
+        "name": "Aiden2644",
+        "date": "2026-12-15",
+        "time": "34m 53s",
+        "attempts": 2393,
+        "video": "https://youtu.be/t73o-mF08ME"
       }
     ],
     "scoringBaseline": {
@@ -12322,7 +12734,7 @@
     }
   },
   {
-    "rank": 334,
+    "rank": 345,
     "name": "RED ZONE",
     "creators": "AngelEffect",
     "id": "136000139",
@@ -12349,7 +12761,7 @@
     ]
   },
   {
-    "rank": 335,
+    "rank": 346,
     "name": "Checkmate",
     "creators": "izofdoors",
     "id": "66586224",
@@ -12431,7 +12843,7 @@
     "precision": 689.1
   },
   {
-    "rank": 336,
+    "rank": 347,
     "name": "Chino Chan Chaoz",
     "creators": "AngelEffect",
     "id": "125467377",
@@ -12456,7 +12868,7 @@
     "packs": []
   },
   {
-    "rank": 337,
+    "rank": 348,
     "name": "Firestarter is dead",
     "creators": "Mufferasu, kyle1saurus",
     "id": "146623704",
@@ -12481,7 +12893,57 @@
     "packs": []
   },
   {
-    "rank": 338,
+    "rank": 349,
+    "name": "Galaxy Reactor",
+    "creators": "AnonIIExt",
+    "id": "78862019",
+    "length": "1m 33s",
+    "tps": 240,
+    "precision": "",
+    "iaPerSecond": "",
+    "ratio": "SH41.6(5) W35.2(4) U14.7(1) C8.4(3) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 0.5X57.4(5) 1X24.6(5) 3X12.2(3) 2X5.8(3)",
+    "tags": [],
+    "tagOverrides": {},
+    "showcaseVideo": "https://www.youtube.com/watch?v=oYXke81wbTs",
+    "image": "",
+    "packs": [],
+    "victors": [
+      {
+        "name": "kyle1saurus",
+        "date": "2026-11-11",
+        "time": "28m 4s",
+        "attempts": 2272,
+        "video": "https://youtu.be/KIrFq-YMzaw"
+      },
+      {
+        "name": "Anceps",
+        "date": "2026-11-16",
+        "time": "23m 26s",
+        "attempts": 8751,
+        "video": "https://youtu.be/mDVOUOcfYk0"
+      },
+      {
+        "name": "RMGD",
+        "date": "2026-11-21",
+        "time": "30m 37s",
+        "attempts": 5529,
+        "video": "https://youtu.be/NDOw9JX6chc"
+      },
+      {
+        "name": "Aiden2644",
+        "date": "2026-11-30",
+        "time": "32m 30s",
+        "attempts": 2699,
+        "video": "https://youtu.be/YxXiBN_t5ag"
+      }
+    ],
+    "scoringBaseline": {
+      "timeSeconds": 1684,
+      "attempts": 2272
+    }
+  },
+  {
+    "rank": 350,
     "name": "Cataclysm Stage",
     "creators": "Kermode GD",
     "id": "94303324",
@@ -12506,7 +12968,7 @@
     "packs": []
   },
   {
-    "rank": 339,
+    "rank": 351,
     "name": "Silent Classic (1P)",
     "creators": "fancydoesgd",
     "id": "132704246",
@@ -12538,7 +13000,7 @@
     "packs": []
   },
   {
-    "rank": 340,
+    "rank": 352,
     "name": "Flash",
     "creators": "Windogs",
     "id": "80177702",
@@ -12563,14 +13025,17 @@
     "packs": []
   },
   {
-    "rank": 341,
+    "rank": 353,
     "name": "UltimateChallengeMix",
     "creators": "ternasius & more",
     "id": "130777102",
     "length": "2m 45s",
     "tps": 240,
+    "precision": 513.793,
     "iaPerSecond": "",
     "ratio": "W56.2(10) C27(10) SH9.8(5) B4.4(1) U2.6(1) D3.5(3) S96.5(3) IM0.0(0) NM100.0(0) 0.5X68(22) 1X19.5(12) 3X5.7(11) 2X5.1(13) 4X1.6(5)",
+    "tags": [],
+    "tagOverrides": {},
     "showcaseVideo": "https://youtu.be/DiKAIkce5io",
     "image": "",
     "packs": [],
@@ -12607,11 +13072,10 @@
     "scoringBaseline": {
       "timeSeconds": 2381,
       "attempts": 3020
-    },
-    "precision": 488.8
+    }
   },
   {
-    "rank": 342,
+    "rank": 354,
     "name": "Amethyst (Buffed)",
     "creators": "iMist, LegendoLight, & more",
     "id": "121138291",
@@ -12649,7 +13113,7 @@
     }
   },
   {
-    "rank": 343,
+    "rank": 355,
     "name": "Silent problematic",
     "creators": "Arsenjeex",
     "id": "115429390",
@@ -12681,7 +13145,7 @@
     "packs": []
   },
   {
-    "rank": 344,
+    "rank": 356,
     "name": "Firework (losit)",
     "creators": "cherryteam, losit, RMGD",
     "id": "142120693",
@@ -12713,7 +13177,7 @@
     "packs": []
   },
   {
-    "rank": 345,
+    "rank": 357,
     "name": "MINUSclub (Old)",
     "creators": "SeptaGon7",
     "id": "78966757",
@@ -12740,7 +13204,7 @@
     ]
   },
   {
-    "rank": 346,
+    "rank": 358,
     "name": "Six Paths of Pain (geometricks12)",
     "creators": "geometricks12",
     "id": "135434788",
@@ -12772,7 +13236,7 @@
     "packs": []
   },
   {
-    "rank": 347,
+    "rank": 359,
     "name": "Sheep1Day",
     "creators": "7300",
     "id": "97165057",
@@ -12811,7 +13275,7 @@
     "packs": []
   },
   {
-    "rank": 348,
+    "rank": 360,
     "name": "The hell conjuror",
     "creators": "eightos, maus999",
     "id": "66333636",
@@ -12837,7 +13301,7 @@
     }
   },
   {
-    "rank": 349,
+    "rank": 361,
     "name": "Shaded Circles",
     "creators": "shadedpixture",
     "id": "128023834",
@@ -12870,7 +13334,7 @@
     "precision": 640.2
   },
   {
-    "rank": 350,
+    "rank": 362,
     "name": "Hated Demise",
     "creators": "IAmGone, SrGuillester",
     "id": "106603205",
@@ -12879,9 +13343,13 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "W31.5(5) C30.6(8) SH12.9(4) U11.7(1) B10.7(2) R2.6(1) D1.8(1) S98.2(1) IM2.7(1) NM97.3(1) 0.5X67.4(3) 1X27.3(2) 2X2.4(1) 4X1.8(2) 3X1.1(1)",
+    "tags": [],
+    "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=UzDTGSnQ8tY",
     "image": "",
-    "packs": [],
+    "packs": [
+      "2018 Pack"
+    ],
     "victors": [
       {
         "name": "kyle1saurus",
@@ -12904,7 +13372,7 @@
     }
   },
   {
-    "rank": 351,
+    "rank": 363,
     "name": "The Prototype",
     "creators": "cheapyyyyy",
     "id": "142025676",
@@ -12936,7 +13404,7 @@
     "packs": []
   },
   {
-    "rank": 352,
+    "rank": 364,
     "name": "BITSadmin",
     "creators": "Alephultra",
     "id": "123627676",
@@ -12968,7 +13436,7 @@
     "packs": []
   },
   {
-    "rank": 353,
+    "rank": 365,
     "name": "Art is Dead",
     "creators": "Dayrt, zarios",
     "id": "124241631",
@@ -12977,9 +13445,13 @@
     "precision": 347.95,
     "iaPerSecond": "",
     "ratio": "SH35.4(4) U29.7(6) C18.2(9) B16.8(5) D17.9(3) S82.1(3) IM39.0(33) NM61.0(33) 0.5X55.6(4) 1X20.5(4) 2X16.7(2) 3X7.2(1)",
+    "tags": [],
+    "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=NxPRxU6HWww",
     "image": "",
-    "packs": [],
+    "packs": [
+      "Mirror Portal Pack II"
+    ],
     "victors": [
       {
         "name": "Anceps",
@@ -12995,7 +13467,7 @@
     }
   },
   {
-    "rank": 354,
+    "rank": 366,
     "name": "Quality Control (No Counter)",
     "creators": "TheRealMartini, upcastpopcorn",
     "id": "146522351",
@@ -13020,7 +13492,7 @@
     "packs": []
   },
   {
-    "rank": 355,
+    "rank": 367,
     "name": "Slaughterhouse 1p5",
     "creators": "Anceps",
     "id": "114130329",
@@ -13069,7 +13541,7 @@
     "precision": 491.9
   },
   {
-    "rank": 356,
+    "rank": 368,
     "name": "ily qt uwu",
     "creators": "Zurteh",
     "id": "124236288",
@@ -13094,7 +13566,7 @@
     }
   },
   {
-    "rank": 357,
+    "rank": 369,
     "name": "ChallengeCirclesDead",
     "creators": "RMGD, kyle1saurus",
     "id": "147110806",
@@ -13126,7 +13598,7 @@
     "packs": []
   },
   {
-    "rank": 358,
+    "rank": 370,
     "name": "Near The Satan",
     "creators": "GogoOriginal, SakupinGMD, Dasemuu, Ligartoo",
     "id": "115691382",
@@ -13188,7 +13660,7 @@
     ]
   },
   {
-    "rank": 359,
+    "rank": 371,
     "name": "Neantide",
     "creators": "Hōsen",
     "id": "124377872",
@@ -13215,7 +13687,7 @@
     }
   },
   {
-    "rank": 360,
+    "rank": 372,
     "name": "SaTans Circles Dead",
     "creators": "IIZebII, Stereogamer992",
     "id": "148798515",
@@ -13240,7 +13712,7 @@
     "packs": []
   },
   {
-    "rank": 361,
+    "rank": 373,
     "name": "Silent Solar Circles",
     "creators": "gdnucleax",
     "id": "125260812",
@@ -13272,15 +13744,22 @@
     "packs": []
   },
   {
-    "rank": 362,
+    "rank": 374,
     "name": "Morisummer Lane",
     "creators": "AngelEffect",
     "id": "124759629",
     "length": "2m 15s",
     "tps": 240,
+    "precision": "",
+    "iaPerSecond": "",
     "ratio": "SH58.6(13) C23.7(10) U6.9(3) SP4.9(4) W3.5(4) B1.7(2) R0.8(3) D13.0(3) S87.0(3) IM0.0(0) NM100.0(0) 0.5X60(8) 1X17.2(6) 4X16.2(11) 2X3.9(2) 3X2.7(2)",
-    "showcaseVideo": "https://youtu.be/jjyrABJpvRM?si=EIoQrEb4k1qWOxk0",
+    "tags": [],
+    "tagOverrides": {},
+    "showcaseVideo": "https://youtu.be/jjyrABJpvRM",
     "image": "",
+    "packs": [
+      "AngelEffect Pack"
+    ],
     "victors": [
       {
         "name": "Name",
@@ -13288,18 +13767,22 @@
         "time": "36m 23s",
         "attempts": 2353,
         "video": "https://youtu.be/cDAIhDChyPI"
+      },
+      {
+        "name": "Aiden2644",
+        "date": "2026-12-16",
+        "time": "37m 58s",
+        "attempts": 2506,
+        "video": "https://youtu.be/Dp72Wvdq47Y"
       }
     ],
     "scoringBaseline": {
       "timeSeconds": 2183,
       "attempts": 2353
-    },
-    "packs": [
-      "AngelEffect Pack"
-    ]
+    }
   },
   {
-    "rank": 363,
+    "rank": 375,
     "name": "Partys Over",
     "creators": "glitchi, TheRealDarnoc",
     "id": "68655648",
@@ -13324,7 +13807,7 @@
     "packs": []
   },
   {
-    "rank": 364,
+    "rank": 376,
     "name": "Deadly Silence (Unnerfed)",
     "creators": "Edaan Rose",
     "id": "140257967",
@@ -13359,7 +13842,7 @@
     }
   },
   {
-    "rank": 365,
+    "rank": 377,
     "name": "Shin ONARA",
     "creators": "glitchi",
     "id": "146517362",
@@ -13384,7 +13867,7 @@
     "packs": []
   },
   {
-    "rank": 366,
+    "rank": 378,
     "name": "Wistfully (microgram)",
     "creators": "microgram, RealDynamix",
     "id": "101656380",
@@ -13438,7 +13921,7 @@
     "precision": 421.7
   },
   {
-    "rank": 367,
+    "rank": 379,
     "name": "Plastic Love",
     "creators": "Gabbyistoastman, SquishGD",
     "id": "110341331",
@@ -13463,7 +13946,7 @@
     "packs": []
   },
   {
-    "rank": 368,
+    "rank": 380,
     "name": "FNM04 fail comp",
     "creators": "kalculus19, Azertite",
     "id": "84779444",
@@ -13489,7 +13972,7 @@
     "precision": 587.1
   },
   {
-    "rank": 369,
+    "rank": 381,
     "name": "Shinigami 2019",
     "creators": "Woom, Chinex, Statera, & more",
     "id": "141810440",
@@ -13528,7 +14011,7 @@
     "packs": []
   },
   {
-    "rank": 370,
+    "rank": 382,
     "name": "Challenge Circles 2p (Unintended)",
     "creators": "RMGD",
     "id": "135819992",
@@ -13570,7 +14053,7 @@
     }
   },
   {
-    "rank": 371,
+    "rank": 383,
     "name": "afterMALTIGI",
     "creators": "TheCyberr, jcob, Exenity",
     "id": "143569973",
@@ -13596,7 +14079,7 @@
     }
   },
   {
-    "rank": 372,
+    "rank": 384,
     "name": "Madness",
     "creators": "MateussDev, Sequoya",
     "id": "81730725",
@@ -13639,7 +14122,38 @@
     ]
   },
   {
-    "rank": 373,
+    "rank": 385,
+    "name": "ENTRY THREE",
+    "creators": "Donovan, LoliGD",
+    "id": "151957945",
+    "length": "38s",
+    "tps": 240,
+    "precision": "",
+    "iaPerSecond": "",
+    "ratio": "SH58.8(3) W36.8(3) U4.4(1) D22.6(1) S77.4(1) IM0.0(0) NM100.0(0) 0.5X100(1)",
+    "tags": [
+      "2P"
+    ],
+    "tagOverrides": {},
+    "showcaseVideo": "https://youtu.be/udFXpjYriEY",
+    "image": "",
+    "packs": [],
+    "victors": [
+      {
+        "name": "kyle1saurus",
+        "date": "2026-12-10",
+        "time": "20m 55s",
+        "attempts": 4402,
+        "video": "https://youtu.be/D49aDpENb5U"
+      }
+    ],
+    "scoringBaseline": {
+      "timeSeconds": 1255,
+      "attempts": 4402
+    }
+  },
+  {
+    "rank": 386,
     "name": "Monodia",
     "creators": "Armadeus",
     "id": "57262123",
@@ -13683,7 +14197,7 @@
     }
   },
   {
-    "rank": 374,
+    "rank": 387,
     "name": "silent silhouette (Unnerfed)",
     "creators": "hhuuko, cairillic",
     "id": "84145309",
@@ -13736,7 +14250,7 @@
     ]
   },
   {
-    "rank": 375,
+    "rank": 388,
     "name": "SWI mega hard",
     "creators": "Cyclic & more",
     "id": "129859038",
@@ -13792,7 +14306,7 @@
     }
   },
   {
-    "rank": 376,
+    "rank": 389,
     "name": "SWI mega hard (Old)",
     "creators": "Cyclic & more",
     "id": "142495670",
@@ -13863,7 +14377,7 @@
     }
   },
   {
-    "rank": 377,
+    "rank": 390,
     "name": "Sonic Wave Reborn",
     "creators": "Catmeow69",
     "id": "114923170",
@@ -13922,7 +14436,7 @@
     }
   },
   {
-    "rank": 378,
+    "rank": 391,
     "name": "Angelicide (Unnerfed)",
     "creators": "lexycat, MadisonYuko",
     "id": "102135018",
@@ -13974,7 +14488,7 @@
     }
   },
   {
-    "rank": 379,
+    "rank": 392,
     "name": "Liveless",
     "creators": "nanayuisei",
     "id": "109862537",
@@ -14002,7 +14516,7 @@
     ]
   },
   {
-    "rank": 380,
+    "rank": 393,
     "name": "Deadly Silent Astro",
     "creators": "DavGeometrico, samename",
     "id": "148404193",
@@ -14027,7 +14541,7 @@
     "packs": []
   },
   {
-    "rank": 381,
+    "rank": 394,
     "name": "hypothermia",
     "creators": "maxfs",
     "id": "67322787",
@@ -14066,7 +14580,7 @@
     "packs": []
   },
   {
-    "rank": 382,
+    "rank": 395,
     "name": "Where",
     "creators": "Miguette",
     "id": "81243030",
@@ -14091,7 +14605,7 @@
     "packs": []
   },
   {
-    "rank": 383,
+    "rank": 396,
     "name": "Top 0",
     "creators": "Exen",
     "id": "98327676",
@@ -14117,7 +14631,7 @@
     "precision": 458.7
   },
   {
-    "rank": 384,
+    "rank": 397,
     "name": "Rainstorm",
     "creators": "Relayne",
     "id": "143680386",
@@ -14150,7 +14664,7 @@
     "packs": []
   },
   {
-    "rank": 385,
+    "rank": 398,
     "name": "All I Need",
     "creators": "ivyteal",
     "id": "79393829",
@@ -14190,7 +14704,7 @@
     "precision": 489.1
   },
   {
-    "rank": 386,
+    "rank": 399,
     "name": "Silent Factory",
     "creators": "icedcave",
     "id": "93285321",
@@ -14229,7 +14743,7 @@
     }
   },
   {
-    "rank": 387,
+    "rank": 400,
     "name": "PSYCHO",
     "creators": "SureFir3",
     "id": "108590404",
@@ -14262,7 +14776,7 @@
     "precision": 715.1
   },
   {
-    "rank": 388,
+    "rank": 401,
     "name": "Heliopolis (Thnndr)",
     "creators": "MindCap & more",
     "id": "140000535",
@@ -14318,7 +14832,7 @@
     "precision": 365.1
   },
   {
-    "rank": 389,
+    "rank": 402,
     "name": "The Reaper (Layout)",
     "creators": "Desespoir & more",
     "id": "142495658",
@@ -14352,7 +14866,7 @@
     ]
   },
   {
-    "rank": 390,
+    "rank": 403,
     "name": "ALIKESUPREME",
     "creators": "bigstarchman",
     "id": "104757556",
@@ -14400,7 +14914,7 @@
     ]
   },
   {
-    "rank": 391,
+    "rank": 404,
     "name": "6p5 nights pollapo (Old)",
     "creators": "kangerlussuaq",
     "id": "145746420",
@@ -14425,7 +14939,7 @@
     "packs": []
   },
   {
-    "rank": 392,
+    "rank": 405,
     "name": "Bye Level (1P)",
     "creators": "jongaminggd",
     "id": "128565339",
@@ -14506,7 +15020,7 @@
     }
   },
   {
-    "rank": 393,
+    "rank": 406,
     "name": "random p00pdin",
     "creators": "Stereogamer992",
     "id": "149773897",
@@ -14531,7 +15045,7 @@
     "packs": []
   },
   {
-    "rank": 394,
+    "rank": 407,
     "name": "Double Buffed Fexty",
     "creators": "ozpectro, kyle1saurus",
     "id": "149370300",
@@ -14556,7 +15070,7 @@
     "packs": []
   },
   {
-    "rank": 395,
+    "rank": 408,
     "name": "ILChristmas",
     "creators": "skeletonlol",
     "id": "86953906",
@@ -14583,7 +15097,7 @@
     }
   },
   {
-    "rank": 396,
+    "rank": 409,
     "name": "Lunatic Theory",
     "creators": "hazelszl",
     "id": "138228646",
@@ -14611,7 +15125,7 @@
     ]
   },
   {
-    "rank": 397,
+    "rank": 410,
     "name": "Silent Duskwave",
     "creators": "Arsenjeex, Reyotta",
     "id": "114359387",
@@ -14636,7 +15150,7 @@
     }
   },
   {
-    "rank": 398,
+    "rank": 411,
     "name": "Rythem Paradis in Hell",
     "creators": "kyle1saurus",
     "id": "11024",
@@ -14662,7 +15176,7 @@
     }
   },
   {
-    "rank": 399,
+    "rank": 412,
     "name": "anaban extreme fucked hell hell hell super demon x",
     "creators": "kalculus19, anxev, Statera",
     "id": "149528204",
@@ -14689,7 +15203,7 @@
     }
   },
   {
-    "rank": 400,
+    "rank": 413,
     "name": "can yoy survive",
     "creators": "RMGD",
     "id": "152102466",
@@ -14715,7 +15229,36 @@
     }
   },
   {
-    "rank": 401,
+    "rank": 414,
+    "name": "MINDBREAK",
+    "creators": "satomatsu",
+    "id": "153571517",
+    "length": "1m 39s",
+    "tps": 240,
+    "precision": "",
+    "iaPerSecond": "",
+    "ratio": "C28.8(12) SH25.6(13) U21.9(8) W14.7(7) B7.8(4) SP1.2(1) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 0.5X49.4(7) 4X24.6(8) 2X19.5(12) 1X5.6(4) 3X0.8(2)",
+    "tags": [],
+    "tagOverrides": {},
+    "showcaseVideo": "https://www.youtube.com/watch?v=jM0hsSUcNVw",
+    "image": "",
+    "packs": [],
+    "victors": [
+      {
+        "name": "kyle1saurus",
+        "date": "2026-12-15",
+        "time": "27m 45s",
+        "attempts": 2605,
+        "video": "https://youtu.be/l7JUevJoteg"
+      }
+    ],
+    "scoringBaseline": {
+      "timeSeconds": 1665,
+      "attempts": 2605
+    }
+  },
+  {
+    "rank": 415,
     "name": "Azure Flare 2026",
     "creators": "EndLevel & more, RMGD",
     "id": "149664399",
@@ -14756,7 +15299,7 @@
     }
   },
   {
-    "rank": 402,
+    "rank": 416,
     "name": "plague extended",
     "creators": "thegqc",
     "id": "92348945",
@@ -14782,7 +15325,7 @@
     }
   },
   {
-    "rank": 403,
+    "rank": 417,
     "name": "SILENT AMITY",
     "creators": "Pro396103",
     "id": "146928478",
@@ -14817,7 +15360,7 @@
     ]
   },
   {
-    "rank": 404,
+    "rank": 418,
     "name": "ultra satans circles",
     "creators": "1cicl3",
     "id": "126828684",
@@ -14854,7 +15397,7 @@
     ]
   },
   {
-    "rank": 405,
+    "rank": 419,
     "name": "CREATIVITYHASRUNDRY",
     "creators": "Qazu",
     "id": "119585898",
@@ -14879,7 +15422,7 @@
     }
   },
   {
-    "rank": 406,
+    "rank": 420,
     "name": "Hellish Apocalypse",
     "creators": "Gb0y, Riot, Exinity & more",
     "id": "143826112",
@@ -14911,7 +15454,7 @@
     }
   },
   {
-    "rank": 407,
+    "rank": 421,
     "name": "Black Silence",
     "creators": "RMGD",
     "id": "150346382",
@@ -14936,7 +15479,7 @@
     }
   },
   {
-    "rank": 408,
+    "rank": 422,
     "name": "Shinigami (Skip Patch)",
     "creators": "Woom, Chinex, Statera, kyle1saurus, & more",
     "id": "146166945",
@@ -14961,7 +15504,7 @@
     "packs": []
   },
   {
-    "rank": 409,
+    "rank": 423,
     "name": "BP Impossible Buff",
     "creators": "RobTop, Exiled_Shade, RMGD",
     "id": "144006747",
@@ -15004,7 +15547,7 @@
     }
   },
   {
-    "rank": 410,
+    "rank": 424,
     "name": "Deadly Windy Circles",
     "creators": "fancydoesgd",
     "id": "71602779",
@@ -15049,7 +15592,7 @@
     }
   },
   {
-    "rank": 411,
+    "rank": 425,
     "name": "Arrakis",
     "creators": "MisterRock",
     "id": "141276112",
@@ -15085,7 +15628,7 @@
     }
   },
   {
-    "rank": 412,
+    "rank": 426,
     "name": "Under The Sea",
     "creators": "AnonIIExt",
     "id": "77373777",
@@ -15130,7 +15673,36 @@
     }
   },
   {
-    "rank": 413,
+    "rank": 427,
+    "name": "ENTRY TWO",
+    "creators": "Donovan, katysky",
+    "id": "151957903",
+    "length": "46s",
+    "tps": 240,
+    "precision": "",
+    "iaPerSecond": "",
+    "ratio": "SH64.6(3) W31.2(3) B2.2(1) C2(1) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 0.5X91(2) 1X7.8(1) 2X1.2(1)",
+    "tags": [],
+    "tagOverrides": {},
+    "showcaseVideo": "https://youtu.be/Ep02YjCWaM8",
+    "image": "",
+    "packs": [],
+    "victors": [
+      {
+        "name": "kyle1saurus",
+        "date": "2026-12-10",
+        "time": "19m 35s",
+        "attempts": 5581,
+        "video": "https://youtu.be/-UvZtvc7SGo"
+      }
+    ],
+    "scoringBaseline": {
+      "timeSeconds": 1175,
+      "attempts": 5581
+    }
+  },
+  {
+    "rank": 428,
     "name": "Stereo MADNESS (Impossible)",
     "creators": "VippyXD",
     "id": "149818221",
@@ -15159,7 +15731,7 @@
     }
   },
   {
-    "rank": 414,
+    "rank": 429,
     "name": "Down Bass R3v0Luti0n",
     "creators": "Spectruh, RMGD",
     "id": "149983681",
@@ -15184,7 +15756,7 @@
     "packs": []
   },
   {
-    "rank": 415,
+    "rank": 430,
     "name": "precision",
     "creators": "thehexa",
     "id": "86920217",
@@ -15209,7 +15781,7 @@
     "packs": []
   },
   {
-    "rank": 416,
+    "rank": 431,
     "name": "ANTIUTOPIA is dead",
     "creators": "Devilism, kyle1saurus",
     "id": "146629812",
@@ -15245,7 +15817,7 @@
     "precision": 497.6
   },
   {
-    "rank": 417,
+    "rank": 432,
     "name": "ANTIUTOPIA 50",
     "creators": "Devilism",
     "id": "144655942",
@@ -15270,7 +15842,7 @@
     "packs": []
   },
   {
-    "rank": 418,
+    "rank": 433,
     "name": "Distater",
     "creators": "KeyNom",
     "id": "92647612",
@@ -15295,7 +15867,7 @@
     "packs": []
   },
   {
-    "rank": 419,
+    "rank": 434,
     "name": "Darkness Is Dead",
     "creators": "RMGD, kyle1saurus",
     "id": "146890127",
@@ -15320,7 +15892,7 @@
     "packs": []
   },
   {
-    "rank": 420,
+    "rank": 435,
     "name": "Plasma Down Machina",
     "creators": "BaChjPhonLu2738",
     "id": "133617928",
@@ -15370,7 +15942,7 @@
     }
   },
   {
-    "rank": 421,
+    "rank": 436,
     "name": "HAY wire (Stolen)",
     "creators": "walmartworker76, Makia (Stealer)",
     "id": "142526555",
@@ -15395,7 +15967,7 @@
     "packs": []
   },
   {
-    "rank": 422,
+    "rank": 437,
     "name": "SIB",
     "creators": "IQMAXX, VVIVISECTION",
     "id": "146101131",
@@ -15421,7 +15993,7 @@
     }
   },
   {
-    "rank": 423,
+    "rank": 438,
     "name": "Silent Silent Club",
     "creators": "Arsenjeex",
     "id": "131355701",
@@ -15447,7 +16019,7 @@
     "precision": 323.1
   },
   {
-    "rank": 424,
+    "rank": 439,
     "name": "Glass Moon",
     "creators": "alzha",
     "id": "147797479",
@@ -15481,7 +16053,7 @@
     }
   },
   {
-    "rank": 425,
+    "rank": 440,
     "name": "Out Sick",
     "creators": "crmsn",
     "id": "94158797",
@@ -15510,7 +16082,7 @@
     }
   },
   {
-    "rank": 426,
+    "rank": 441,
     "name": "Cosmos of Silence",
     "creators": "2A0L0I3",
     "id": "107175769",
@@ -15542,7 +16114,7 @@
     "packs": []
   },
   {
-    "rank": 427,
+    "rank": 442,
     "name": "Drown",
     "creators": "IFANSA",
     "id": "134433439",
@@ -15567,7 +16139,7 @@
     "packs": []
   },
   {
-    "rank": 428,
+    "rank": 443,
     "name": "SARY MUSTNT CLEAR IT",
     "creators": "wabas, Optic Sunflow",
     "id": "135759653",
@@ -15595,7 +16167,7 @@
     "precision": 307.7
   },
   {
-    "rank": 429,
+    "rank": 444,
     "name": "SCP is dead",
     "creators": "Nick24, 1st3y1, kyle1saurus",
     "id": "146894453",
@@ -15620,7 +16192,7 @@
     "packs": []
   },
   {
-    "rank": 430,
+    "rank": 445,
     "name": "lobotomy",
     "creators": "maxfs",
     "id": "67322789",
@@ -15654,7 +16226,7 @@
     "precision": 658.79
   },
   {
-    "rank": 431,
+    "rank": 446,
     "name": "Gloomiest Cavern",
     "creators": "vastaus",
     "id": "124108794",
@@ -15708,16 +16280,22 @@
     }
   },
   {
-    "rank": 432,
+    "rank": 447,
     "name": "WHS",
     "creators": "kyle1saurus",
     "id": "147617676",
     "length": "1m 28s",
     "tps": 120,
+    "precision": "",
+    "iaPerSecond": "",
     "ratio": "C100(0) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 1X100(1)",
+    "tags": [],
+    "tagOverrides": {},
     "showcaseVideo": "",
     "image": "",
-    "packs": [],
+    "packs": [
+      "Repetitive Pack"
+    ],
     "victors": [
       {
         "name": "kyle1saurus",
@@ -15740,7 +16318,7 @@
     }
   },
   {
-    "rank": 433,
+    "rank": 448,
     "name": "Blacksick",
     "creators": "Anceps",
     "id": "108984939",
@@ -15788,7 +16366,7 @@
     }
   },
   {
-    "rank": 434,
+    "rank": 449,
     "name": "BRITNEY NO SCLEARS (Unnerfed)",
     "creators": "wabas",
     "id": "139903937",
@@ -15848,7 +16426,7 @@
     }
   },
   {
-    "rank": 435,
+    "rank": 450,
     "name": "Rub the Wrong Way (N307Botter)",
     "creators": "Thycket, N307Botter",
     "id": "126572458",
@@ -15876,7 +16454,7 @@
     }
   },
   {
-    "rank": 436,
+    "rank": 451,
     "name": "Rub the Wrong Way",
     "creators": "Thycket",
     "id": "68043079",
@@ -15934,7 +16512,7 @@
     }
   },
   {
-    "rank": 437,
+    "rank": 452,
     "name": "sakupen circles v2",
     "creators": "danmaster007, Nick24",
     "id": "78178046",
@@ -15954,7 +16532,8 @@
     "showcaseVideo": "https://youtu.be/mtVuY_23aA0",
     "image": "",
     "packs": [
-      "V2 Pack"
+      "V2 Pack",
+      "Sakupen Pack"
     ],
     "victors": [
       {
@@ -15999,7 +16578,7 @@
     }
   },
   {
-    "rank": 438,
+    "rank": 453,
     "name": "PISS",
     "creators": "AuraXalaiv, glitchi",
     "id": "132509338",
@@ -16025,7 +16604,7 @@
     }
   },
   {
-    "rank": 439,
+    "rank": 454,
     "name": "Satanic Hell",
     "creators": "IIIspitfireIII",
     "id": "63837087",
@@ -16061,7 +16640,7 @@
     }
   },
   {
-    "rank": 440,
+    "rank": 455,
     "name": "Silent Cycles",
     "creators": "DRshai, Oktavian",
     "id": "147375425",
@@ -16114,7 +16693,7 @@
     ]
   },
   {
-    "rank": 441,
+    "rank": 456,
     "name": "Eternal",
     "creators": "Calegar, tueml, equinoxis",
     "id": "143295058",
@@ -16139,7 +16718,7 @@
     "packs": []
   },
   {
-    "rank": 442,
+    "rank": 457,
     "name": "SECOND HEAVEN",
     "creators": "AngelEffect",
     "id": "150430052",
@@ -16164,7 +16743,7 @@
     }
   },
   {
-    "rank": 443,
+    "rank": 458,
     "name": "silent lucifer",
     "creators": "msdyc",
     "id": "145400984",
@@ -16180,7 +16759,8 @@
     "showcaseVideo": "https://www.youtube.com/watch?v=XwPiLaejI9o",
     "image": "",
     "packs": [
-      "Silent Clubstep Pack II"
+      "Silent Clubstep Pack II",
+      "Mirror Portal Pack II"
     ],
     "victors": [
       {
@@ -16204,7 +16784,7 @@
     }
   },
   {
-    "rank": 444,
+    "rank": 459,
     "name": "Silent",
     "creators": "Removes1",
     "id": "148898381",
@@ -16230,7 +16810,7 @@
     }
   },
   {
-    "rank": 445,
+    "rank": 460,
     "name": "IMPOSSIBLE 11",
     "creators": "muriday",
     "id": "82141289",
@@ -16259,7 +16839,7 @@
     }
   },
   {
-    "rank": 446,
+    "rank": 461,
     "name": "White Abyss",
     "creators": "lights2419, noyogd",
     "id": "126535682",
@@ -16306,7 +16886,7 @@
     }
   },
   {
-    "rank": 447,
+    "rank": 462,
     "name": "nyctophilia",
     "creators": "maxfs",
     "id": "66477534",
@@ -16331,7 +16911,50 @@
     "packs": []
   },
   {
-    "rank": 448,
+    "rank": 463,
+    "name": "WEINERclub",
+    "creators": "RMGD",
+    "id": "129168258",
+    "length": "1m 27s",
+    "tps": "",
+    "precision": "",
+    "iaPerSecond": "",
+    "ratio": "SH41.6(6) C29.6(6) U11.9(4) W9.5(3) B7.4(2) D12.4(3) S87.6(2) IM12.6(5) NM87.4(5) 0.5X65(8) 1X22.9(10) 2X6.2(6) 3X5.9(5)",
+    "tags": [
+      "Timings",
+      "TPS Switches",
+      "Chokepoints"
+    ],
+    "tagOverrides": {},
+    "showcaseVideo": "",
+    "image": "",
+    "packs": [
+      "Silent Clubstep Pack II"
+    ],
+    "victors": [
+      {
+        "name": "Duelo Maestro Guy",
+        "date": "2025-12-09",
+        "time": "21m 14s",
+        "attempts": 3930,
+        "video": "21m 14s"
+      },
+      {
+        "name": "Anceps",
+        "date": "2026-07-06",
+        "time": "16m",
+        "attempts": 7622,
+        "video": "https://youtu.be/-YSPj0J2sWA"
+      }
+    ],
+    "tier": "Novice",
+    "scoringBaseline": {
+      "timeSeconds": 960,
+      "attempts": 3930
+    }
+  },
+  {
+    "rank": 464,
     "name": "Silent House",
     "creators": "SailentClub",
     "id": "150172636",
@@ -16350,7 +16973,9 @@
     },
     "showcaseVideo": "https://www.youtube.com/watch?v=GINui7vCfFk",
     "image": "",
-    "packs": [],
+    "packs": [
+      "Mirror Portal Pack II"
+    ],
     "victors": [
       {
         "name": "Anceps",
@@ -16366,7 +16991,7 @@
     }
   },
   {
-    "rank": 449,
+    "rank": 465,
     "name": "Vapor Samoa",
     "creators": "P4raX",
     "id": "93071767",
@@ -16393,7 +17018,7 @@
     }
   },
   {
-    "rank": 450,
+    "rank": 466,
     "name": "XSaTan",
     "creators": "IiIOpTiCaLiIi",
     "id": "146564209",
@@ -16438,7 +17063,7 @@
     }
   },
   {
-    "rank": 451,
+    "rank": 467,
     "name": "XSaTan (ILL)",
     "creators": "IiIOpTiCaLIiI",
     "id": "121511843",
@@ -16473,13 +17098,17 @@
     }
   },
   {
-    "rank": 452,
+    "rank": 468,
     "name": "Shiver",
     "creators": "Nicolays",
     "id": "147075905",
     "length": "1m 31s",
     "tps": 240,
+    "precision": "",
+    "iaPerSecond": "",
     "ratio": "C64.3(3) W35.5(2) SH0.1(1) B0.1(1) D0.7(1) S99.3(1) IM0.0(0) NM100.0(0) 1X69.2(2) 0.5X17.3(2) 4X13.5(1)",
+    "tags": [],
+    "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=sjamtuoHjQQ",
     "image": "",
     "packs": [],
@@ -16490,6 +17119,20 @@
         "time": "31m 26s",
         "attempts": 8673,
         "video": "https://youtube.com/live/fQaCfnborCY"
+      },
+      {
+        "name": "Aiden2644",
+        "date": "2026-12-14",
+        "time": "41m 37s",
+        "attempts": 4074,
+        "video": "https://youtu.be/i-q4jTFDGOM"
+      },
+      {
+        "name": "Anceps",
+        "date": "2026-12-17",
+        "time": "14m 3s",
+        "attempts": 6178,
+        "video": "https://youtu.be/fH7iF7r7vB0"
       }
     ],
     "scoringBaseline": {
@@ -16498,7 +17141,7 @@
     }
   },
   {
-    "rank": 453,
+    "rank": 469,
     "name": "La Magicienne Rose",
     "creators": "glitchi",
     "id": "69044632",
@@ -16525,50 +17168,7 @@
     }
   },
   {
-    "rank": 454,
-    "name": "WEINERclub",
-    "creators": "RMGD",
-    "id": "129168258",
-    "length": "1m 27s",
-    "tps": "",
-    "precision": "",
-    "iaPerSecond": "",
-    "ratio": "SH41.6(6) C29.6(6) U11.9(4) W9.5(3) B7.4(2) D12.4(3) S87.6(2) IM12.6(5) NM87.4(5) 0.5X65(8) 1X22.9(10) 2X6.2(6) 3X5.9(5)",
-    "tags": [
-      "Timings",
-      "TPS Switches",
-      "Chokepoints"
-    ],
-    "tagOverrides": {},
-    "showcaseVideo": "",
-    "image": "",
-    "packs": [
-      "Silent Clubstep Pack II"
-    ],
-    "victors": [
-      {
-        "name": "Duelo Maestro Guy",
-        "date": "2025-12-09",
-        "time": "21m 14s",
-        "attempts": 3930,
-        "video": "21m 14s"
-      },
-      {
-        "name": "Anceps",
-        "date": "2026-07-06",
-        "time": "16m",
-        "attempts": 7622,
-        "video": "https://youtu.be/-YSPj0J2sWA"
-      }
-    ],
-    "tier": "Novice",
-    "scoringBaseline": {
-      "timeSeconds": 960,
-      "attempts": 3930
-    }
-  },
-  {
-    "rank": 455,
+    "rank": 470,
     "name": "Starbleed",
     "creators": "Darksive",
     "id": "128210782",
@@ -16607,7 +17207,7 @@
     "packs": []
   },
   {
-    "rank": 456,
+    "rank": 471,
     "name": "ErratiC sTuPID",
     "creators": "Anceps",
     "id": "91359491",
@@ -16655,7 +17255,7 @@
     ]
   },
   {
-    "rank": 457,
+    "rank": 472,
     "name": "Acheron 50",
     "creators": "RMGD, Riot, & more",
     "id": "135243833",
@@ -16694,7 +17294,7 @@
     "packs": []
   },
   {
-    "rank": 458,
+    "rank": 473,
     "name": "Asterios (Unnerfed)",
     "creators": "Exen, buragoz & more",
     "id": "130142951",
@@ -16745,7 +17345,7 @@
     "precision": 207.1
   },
   {
-    "rank": 459,
+    "rank": 474,
     "name": "Attenuate (Old)",
     "creators": "HarriHarava & more",
     "id": "103404556",
@@ -16797,15 +17397,58 @@
     }
   },
   {
-    "rank": 460,
+    "rank": 475,
+    "name": "Silent Theory X",
+    "creators": "SkyDubstep, Cygnus",
+    "id": "82797130",
+    "length": "1m 2s",
+    "tps": 240,
+    "precision": "",
+    "iaPerSecond": "",
+    "ratio": "U28.3(5) C28(6) W24.7(5) SH12.4(4) R3.4(1) B3.1(1) D3.6(2) S96.4(2) IM5.1(3) NM94.9(3) 0.5X75.1(12) 3X13(7) 2X8.2(6) 1X3.6(2)",
+    "tags": [
+      "2P"
+    ],
+    "tagOverrides": {},
+    "showcaseVideo": "https://www.youtube.com/watch?v=ckegGM7RTsQ",
+    "image": "",
+    "packs": [],
+    "victors": [
+      {
+        "name": "kyle1saurus",
+        "date": "2026-08-28",
+        "time": "31m 10s",
+        "attempts": 5336,
+        "video": "https://www.youtube.com/playlist?list=PLLYPIOyZCs6s"
+      },
+      {
+        "name": "Aiden2644",
+        "date": "2026-12-13",
+        "time": "24m 38s",
+        "attempts": 2118,
+        "video": "https://youtu.be/mQe4R7aRbrA"
+      }
+    ],
+    "scoringBaseline": {
+      "timeSeconds": 1870,
+      "attempts": 5336
+    }
+  },
+  {
+    "rank": 476,
     "name": "Bloodbath but dead",
     "creators": "Riot, kyle1saurus, & more",
     "id": "147084909",
     "length": "5m 39s",
     "tps": 240,
+    "precision": "",
+    "iaPerSecond": "",
     "ratio": "B33.4(21) SH25(29) C16.4(30) U15.5(21) W9.6(9) D2.0(6) S98.0(6) IM52.2(2189) NM47.8(2189) 0.5X58.1(45) 1X21.9(28) 3X17.3(48) 2X2.7(21)",
+    "tags": [],
+    "tagOverrides": {},
     "showcaseVideo": "",
     "image": "",
+    "packs": [],
     "victors": [
       {
         "name": "kyle1saurus",
@@ -16818,13 +17461,10 @@
     "scoringBaseline": {
       "timeSeconds": 2046,
       "attempts": 1629
-    },
-    "packs": [
-      "Mirror Portal Pack"
-    ]
+    }
   },
   {
-    "rank": 461,
+    "rank": 477,
     "name": "peter griffins house",
     "creators": "CrossGMD, nplsm",
     "id": "125709232",
@@ -16851,7 +17491,7 @@
     }
   },
   {
-    "rank": 462,
+    "rank": 478,
     "name": "genesis",
     "creators": "SureFir3",
     "id": "108695742",
@@ -16905,7 +17545,7 @@
     }
   },
   {
-    "rank": 463,
+    "rank": 479,
     "name": "Nierenbaum",
     "creators": "glitchi",
     "id": "67661018",
@@ -16961,7 +17601,7 @@
     "precision": 570.7
   },
   {
-    "rank": 464,
+    "rank": 480,
     "name": "Hutoew Madness (Old)",
     "creators": "Aubergine111",
     "id": "112181220",
@@ -16993,7 +17633,7 @@
     "packs": []
   },
   {
-    "rank": 465,
+    "rank": 481,
     "name": "Bootleg SIL II",
     "creators": "WitherFlorianLP, Aubergine111",
     "id": "111681975",
@@ -17025,7 +17665,7 @@
     "packs": []
   },
   {
-    "rank": 466,
+    "rank": 482,
     "name": "KOCMOC (RMGD)",
     "creators": "spkgmd, RMGD",
     "id": "151693745",
@@ -17058,7 +17698,7 @@
     }
   },
   {
-    "rank": 467,
+    "rank": 483,
     "name": "Deathwish",
     "creators": "Youomoples",
     "id": "13173452",
@@ -17074,7 +17714,8 @@
     "showcaseVideo": "https://www.youtube.com/watch?v=_280fmazStc",
     "image": "",
     "packs": [
-      "Silent Clubstep Pack"
+      "Silent Clubstep Pack",
+      "Mirror Portal Pack II"
     ],
     "victors": [
       {
@@ -17098,7 +17739,7 @@
     }
   },
   {
-    "rank": 468,
+    "rank": 484,
     "name": "J",
     "creators": "Aubergine111",
     "id": "78868341",
@@ -17132,7 +17773,36 @@
     "precision": 433.84
   },
   {
-    "rank": 469,
+    "rank": 485,
+    "name": "ironclub (anxev)",
+    "creators": "anxev, kalculus19",
+    "id": "150934831",
+    "length": "1m 17s",
+    "tps": 240,
+    "precision": "",
+    "iaPerSecond": "",
+    "ratio": "W34.5(9) C30.5(11) SH28.2(7) R3.9(2) U2.5(2) B0.4(2) D8.0(2) S92.0(2) IM3.5(4) NM96.5(4) 0.5X34.6(10) 1X33.8(13) 3X19.1(13) 2X12.5(12)",
+    "tags": [],
+    "tagOverrides": {},
+    "showcaseVideo": "https://www.youtube.com/watch?v=fZcam-ssPK8",
+    "image": "",
+    "packs": [],
+    "victors": [
+      {
+        "name": "kyle1saurus",
+        "date": "2026-12-14",
+        "time": "25m 37s",
+        "attempts": 4859,
+        "video": "https://youtu.be/W-Sr5JxL4jQ"
+      }
+    ],
+    "scoringBaseline": {
+      "timeSeconds": 1537,
+      "attempts": 4859
+    }
+  },
+  {
+    "rank": 486,
     "name": "Azure Flare (2025)",
     "creators": "Aeden",
     "id": "126344104",
@@ -17224,7 +17894,7 @@
     }
   },
   {
-    "rank": 470,
+    "rank": 487,
     "name": "Ice Fortress",
     "creators": "thegqc",
     "id": "94721920",
@@ -17250,7 +17920,7 @@
     }
   },
   {
-    "rank": 471,
+    "rank": 488,
     "name": "Silent Hill copy",
     "creators": "TheGreatBird & more",
     "id": "97900285",
@@ -17282,7 +17952,76 @@
     "packs": []
   },
   {
-    "rank": 472,
+    "rank": 489,
+    "name": "Calcium Hydroxide",
+    "creators": "shirasuQK",
+    "id": "92269608",
+    "length": "43s",
+    "tps": 240,
+    "precision": "",
+    "iaPerSecond": "",
+    "ratio": "W65.8(1) C18.7(1) B8.7(1) SH6.8(1) D82.1(1) S17.9(0) IM0.0(0) NM100.0(0) 0.5X54.8(4) 3X27.6(3) 1X17.6(2)",
+    "tags": [
+      "Circles",
+      "2P"
+    ],
+    "tagOverrides": {
+      "gamemode:cube": false
+    },
+    "showcaseVideo": "https://www.youtube.com/watch?v=aTqmbRhmfOc",
+    "image": "",
+    "packs": [],
+    "victors": [
+      {
+        "name": "kyle1saurus",
+        "date": "2026-08-30",
+        "time": "1h 12m 43s",
+        "attempts": 22343,
+        "video": "https://www.youtube.com/playlist?list=PLbQ2XUgcqehs"
+      },
+      {
+        "name": "RMGD",
+        "date": "2026-09-07",
+        "time": "33m 22s",
+        "attempts": 16148,
+        "video": "https://youtu.be/RvkkbY0xGGk"
+      },
+      {
+        "name": "kyle1saurus",
+        "date": "2026-12-07T01:58:25Z",
+        "time": "17m 7s",
+        "attempts": 4278,
+        "video": "https://youtu.be/D1-xEIalgS0"
+      },
+      {
+        "name": "Anceps",
+        "date": "2026-12-11T14:27:19Z",
+        "time": "7m 12s",
+        "attempts": 16661,
+        "video": "https://youtu.be/4iIpWheGdYA"
+      },
+      {
+        "name": "RMGD",
+        "date": "2026-12-07T02:23:59Z",
+        "time": "19m 40s",
+        "attempts": 2382,
+        "video": "https://youtu.be/IFYc6h5FRxo"
+      },
+      {
+        "name": "Anceps",
+        "date": "2026-12-11T15:45:11Z",
+        "time": "25m 20s",
+        "attempts": 4619,
+        "video": "https://youtu.be/uxJlzo5yPGU"
+      }
+    ],
+    "scoringBaseline": {
+      "timeSeconds": 2002,
+      "attempts": 16148
+    }
+  },
+  {
+    "rank": 490,
     "name": "SaTans Circles (ILL)",
     "creators": "IIZebII",
     "id": "78868667",
@@ -17381,7 +18120,7 @@
     }
   },
   {
-    "rank": 473,
+    "rank": 491,
     "name": "SanTas Circles",
     "creators": "IIZebII, RMGD",
     "id": "142804857",
@@ -17416,7 +18155,7 @@
     }
   },
   {
-    "rank": 474,
+    "rank": 492,
     "name": "DeathWish (Old)",
     "creators": "Youomoples, Knali2001",
     "id": "71237223",
@@ -17451,7 +18190,7 @@
     }
   },
   {
-    "rank": 475,
+    "rank": 493,
     "name": "Sunix never clear",
     "creators": "2A0L0I3",
     "id": "67464742",
@@ -17527,7 +18266,7 @@
     }
   },
   {
-    "rank": 476,
+    "rank": 494,
     "name": "i D K",
     "creators": "RezerdPrime, Relayne",
     "id": "72959089",
@@ -17575,7 +18314,7 @@
     ]
   },
   {
-    "rank": 477,
+    "rank": 495,
     "name": "Silent Hyper Paracosm",
     "creators": "Morta1l",
     "id": "124746832",
@@ -17607,7 +18346,7 @@
     "packs": []
   },
   {
-    "rank": 478,
+    "rank": 496,
     "name": "Deadly Silhouette",
     "creators": "skeletonlol",
     "id": "76346793",
@@ -17635,7 +18374,7 @@
     ]
   },
   {
-    "rank": 479,
+    "rank": 497,
     "name": "advanced christmas",
     "creators": "kalculus19",
     "id": "86524282",
@@ -17669,15 +18408,22 @@
     ]
   },
   {
-    "rank": 480,
+    "rank": 498,
     "name": "The Burn",
     "creators": "TheGreatBird",
     "id": "46257656",
     "length": "1m 38s",
     "tps": 240,
+    "precision": "",
+    "iaPerSecond": "",
     "ratio": "SH24.9(15) B20.7(10) U18.6(8) C17(15) W11.6(9) R5.6(2) SP1.6(2) D6.6(5) S93.4(5) IM0.0(0) NM100.0(0) 0.5X46.8(10) 2X21.9(10) 1X19.2(6) 3X11.1(9) 4X1(2)",
+    "tags": [],
+    "tagOverrides": {},
     "showcaseVideo": "https://youtu.be/9aaWDJFhEAk",
     "image": "",
+    "packs": [
+      "2018 Pack"
+    ],
     "victors": [
       {
         "name": "RMGD",
@@ -17704,11 +18450,10 @@
     "scoringBaseline": {
       "timeSeconds": 1009,
       "attempts": 1145
-    },
-    "packs": []
+    }
   },
   {
-    "rank": 481,
+    "rank": 499,
     "name": "AMANE",
     "creators": "N.A.U & KylobyteZ",
     "id": "132178702",
@@ -17740,7 +18485,7 @@
     "packs": []
   },
   {
-    "rank": 482,
+    "rank": 500,
     "name": "supreme no sclears",
     "creators": "Stereogamer992",
     "id": "153177498",
@@ -17756,7 +18501,8 @@
     "showcaseVideo": "",
     "image": "",
     "packs": [
-      "Supreme Pack"
+      "Supreme Pack",
+      "Repetitive Pack"
     ],
     "victors": [
       {
@@ -17773,7 +18519,7 @@
     }
   },
   {
-    "rank": 483,
+    "rank": 501,
     "name": "silent  uncstep",
     "creators": "Anceps, Nautilus2K",
     "id": "152412093",
@@ -17802,7 +18548,7 @@
     ]
   },
   {
-    "rank": 484,
+    "rank": 502,
     "name": "Thanks Level D",
     "creators": "fancydoesgd, RMGD",
     "id": "137217125",
@@ -17837,7 +18583,7 @@
     ]
   },
   {
-    "rank": 485,
+    "rank": 503,
     "name": "silent kirkles",
     "creators": "kartz, fern,piesy, 1st3y1",
     "id": "128767386",
@@ -17869,7 +18615,7 @@
     "packs": []
   },
   {
-    "rank": 486,
+    "rank": 504,
     "name": "DIE IMBECIEL",
     "creators": "RMGD",
     "id": "142927911",
@@ -17894,7 +18640,7 @@
     "packs": []
   },
   {
-    "rank": 487,
+    "rank": 505,
     "name": "TCD Builds a Top 1",
     "creators": "TCDofficial",
     "id": "126701660",
@@ -17920,7 +18666,7 @@
     "precision": 406.1
   },
   {
-    "rank": 488,
+    "rank": 506,
     "name": "haunted corridor v3",
     "creators": "KaotikJumper & more, Arcadie",
     "id": "148748065",
@@ -17949,7 +18695,7 @@
     }
   },
   {
-    "rank": 489,
+    "rank": 507,
     "name": "Silent Processing",
     "creators": "plutonium238, garfieldgreef, RobTop",
     "id": "126380017",
@@ -17982,7 +18728,7 @@
     ]
   },
   {
-    "rank": 490,
+    "rank": 508,
     "name": "Silent Dry",
     "creators": "CDMusic",
     "id": "69608644",
@@ -18052,7 +18798,7 @@
     "precision": 286.4
   },
   {
-    "rank": 491,
+    "rank": 509,
     "name": "WOODKID 2018",
     "creators": "Jakerz & more",
     "id": "90312250",
@@ -18068,7 +18814,8 @@
     "showcaseVideo": "https://www.youtube.com/watch?v=COgfilwUVDQ",
     "image": "",
     "packs": [
-      "Possible Pack"
+      "Possible Pack",
+      "2018 Pack"
     ],
     "victors": [
       {
@@ -18134,7 +18881,7 @@
     }
   },
   {
-    "rank": 492,
+    "rank": 510,
     "name": "Silent poltergeist v666",
     "creators": "TheRealSailent, RMGD",
     "id": "143298563",
@@ -18173,7 +18920,7 @@
     "packs": []
   },
   {
-    "rank": 493,
+    "rank": 511,
     "name": "FUNERAL",
     "creators": "yYEISON",
     "id": "127059047",
@@ -18209,7 +18956,7 @@
     }
   },
   {
-    "rank": 494,
+    "rank": 512,
     "name": "Old Thinking Blood",
     "creators": "Vyzenix, JBKris, Stereogamer992, Rebornnn, pa1ne",
     "id": "146316976",
@@ -18241,7 +18988,7 @@
     "packs": []
   },
   {
-    "rank": 495,
+    "rank": 513,
     "name": "Bakemonogatari dead",
     "creators": "hhuko, kyle1saurus",
     "id": "147093222",
@@ -18266,7 +19013,7 @@
     "packs": []
   },
   {
-    "rank": 496,
+    "rank": 514,
     "name": "Crimson madness",
     "creators": "crmsn",
     "id": "93154902",
@@ -18293,7 +19040,7 @@
     }
   },
   {
-    "rank": 497,
+    "rank": 515,
     "name": "Immortal Legacy",
     "creators": "ScarletDash",
     "id": "82565949",
@@ -18318,7 +19065,7 @@
     "packs": []
   },
   {
-    "rank": 498,
+    "rank": 516,
     "name": "xKore",
     "creators": "spikespikesmm",
     "id": "131284760",
@@ -18343,7 +19090,36 @@
     }
   },
   {
-    "rank": 499,
+    "rank": 517,
+    "name": "ENTRY ONE",
+    "creators": "Donovan",
+    "id": "151485604",
+    "length": "49s",
+    "tps": 300,
+    "precision": "",
+    "iaPerSecond": "",
+    "ratio": "W34.9(1) SH33.8(3) C31.3(2) D29.8(1) S70.2(1) IM0.0(0) NM100.0(0) 0.5X99.7(1) 4X0.3(1)",
+    "tags": [],
+    "tagOverrides": {},
+    "showcaseVideo": "https://youtu.be/wc6y9XQF8K8",
+    "image": "",
+    "packs": [],
+    "victors": [
+      {
+        "name": "kyle1saurus",
+        "date": "2026-12-10",
+        "time": "27m 34s",
+        "attempts": 10008,
+        "video": "https://youtu.be/n151b9tih_8"
+      }
+    ],
+    "scoringBaseline": {
+      "timeSeconds": 1654,
+      "attempts": 10008
+    }
+  },
+  {
+    "rank": 518,
     "name": "Deadfully",
     "creators": "nanayuisei",
     "id": "69819768",
@@ -18372,7 +19148,7 @@
     ]
   },
   {
-    "rank": 500,
+    "rank": 519,
     "name": "Hi GDArchives Extra",
     "creators": "kyle1saurus",
     "id": "144103311",
@@ -18404,7 +19180,7 @@
     "packs": []
   },
   {
-    "rank": 501,
+    "rank": 520,
     "name": "Copyable Chamber",
     "creators": "Bukkk",
     "id": "74246961",
@@ -18436,7 +19212,7 @@
     "packs": []
   },
   {
-    "rank": 502,
+    "rank": 521,
     "name": "Shatter Synapse",
     "creators": "AngelEffect",
     "id": "111005000",
@@ -18470,7 +19246,7 @@
     ]
   },
   {
-    "rank": 503,
+    "rank": 522,
     "name": "rare (Old)",
     "creators": "greafer",
     "id": "95647061",
@@ -18513,7 +19289,7 @@
     "precision": 488.25
   },
   {
-    "rank": 504,
+    "rank": 523,
     "name": "Daylight Cycle",
     "creators": "cb157",
     "id": "147518651",
@@ -18539,7 +19315,7 @@
     }
   },
   {
-    "rank": 505,
+    "rank": 524,
     "name": "WHATTHEHELLBRO",
     "creators": "theluin",
     "id": "149242708",
@@ -18564,7 +19340,7 @@
     }
   },
   {
-    "rank": 506,
+    "rank": 525,
     "name": "Glowing House",
     "creators": "TheHardyGoD",
     "id": "131851964",
@@ -18590,7 +19366,7 @@
     }
   },
   {
-    "rank": 507,
+    "rank": 526,
     "name": "New Listworthy Level",
     "creators": "mewj13",
     "id": "147633529",
@@ -18624,15 +19400,20 @@
     ]
   },
   {
-    "rank": 508,
+    "rank": 527,
     "name": "Silent Theory",
     "creators": "HaloZombies",
     "id": "102607395",
     "length": "1m 30s",
     "tps": 240,
+    "precision": "",
+    "iaPerSecond": "",
     "ratio": "C63.6(4) SH20.6(4) W6.5(3) U6.3(2) B3.1(3) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 0.5X66.8(5) 3X14.8(4) 2X10.5(5) 1X7.9(4)",
+    "tags": [],
+    "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=4SoxBml6uH4",
     "image": "",
+    "packs": [],
     "victors": [
       {
         "name": "kyle1saurus",
@@ -18647,16 +19428,22 @@
         "time": "14m 22s",
         "attempts": 1998,
         "video": "https://youtu.be/ngZQ1F-vA6c"
+      },
+      {
+        "name": "arBug",
+        "date": "2026-12-10",
+        "time": "18m 57s",
+        "attempts": 1162,
+        "video": "https://www.youtube.com/watch?v=UpKJXuXzsTA"
       }
     ],
     "scoringBaseline": {
       "timeSeconds": 862,
       "attempts": 1332
-    },
-    "packs": []
+    }
   },
   {
-    "rank": 509,
+    "rank": 528,
     "name": "Paradise",
     "creators": "Yumemalware",
     "id": "131580091",
@@ -18683,7 +19470,7 @@
     "precision": 1405.47
   },
   {
-    "rank": 510,
+    "rank": 529,
     "name": "AQUAHEART (Old)",
     "creators": "Dessepoir",
     "id": "125039721",
@@ -18730,7 +19517,7 @@
     "precision": 270.5
   },
   {
-    "rank": 511,
+    "rank": 530,
     "name": "liquid shuffles",
     "creators": "eightos",
     "id": "69472407",
@@ -18775,7 +19562,7 @@
     }
   },
   {
-    "rank": 512,
+    "rank": 531,
     "name": "Checkmate (san andreas)",
     "creators": "san andreas",
     "id": "127140356",
@@ -18825,7 +19612,7 @@
     }
   },
   {
-    "rank": 513,
+    "rank": 532,
     "name": "Mata Never Clear (Legacy)",
     "creators": "uMilow, MatBlizz",
     "id": "144794883",
@@ -18859,7 +19646,7 @@
     }
   },
   {
-    "rank": 514,
+    "rank": 533,
     "name": "Dashcon 2014",
     "creators": "SuperUltra64",
     "id": "117456192",
@@ -18886,17 +19673,22 @@
     }
   },
   {
-    "rank": 515,
+    "rank": 534,
     "name": "Nowon Yung Jae Won",
     "creators": "DiaCreeper, sharpiesmell",
     "id": "145529918",
     "length": "5m 7s",
     "tps": 651,
+    "precision": "",
     "iaPerSecond": "",
     "ratio": "SH43.8(48) C40.7(54) B7.9(30) U7.6(15) D0.0(0) S100.0(0) IM30.4(144) NM69.6(144) 1X91.2(16) 0.5X7.8(12) 2X1(3)",
+    "tags": [],
+    "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=5DJKv4_COX4",
     "image": "https://levelthumbs.prevter.me/thumbnail/1244896Redacted Player #4",
-    "packs": [],
+    "packs": [
+      "Mirror Portal Pack II"
+    ],
     "victors": [
       {
         "name": "kangerlussuaq",
@@ -18912,7 +19704,7 @@
     }
   },
   {
-    "rank": 516,
+    "rank": 535,
     "name": "Theoria Aeterna",
     "creators": "Gggrrvmpuhbsbs",
     "id": "147866218",
@@ -18937,7 +19729,7 @@
     }
   },
   {
-    "rank": 517,
+    "rank": 536,
     "name": "Aeternus",
     "creators": "Riot, ryamu & more",
     "id": "102646926",
