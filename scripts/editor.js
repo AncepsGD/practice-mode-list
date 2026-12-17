@@ -586,15 +586,15 @@ function renderEditTable() {
       return `
       <tr draggable="true" data-index="${i}" ondragstart="dragStart(event,${i})" ondragover="dragOver(event,${i})" ondrop="dropRow(event,${i})" ondragleave="dragLeave(event)">
         <td><span class="drag-handle">⠿</span></td>
-        <td class="rank-td">${normalizedItem.rank ?? "—"}</td>
-        <td class="name-td">${escapeEditorText(normalizedItem.name || "—")}</td>
-        <td class="creator-td">${escapeEditorText(normalizedItem.creators || "—")}</td>
-        <td class="tier-td">${escapeEditorText(editingSource === "verifications" ? normalizedItem.tier || "—" : "—")}</td>
-        <td class="id-td">${escapeEditorText(normalizedItem.id || "—")}</td>
-        <td class="length-td">${escapeEditorText(normalizedItem.length || "—")}</td>
-        <td class="tps-td">${escapeEditorText(normalizedItem.tps || "—")}</td>
-        <td class="precision-td">${escapeEditorText(normalizedItem.precision || "—")}</td>
-        <td class="ia-per-second-td">${escapeEditorText(normalizedItem.iaPerSecond || "—")}</td>
+        <td class="rank-td">${normalizedItem.rank ?? "N/A"}</td>
+        <td class="name-td">${escapeEditorText(normalizedItem.name || "N/A")}</td>
+        <td class="creator-td">${escapeEditorText(normalizedItem.creators || "N/A")}</td>
+        <td class="tier-td">${escapeEditorText(editingSource === "verifications" ? normalizedItem.tier || "N/A" : "N/A")}</td>
+        <td class="id-td">${escapeEditorText(normalizedItem.id || "N/A")}</td>
+        <td class="length-td">${escapeEditorText(normalizedItem.length || "N/A")}</td>
+        <td class="tps-td">${escapeEditorText(normalizedItem.tps || "N/A")}</td>
+        <td class="precision-td">${escapeEditorText(normalizedItem.precision || "N/A")}</td>
+        <td class="ia-per-second-td">${escapeEditorText(normalizedItem.iaPerSecond || "N/A")}</td>
         <td class="victors-td">${(normalizedItem.victors || []).length}</td>
         <td class="actions-td">
           <button class="ebtn ebtn-ghost ebtn-sm" onclick="openLevelForm(${i})">Edit</button>
@@ -640,13 +640,13 @@ function renderPublishBanner(currentSignature = null) {
     banner.style.background = "#b91c1c";
     banner.style.color = "#fff";
     banner.textContent =
-      "⚠ UNPUBLISHED CHANGES — nothing here is live. Click Export, then paste over the file in your repo and deploy.";
+      "⚠ UNPUBLISHED CHANGES - nothing here is live. Click Export, then paste over the file in your repo and deploy.";
     banner.style.display = "block";
   } else {
     banner.style.background = "#166534";
     banner.style.color = "#fff";
     banner.textContent =
-      "No changes since last export. Still confirm the file was actually redeployed — export alone does not publish.";
+      "No changes since last export. Still confirm the file was actually redeployed - export alone does not publish.";
     banner.style.display = "block";
   }
 }

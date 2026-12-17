@@ -199,6 +199,26 @@ const PACK_COLORS = {
     "#fca311",
     "#14213d"
   ],
+  "2018 Pack": [
+    "#f97316",
+    "#facc15"
+  ],
+  "One Gamemode Pack II": [
+    "#22d3ee",
+    "#a855f7"
+  ],
+  "Repetitive Pack": [
+    "#22c55e",
+    "#2563eb"
+  ],
+  "Sakupen Pack": [
+    "#ef4444",
+    "#111827"
+  ],
+  "Mirror Portal Pack II": [
+    "#38bdf8",
+    "#6366f1"
+  ],
   "SLL Nine Circles Pack": [
     "#d900ff",
     "#1d3557"

@@ -942,13 +942,13 @@ function formatHours(hours) {
 }
 
 function formatSkillMultiplier(skill) {
-  if (!Number.isFinite(skill) || skill <= 0) return "—";
+  if (!Number.isFinite(skill) || skill <= 0) return "N/A";
   const percent = Math.round(skill * 100);
   return `${percent}% of average`;
 }
 
 function formatSkillPercent(skill) {
-  if (!Number.isFinite(skill) || skill <= 0) return "—";
+  if (!Number.isFinite(skill) || skill <= 0) return "N/A";
   return `${Math.round(skill * 100)}%`;
 }
 
@@ -1498,7 +1498,6 @@ function calculateSkillComponentsUncached(levels, playerName) {
   const attemptRatios = [];
   const speedWeights = [];
   const attemptWeights = [];
-  const skillSamples = [];
   const specializedRatios = {
     precision: [],
     highTps: [],
@@ -1647,7 +1646,6 @@ function calculateSkillComponentsUncached(levels, playerName) {
     const recordCount = (isTimeWr ? 1 : 0) + (isAttemptWr ? 1 : 0);
     const recordBoost = 1 + 0.05 * Math.log1p(recordCount);
     const confidenceWeight = difficultyWeight * sampleWeight * tierSimilarity * modeSimilarity * precisionSignal * stabilityWeight * recordBoost * recencyWeight;
-    const zScore = 0.7 * timeRatio + 0.3 * attemptRatio;
     const ratioDetails = parseRatioDetails(lvl.ratio);
     const speedLoad = ratioDetails.speeds.reduce(
       (sum, speed) => sum + (Number(speed.speed.replace("x", "")) || 1) * speed.percent / 100,
@@ -1658,7 +1656,6 @@ function calculateSkillComponentsUncached(levels, playerName) {
       : 0;
     const ratioWeight = confidenceWeight * clamp(0.6 + speedLoad / 2 + mirrorLoad / 2, 0.6, 2.5);
 
-    skillSamples.push({ z: zScore, weight: confidenceWeight });
     speedRatios.push(timeRatio);
     speedWeights.push(confidenceWeight);
 
@@ -1708,20 +1705,15 @@ function calculateSkillComponentsUncached(levels, playerName) {
     });
   });
 
-  const summarizeRatios = (items) => {
+  const summarizeRatios = (items, minimum = 0.7, maximum = 1.5) => {
     if (!items.length) return 1;
     const weightedMeanLog = items.reduce((sum, item) => sum + item.ratio * item.weight, 0)
       / items.reduce((sum, item) => sum + item.weight, 0);
     const robustLogRatio = median(items.map(item => item.ratio)) ?? weightedMeanLog;
     const factor = Math.exp((weightedMeanLog * 0.6) + (robustLogRatio * 0.4));
     const confidence = Math.min(1, items.length / 4);
-    return clamp(1 + (factor - 1) * confidence, 0.7, 1.5);
+    return clamp(1 + (factor - 1) * confidence, minimum, maximum);
   };
-
-  const weightedSkill = skillSamples.length
-    ? skillSamples.reduce((sum, sample) => sum + sample.z * sample.weight, 0)
-      / skillSamples.reduce((sum, sample) => sum + sample.weight, 0)
-    : 0;
 
   const combinedSpeed = speedRatios.length
     ? (() => {
@@ -1758,13 +1750,13 @@ function calculateSkillComponentsUncached(levels, playerName) {
   const gamemodes = Object.fromEntries(
     Object.entries(gamemodeRatios).map(([mode, samples]) => [
       mode,
-      samples.length ? clamp(1 / summarizeRatios(samples), 0.55, 1.8) : null,
+      samples.length ? clamp(1 / summarizeRatios(samples, 0.55, 1.8), 0.55, 1.8) : null,
     ])
   );
   const speedModes = Object.fromEntries(
     Object.entries(speedModeRatios).map(([speed, samples]) => [
       speed,
-      samples.length ? clamp(1 / summarizeRatios(samples), 0.55, 1.8) : null,
+      samples.length ? clamp(1 / summarizeRatios(samples, 0.55, 1.8), 0.55, 1.8) : null,
     ])
   );
   const combineRatioFactors = factors => {
@@ -1773,11 +1765,11 @@ function calculateSkillComponentsUncached(levels, playerName) {
     const totalWeight = usable.reduce((sum, [, weight]) => sum + weight, 0);
     return Math.exp(usable.reduce((sum, [factor, weight]) => sum + Math.log(factor) * weight, 0) / totalWeight);
   };
-  const ratioGamemodeSkill = ratioGamemodeRatios.length ? clamp(1 / summarizeRatios(ratioGamemodeRatios), 0.55, 1.8) : null;
-  const ratioSpeedSkill = ratioSpeedRatios.length ? clamp(1 / summarizeRatios(ratioSpeedRatios), 0.55, 1.8) : null;
-  const dualSkill = dualRatios.length ? clamp(1 / summarizeRatios(dualRatios), 0.55, 1.8) : null;
-  const inverseMirrorSkill = inverseMirrorRatios.length ? clamp(1 / summarizeRatios(inverseMirrorRatios), 0.55, 1.8) : null;
-  const mirrorSwitching = mirrorRatios.length ? clamp(1 / summarizeRatios(mirrorRatios), 0.55, 1.8) : null;
+  const ratioGamemodeSkill = ratioGamemodeRatios.length ? clamp(1 / summarizeRatios(ratioGamemodeRatios, 0.55, 1.8), 0.55, 1.8) : null;
+  const ratioSpeedSkill = ratioSpeedRatios.length ? clamp(1 / summarizeRatios(ratioSpeedRatios, 0.55, 1.8), 0.55, 1.8) : null;
+  const dualSkill = dualRatios.length ? clamp(1 / summarizeRatios(dualRatios, 0.55, 1.8), 0.55, 1.8) : null;
+  const inverseMirrorSkill = inverseMirrorRatios.length ? clamp(1 / summarizeRatios(inverseMirrorRatios, 0.55, 1.8), 0.55, 1.8) : null;
+  const mirrorSwitching = mirrorRatios.length ? clamp(1 / summarizeRatios(mirrorRatios, 0.55, 1.8), 0.55, 1.8) : null;
   const ratioScore = combineRatioFactors([
     [ratioGamemodeSkill && 1 / ratioGamemodeSkill, 0.35],
     [ratioSpeedSkill && 1 / ratioSpeedSkill, 0.25],
@@ -1810,22 +1802,40 @@ function calculateSkillComponentsUncached(levels, playerName) {
     model,
     attemptsModel,
     skillRatio: model ? model.skillRatio : null,
-    weightedSkill,
   };
 }
 
+const PLAYER_SKILL_FOCUS_THRESHOLD = Math.log(1.1);
+
+function inferPlayerSkillFocus(components) {
+  const timeFactor = Number(components?.speed);
+  const attemptsFactor = Number(components?.attempts);
+  if (!Number.isFinite(timeFactor) || timeFactor <= 0
+    || !Number.isFinite(attemptsFactor) || attemptsFactor <= 0) {
+    return "balanced";
+  }
+
+  const relativeDifference = Math.log(timeFactor / attemptsFactor);
+  if (relativeDifference < -PLAYER_SKILL_FOCUS_THRESHOLD) return "time";
+  if (relativeDifference > PLAYER_SKILL_FOCUS_THRESHOLD) return "attempts";
+  return "balanced";
+}
+
 const PLAYER_SKILL_WEIGHTS = Object.freeze({
-  speed: 0.35,
-  blendedPerformance: 0.15,
-  attempts: 0.25,
-  ratio: 0.25,
+  balanced: Object.freeze({ time: 0.375, attempts: 0.375, ratio: 0.25 }),
+  time: Object.freeze({ time: 0.75, attempts: 0, ratio: 0.25 }),
+  attempts: Object.freeze({ time: 0, attempts: 0.75, ratio: 0.25 }),
 });
 
-function calculatePlayerSkill(levels, playerName) {
+function calculatePlayerSkill(levels, playerName, focus = "balanced") {
   const context = getPlayerAnalysisContext(levels);
   const playerKey = String(playerName || "").trim().toLowerCase();
-  if (context.skillsByPlayer.has(playerKey)) {
-    return context.skillsByPlayer.get(playerKey);
+  const skillFocus = Object.prototype.hasOwnProperty.call(PLAYER_SKILL_WEIGHTS, focus)
+    ? focus
+    : "balanced";
+  const cacheKey = `${playerKey}:${skillFocus}`;
+  if (context.skillsByPlayer.has(cacheKey)) {
+    return context.skillsByPlayer.get(cacheKey);
   }
   if (!context.leaderboardRankByPlayer) {
     const leaderboard = typeof buildLeaderboard === "function" ? buildLeaderboard(levels) : [];
@@ -1839,12 +1849,10 @@ function calculatePlayerSkill(levels, playerName) {
   }
 
   const components = calculateSkillComponents(levels, playerName);
+  const weights = PLAYER_SKILL_WEIGHTS[skillFocus];
   const speedFactor = Number.isFinite(components.speed) && components.speed > 0
     ? components.speed
     : 1;
-  const weightedFactor = Number.isFinite(components.weightedSkill)
-    ? clamp(Math.exp(components.weightedSkill), 0.5, 2)
-    : (components.skillRatio ?? 1);
   const attemptsFactor = Number.isFinite(components.attempts) && components.attempts > 0
     ? components.attempts
     : 1;
@@ -1852,10 +1860,9 @@ function calculatePlayerSkill(levels, playerName) {
     ? components.ratioScore
     : 1;
   const rawSkill = Math.exp(
-    PLAYER_SKILL_WEIGHTS.speed * Math.log(speedFactor)
-    + PLAYER_SKILL_WEIGHTS.blendedPerformance * Math.log(weightedFactor)
-    + PLAYER_SKILL_WEIGHTS.attempts * Math.log(attemptsFactor)
-    + PLAYER_SKILL_WEIGHTS.ratio * Math.log(ratioFactor)
+    weights.time * Math.log(speedFactor)
+    + weights.attempts * Math.log(attemptsFactor)
+    + weights.ratio * Math.log(ratioFactor)
   );
 
   const recordCount = (Array.isArray(levels) ? levels : []).reduce((count, lvl) => {
@@ -1874,7 +1881,7 @@ function calculatePlayerSkill(levels, playerName) {
     * recordBonus
     * rankPrior;
   const skill = Number.isFinite(displaySkill) && displaySkill > 0 ? displaySkill : 1;
-  context.skillsByPlayer.set(playerKey, skill);
+  context.skillsByPlayer.set(cacheKey, skill);
   return skill;
 }
 

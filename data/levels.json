@@ -11977,6 +11977,8 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "W29.9(11) C29.4(7) SH23.1(11) B15(4) R1.9(1) U0.7(1) D2.5(1) S97.5(1) IM0.0(0) NM100.0(0) 0.5X69.2(27) 1X20.7(23) 3X10.1(12) 2X0.1(1)",
+    "tags": [],
+    "tagOverrides": {},
     "showcaseVideo": "https://youtu.be/1PxZ2OnBUO8",
     "image": "",
     "packs": [],
@@ -12031,7 +12033,6 @@
         "video": "https://youtu.be/bZSmM2sTThI"
       }
     ],
-    "variantOf": "Six Paths of Pain (Old Redeco)",
     "scoringBaseline": {
       "timeSeconds": 2304,
       "attempts": 4504
@@ -12044,8 +12045,11 @@
     "id": "69314937",
     "length": "3m",
     "tps": 300,
+    "precision": "",
     "iaPerSecond": "",
     "ratio": "W29.9(11) C29.4(7) SH23.1(11) B15(4) R1.9(1) U0.7(1) D2.5(1) S97.5(1) IM0.0(0) NM100.0(0) 0.5X69.2(27) 1X20.7(23) 3X10.1(12) 2X0.1(1)",
+    "tags": [],
+    "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=31kPrTatObE",
     "image": "",
     "packs": [],
@@ -12065,6 +12069,7 @@
         "video": "https://youtube.com/live/cxmH6jUbF7A"
       }
     ],
+    "variantOf": "Six Paths of Pain (Old)",
     "scoringBaseline": {
       "timeSeconds": 2009,
       "attempts": 4378
@@ -13449,9 +13454,7 @@
     "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=NxPRxU6HWww",
     "image": "",
-    "packs": [
-      "Mirror Portal Pack II"
-    ],
+    "packs": [],
     "victors": [
       {
         "name": "Anceps",
@@ -17715,7 +17718,7 @@
     "image": "",
     "packs": [
       "Silent Clubstep Pack",
-      "Mirror Portal Pack II"
+      "Mirror Portal Pack"
     ],
     "victors": [
       {

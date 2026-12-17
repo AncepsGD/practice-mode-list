@@ -787,7 +787,7 @@ async function exportJSON() {
       window.renderPublishBanner(result.sourceSignature);
     }
     flashCopied();
-    alert(`Copied ${getEditorDataSourceName()} to clipboard.\n\nThis is NOT live yet. Paste it over the file in your repo and deploy — visitors are still seeing the old version until you do.`);
+    alert(`Copied ${getEditorDataSourceName()} to clipboard.\n\nThis is NOT live yet. Paste it over the file in your repo and deploy - visitors are still seeing the old version until you do.`);
   } catch (error) {
     console.error("Failed to export editor JSON", error);
     alert(`Unable to export ${getEditorDataSourceName()}. See the browser console for details.`);

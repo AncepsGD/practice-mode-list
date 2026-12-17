@@ -1,4 +1,4 @@
-const { useMemo, useState, useEffect } = React;
+const { useMemo, useState, useEffect, useRef } = React;
 const MIN_UNVERIFIED_ROUTE_HOURS = 8 / 60;
 const UNVERIFIED_BASELINE_LEVEL = "Aeternus";
 const LADDER_STATE_STORAGE_KEY = "pml_ladder_state";
@@ -26,6 +26,7 @@ const ROUTE_SORT_ORDERS = new Set([
   "hardest",
   "established",
 ]);
+const SKILL_FOCUS_OPTIONS = new Set(["balanced", "time", "attempts"]);
 
 function readSavedLadderState() {
   try {
@@ -327,6 +328,10 @@ function App() {
   );
   const [showAllSortedLevels, setShowAllSortedLevels] = useState(false);
   const [showAllRatioExposure, setShowAllRatioExposure] = useState(false);
+  const skillFocusPlayerName = useRef(null);
+  const [skillFocus, setSkillFocus] = useState(
+    SKILL_FOCUS_OPTIONS.has(savedLadderState.skillFocus) ? savedLadderState.skillFocus : "balanced"
+  );
   const [scoringClock, setScoringClock] = useState(() => new Date());
 
   useEffect(() => {
@@ -340,10 +345,11 @@ function App() {
         excludeTwoPlayer,
         routeSortOrder,
         routeSortAscending,
+        skillFocus,
       }));
     } catch {
     }
-  }, [includeUnverified, unverifiedOnly, useFullSecretList, includeRebeats, rebeatsOnly, excludeTwoPlayer, routeSortOrder, routeSortAscending]);
+  }, [includeUnverified, unverifiedOnly, useFullSecretList, includeRebeats, rebeatsOnly, excludeTwoPlayer, routeSortOrder, routeSortAscending, skillFocus]);
 
   useEffect(() => {
     loadLadderData()
@@ -618,6 +624,12 @@ function App() {
     [verifiedLevels, currentPlayer]
   );
 
+  useEffect(() => {
+    if (!currentPlayer || skillFocusPlayerName.current === currentPlayer.name) return;
+    skillFocusPlayerName.current = currentPlayer.name;
+    setSkillFocus(inferPlayerSkillFocus(skillComponents));
+  }, [currentPlayer, skillComponents]);
+
   const skillMetrics = useMemo(() => [
     ["Dual", skillComponents.dualSkill],
     ["2 Player Coordination", skillComponents.coordination],
@@ -627,7 +639,18 @@ function App() {
     ["Attempts", skillComponents.attempts, true],
     ["Endurance", skillComponents.endurance],
     ...Object.entries(LADDER_TAG_SKILL_LABELS)
-      .map(([tag, label]) => [label, skillComponents.tagTimeSkills?.[tag] ?? 1]),
+      .map(([tag, label]) => {
+        const timeSkill = skillComponents.tagTimeSkills?.[tag];
+        const attemptSkill = skillComponents.tagAttemptSkills?.[tag];
+        const selectedSkill = skillFocus === "attempts"
+          ? (attemptSkill ?? timeSkill ?? 1)
+          : skillFocus === "time"
+            ? (timeSkill ?? 1)
+            : (timeSkill > 0 && attemptSkill > 0
+              ? Math.sqrt(timeSkill * attemptSkill)
+              : (timeSkill ?? attemptSkill ?? 1));
+        return [label, selectedSkill, true];
+      }),
     ...Object.entries(skillComponents.gamemodes || {})
       .map(([mode, skill]) => [GAMEMODE_RATIO_NAMES[mode] || mode, skill]),
     ...Object.entries(skillComponents.speedModes || {})
@@ -638,13 +661,15 @@ function App() {
       name,
       skill,
       lowerIsBetter,
-      displaySkill: name === "Time"
-        ? 1 + skill
-        : name === "Attempts"
-          ? 2 - skill
-          : skill,
+      displaySkill: lowerIsBetter ? 2 - skill : skill,
     }))
-    .sort((left, right) => right.displaySkill - left.displaySkill), [skillComponents]);
+    .sort((left, right) => {
+      if (skillFocus === "time" && left.name === "Time") return -1;
+      if (skillFocus === "time" && right.name === "Time") return 1;
+      if (skillFocus === "attempts" && left.name === "Attempts") return -1;
+      if (skillFocus === "attempts" && right.name === "Attempts") return 1;
+      return right.displaySkill - left.displaySkill;
+    }), [skillComponents, skillFocus]);
 
   const ratioExposureSummary = useMemo(() => {
     const exposure = skillComponents.ratioExposure;
@@ -695,8 +720,8 @@ function App() {
   }, [skillComponents]);
 
   const skillMultiplier = useMemo(
-    () => (currentPlayer ? calculatePlayerSkill(verifiedLevels, currentPlayer.name) : 1),
-    [verifiedLevels, currentPlayer]
+    () => (currentPlayer ? calculatePlayerSkill(verifiedLevels, currentPlayer.name, skillFocus) : 1),
+    [verifiedLevels, currentPlayer, skillFocus]
   );
 
   const renderSkillExposure = (items, showAll, setShowAll, collapsible = true) => {
@@ -707,6 +732,9 @@ function App() {
     return (
       <div className="optimizer-skill-summary-section">
         <div className="optimizer-skill-exposure">
+        <div className="optimizer-skill-summary-header">
+          <span className="optimizer-skill-summary-label">Skill Summary</span>
+        </div>
         <div className="optimizer-skill-exposure-list">
           {visibleItems.map(item => (
             <div
@@ -863,7 +891,7 @@ function App() {
       <div className="optimizer-shell-center">
         <div className="optimizer-loading-card">
           <div className="optimizer-spinner"></div>
-          <p>Loading levels.jsonâ€¦</p>
+          <p>Loading leaderboard...</p>
         </div>
       </div>
     );
@@ -890,10 +918,6 @@ function App() {
       <section className="optimizer-card">
         <div className="optimizer-card-head">
           <h2>Leaderboard</h2>
-          <div className="optimizer-legend">
-            <span className="optimizer-legend-item"><span className="optimizer-dot optimizer-dot-you"></span>You</span>
-            <span className="optimizer-legend-item"><span className="optimizer-dot optimizer-dot-target"></span>Target</span>
-          </div>
         </div>
         {leaderboard.length === 0 ? (
           <div className="optimizer-empty">No player data found in levels.json.</div>
@@ -912,7 +936,6 @@ function App() {
                   <div className="optimizer-player-main">
                     <div className="optimizer-player-name">
                       {!isFullList && <span className="optimizer-rank">#{playerRank}</span>}
-                      {isFullList && <span className="optimizer-full-list-icon" aria-hidden="true">▦</span>}
                       {isFullList ? "The Practice Mode List" : player.name}
                     </div>
                     <div className="optimizer-player-meta">
@@ -1079,7 +1102,7 @@ function App() {
             </select>
             <button
               type="button"
-              className="ebtn ebtn-ghost ebtn-sm"
+              className="optimizer-route-action"
               aria-label={`Sort ${routeSortAscending ? "ascending" : "descending"}; click to reverse`}
               aria-pressed={routeSortAscending}
               title="Reverse the current sort order"
@@ -1090,7 +1113,7 @@ function App() {
             {allSortedLevels.length > projectedPath.length && (
               <button
                 type="button"
-                className="ebtn ebtn-ghost ebtn-sm"
+                className="optimizer-route-action"
                 aria-expanded={showAllSortedLevels}
                 aria-label={showAllSortedLevels ? "Collapse full level list" : "Expand full level list"}
                 onClick={() => setShowAllSortedLevels(expanded => !expanded)}
@@ -1161,8 +1184,8 @@ function App() {
                               ? rec.estimatedMainListRankRange.min === rec.estimatedMainListRankRange.max
                                 ? `#${rec.estimatedMainListRankRange.min}~`
                                 : `#${rec.estimatedMainListRankRange.min}-${rec.estimatedMainListRankRange.max}~`
-                              : rec.estimatedMainListRank ? `#${rec.estimatedMainListRank}~` : "—"
-                          : rec.rank ? `#${rec.rank}` : "—";
+                              : rec.estimatedMainListRank ? `#${rec.estimatedMainListRank}~` : "N/A"
+                          : rec.rank ? `#${rec.rank}` : "N/A";
                       return (
                         <tr key={keyVal} style={{opacity: isRemoved ? 0.5 : 1}}>
                           <td style={{display: "flex", gap: "4px", justifyContent: "center"}}>
@@ -1244,9 +1267,9 @@ function App() {
                           <td>{formatHours(rec.expectedHours)}</td>
                           <td>{Number.isFinite(rec.expectedAttempts) && rec.expectedAttempts > 0
                             ? Math.round(rec.expectedAttempts).toLocaleString()
-                            : "—"}</td>
-                          <td>{rec.hasWrTime ? (rec.timeWrPossible ? "✓" : "✗") : "—"}</td>
-                          <td>{rec.hasWrAttempts ? (rec.attemptsWrPossible ? "✓" : "✗") : "—"}</td>
+                            : "N/A"}</td>
+                          <td>{rec.hasWrTime ? (rec.timeWrPossible ? "✓" : "✗") : "N/A"}</td>
+                          <td>{rec.hasWrAttempts ? (rec.attemptsWrPossible ? "✓" : "✗") : "N/A"}</td>
                           <td className="optimizer-ev"><strong>{rec.expectedValue.toFixed(2)}</strong></td>
                         </tr>
                       );
@@ -1265,12 +1288,25 @@ function App() {
                       }}
                     ></span>
                   </div>
+                  <div className="optimizer-skill-focus-row">
+                    <label className="optimizer-skill-hint" htmlFor="optimizer-skill-focus">Skill rating focus</label>
+                    <select
+                      id="optimizer-skill-focus"
+                      className="form-select"
+                      value={skillFocus}
+                      onChange={event => setSkillFocus(event.target.value)}
+                    >
+                      <option value="balanced">Balanced time + attempts</option>
+                      <option value="time">Lowest time</option>
+                      <option value="attempts">Fewest attempts</option>
+                    </select>
+                  </div>
                 </div>
                 <div className="optimizer-skill-details">
                   <div className="optimizer-skill-exposure optimizer-skill-ratio-exposure-block">
                     <div className="optimizer-skill-exposure-header">
                       <div>
-                        <span className="optimizer-skill-exposure-label">Ratio exposure</span>
+                        <span className="optimizer-skill-exposure-label">Ratio Exposure</span>
                         {ratioExposureSummary.levels > 0 && (
                           <strong>{ratioExposureSummary.levels} level{ratioExposureSummary.levels === 1 ? "" : "s"}</strong>
                         )}

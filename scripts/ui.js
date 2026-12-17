@@ -229,7 +229,7 @@ function renderTargetedLevels() {
     .filter((level, index, list) => list.findIndex((entry) => getTargetedLevelKey(entry) === getTargetedLevelKey(level)) === index);
 
   if (!combined.length) {
-    container.innerHTML = '<div class="empty-state">// NO TARGETED LEVELS // </div>';
+    container.innerHTML = '<div class="empty-state">No targeted levels</div>';
     return;
   }
 
@@ -965,6 +965,12 @@ function getLevelMetaMarkup(level, creatorLabel = getLevelCreatorValue(level)) {
   return metaItems.join('');
 }
 
+function formatVictorDate(date) {
+  const value = String(date || '').trim();
+  const timestampMatch = value.match(/^(\d{4}-\d{2}-\d{2})(?:T| )/);
+  return timestampMatch ? timestampMatch[1] : value || 'N/A';
+}
+
 function getLevelSummaryRows(level) {
   const entries = [];
 
@@ -972,17 +978,7 @@ function getLevelSummaryRows(level) {
     entries.push({
       name: level.firstVictor.name,
       label: 'First Victor',
-      value: level.firstVictor.date || '—',
-    });
-  }
-
-  const latestVictor = getLatestVictor(level)?.victor;
-  if (latestVictor?.name
-    && (latestVictor.name !== level.firstVictor?.name || latestVictor.date !== level.firstVictor?.date)) {
-    entries.push({
-      name: latestVictor.name,
-      label: 'Last Victor',
-      value: latestVictor.date || '—',
+      value: formatVictorDate(level.firstVictor.date),
     });
   }
 
@@ -997,7 +993,7 @@ function getLevelSummaryRows(level) {
   if (level.wrAttempts && level.wrAttempts.name) {
     const attemptsValue = level.wrAttempts.attempts != null
       ? `${level.wrAttempts.attempts} atts`
-      : '—';
+      : 'N/A';
     entries.push({
       name: level.wrAttempts.name,
       label: 'WR Attempts',
@@ -1313,13 +1309,13 @@ function getLevelDetailsMarkup(level) {
               <td>${index + 1}</td>
               <td>${getPlayerCountryFlagMarkup(victor.name)}${escapeHTML(victor.name)}</td>
               <td>${victor.date}</td>
-              <td>${victor.wrTime ? victor.wrTime : '—'}</td>
-              <td>${victor.wrAttempts == null ? '—' : victor.wrAttempts.toLocaleString()}</td>
+              <td>${victor.wrTime ? victor.wrTime : 'N/A'}</td>
+              <td>${victor.wrAttempts == null ? 'N/A' : victor.wrAttempts.toLocaleString()}</td>
               <td class="stat-cell">${pointsDisplay}</td>
               <td>
                 ${victor.victorVideoUrl
                   ? `<button class="btn-video btn-video-inline" type="button" data-open-video-modal="${escapeHTML(victor.victorVideoUrl)}" title="Watch video" aria-label="Watch video"><i class="fa-solid fa-play"></i></button>`
-                  : '—'}
+                  : 'N/A'}
               </td>
             </tr>
           `;
@@ -1596,7 +1592,7 @@ function renderLevels(data) {
     virtualLevelPrefixHeights = [0];
     virtualLevelRenderedRange = null;
     if (virtualLevelResizeObserver) virtualLevelResizeObserver.disconnect();
-    container.innerHTML = '<div class="empty-state">// NO LEVELS FOUND //</div>';
+    container.innerHTML = '<div class="empty-state">No levels found</div>';
     return;
   }
 
@@ -1894,10 +1890,10 @@ function toggleExpand(id) {
 function getScoreBreakdownTooltip(entry, challengeBonus = null) {
   const lines = [
     `Base level points: ${Number(entry.basePoints ?? entry.points ?? 0).toFixed(1)}`,
-    `Performance — time: +${Number(entry.timePerformancePoints || 0).toFixed(1)}, attempts: +${Number(entry.attemptsPerformancePoints || 0).toFixed(1)}`,
+    `Performance - time: +${Number(entry.timePerformancePoints || 0).toFixed(1)}, attempts: +${Number(entry.attemptsPerformancePoints || 0).toFixed(1)}`,
     `Personal-best improvement bonus: +${Number(entry.personalBestImprovementBonus || 0).toFixed(1)}`,
     `First victor bonus: +${Number(entry.firstVictorBonus || 0).toFixed(1)}`,
-    `Record bonuses — fastest time: +${Number(entry.timeRecordBonus || 0).toFixed(1)}, fewest attempts: +${Number(entry.attemptsRecordBonus || 0).toFixed(1)}`,
+    `Record bonuses - fastest time: +${Number(entry.timeRecordBonus || 0).toFixed(1)}, fewest attempts: +${Number(entry.attemptsRecordBonus || 0).toFixed(1)}`,
   ];
   if (Number(entry.aggregatedClearCount) > 1) {
     lines.unshift(`Combined score across ${entry.aggregatedClearCount} clears`);
@@ -1992,7 +1988,7 @@ function renderLeaderboard(data) {
   body.dataset.dirty = 'false';
   const sortedData = getSortedLeaderboardData(data);
   if (!sortedData.length) {
-    body.innerHTML = '<tr><td colspan="5" class="empty-state">// NO PLAYERS FOUND //</td></tr>';
+    body.innerHTML = '<tr><td colspan="5" class="empty-state">No players found</td></tr>';
     return;
   }
 
@@ -2200,7 +2196,7 @@ function renderPacks(packs, players) {
             <h3>${escapeHTML(pack.name)}</h3>
             <p>${progress.completedCount} / ${pack.levels.length} levels</p>
           </div>
-          <span class="pack-points" title="Each level awards 1–10 points based on its list points; completing the pack brings its base total reward to 150–200 points based on average difficulty.">${progress.bonusPoints.toFixed(1)} / ${progress.maxBonusPoints.toFixed(1)} pts</span>
+          <span class="pack-points" title="Each level awards 1-10 points based on its list points; completing the pack brings its base total reward to 150-200 points based on average difficulty.">${progress.bonusPoints.toFixed(1)} / ${progress.maxBonusPoints.toFixed(1)} pts</span>
         </div>
         <div class="pack-progress-track" role="progressbar" aria-label="${escapeHTML(pack.name)} progress" aria-valuemin="0" aria-valuemax="${pack.levels.length}" aria-valuenow="${progress.completedCount}">
           <span style="width: ${percentage}%"></span>
@@ -2389,7 +2385,7 @@ function getChallengeThumbnailMarkup(level) {
 
   const [thumbnail, ...fallbacks] = uniqueCandidates;
   const levelIndex = levels.indexOf(level);
-  const rank = Number(level.displayRank ?? level.rank) || '—';
+  const rank = Number(level.displayRank ?? level.rank) || 'N/A';
   const points = Number(level.points || 0).toFixed(1);
   return `
     <button class="challenge-card-thumbnail-link" type="button" data-challenge-level-index="${levelIndex}" aria-label="Find ${escapeHTML(level.name)} in the list. Rank ${rank}, ${points} list points.">
@@ -2412,7 +2408,7 @@ function renderChallengeCard(challenge, now) {
   const lastDate = inclusiveEndDate.toISOString().slice(0, 10);
   const periodText = challenge.type === 'daily'
     ? `${challenge.startDate} UTC`
-    : `${challenge.startDate} – ${lastDate} UTC`;
+    : `${challenge.startDate} - ${lastDate} UTC`;
   const rewards = challenge.rewards;
   const fastest = summary.fastestTimeSeconds === null
     ? 'No recorded time'
@@ -2861,11 +2857,11 @@ function filterVerifications() {
     ? getRankedLevelMatches(query, sourceLevels)
     : sourceLevels;
   renderVerifications(getSortedVerifications(matches), query && !matches.length
-    ? '// NO MATCHING LEVELS FOUND //'
-    : '// ALL LEVELS VERIFIED! //');
+    ? 'No matching levels found'
+    : 'All levels verified');
 }
 
-function renderVerifications(data, emptyMessage = '// ALL LEVELS VERIFIED! //') {
+function renderVerifications(data, emptyMessage = 'All levels verified') {
   const container = document.getElementById('verifications-container');
   unobserveLazyThumbnails(container);
   renderedVerificationLevelsByCardKey.clear();
@@ -2925,7 +2921,7 @@ function renderTimeline(data) {
   const container = document.getElementById('timeline-container');
   unobserveLazyThumbnails(container);
   if (!data.length) {
-    container.innerHTML = '<div class="empty-state">// NO TIMELINE ENTRIES FOUND //</div>';
+    container.innerHTML = '<div class="empty-state">No timeline entries found</div>';
     return;
   }
 

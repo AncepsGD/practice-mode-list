@@ -1,3 +1,18 @@
+/
+  Cache-Control: no-cache, must-revalidate
+
+/index.html
+  Cache-Control: no-cache, must-revalidate
+
+/ladder.html
+  Cache-Control: no-cache, must-revalidate
+
+/404.html
+  Cache-Control: no-cache, must-revalidate
+
+/scripts/ui.js*
+  Cache-Control: public, max-age=300, must-revalidate
+
 /data/levels.json
   Cache-Control: public, max-age=300, must-revalidate
 
