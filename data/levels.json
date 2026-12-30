@@ -39,9 +39,7 @@
     "precision": 54179.57,
     "iaPerSecond": "",
     "ratio": "W62.6(9) SH19.2(6) C14.3(7) U3.8(3) D60.0(3) S40.0(2) IM0.0(0) NM100.0(0) 0.5X73.2(2) 3X26.8(2)",
-    "tags": [
-      "2P"
-    ],
+    "tags": ["2P"],
     "tagOverrides": {},
     "showcaseVideo": "https://youtu.be/QmTft0nP_R4",
     "image": "",
@@ -71,9 +69,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "",
-    "tags": [
-      "2P"
-    ],
+    "tags": ["2P"],
     "tagOverrides": {},
     "showcaseVideo": "https://youtu.be/aPiS8xGl7-U?si=yuaWavq-W6DMCgl2",
     "image": "",
@@ -106,10 +102,7 @@
     "tagOverrides": {},
     "showcaseVideo": "https://youtu.be/7hgRVle0fLg?si=1Txh6B3xefgeAFQP",
     "image": "",
-    "packs": [
-      "IiIOpTiCaLIiI Pack",
-      "KOM Trilogy Pack"
-    ],
+    "packs": ["IiIOpTiCaLIiI Pack", "KOM Trilogy Pack"],
     "victors": [
       {
         "name": "RMGD",
@@ -133,7 +126,6 @@
         "video": "https://www.youtube.com/watch?v=3jP8K0wx4Dg"
       }
     ],
-    "tier": "Ethereal",
     "scoringBaseline": {
       "timeSeconds": 34187,
       "attempts": 242157
@@ -149,15 +141,11 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "W100(0) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 3X54.5(2) 0.5X45.5(1)",
-    "tags": [
-      "2P"
-    ],
+    "tags": ["2P"],
     "tagOverrides": {},
     "showcaseVideo": "https://youtu.be/eUYtHhjgang?si=HVtAfD4iwknt-3jO",
     "image": "",
-    "packs": [
-      "icedcave Pack"
-    ],
+    "packs": ["icedcave Pack"],
     "victors": [
       {
         "name": "RMGD",
@@ -167,7 +155,6 @@
         "video": "https://www.youtube.com/playlist?list=PLYRdTDDy6Qgc"
       }
     ],
-    "tier": "Ethereal",
     "scoringBaseline": {
       "timeSeconds": 37281,
       "attempts": 695759
@@ -180,20 +167,15 @@
     "id": "149551650",
     "length": "1m 4s",
     "tps": 3000,
+    "tier": "Celestial",
     "precision": "",
     "iaPerSecond": "",
     "ratio": "C34.5(7) W23.4(6) SH17(7) R14(5) U4.8(3) B3.8(1) SW2.2(1) SP0.4(1) D85.1(2) S14.9(1) IM0.0(0) NM100.0(0) 4X72.1(2) 1X11.2(1) 2X11(1) 0.5X5.7(1)",
-    "tags": [
-      "2P",
-      "Swifts",
-      "Tentative"
-    ],
+    "tags": ["2P", "Swifts", "Tentative"],
     "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=7qIyVZfXBD4",
     "image": "",
-    "packs": [
-      "Swift Pack"
-    ],
+    "packs": ["Swift Pack"],
     "victors": [
       {
         "name": "Natan13",
@@ -203,7 +185,6 @@
         "video": "https://www.youtube.com/playlist?list=PLNyinuOwzvXU"
       }
     ],
-    "tier": "Transcendent",
     "scoringBaseline": {
       "timeSeconds": 17768,
       "attempts": 61224
@@ -219,9 +200,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "SH26.4(5) C25.4(6) R17.1(4) W11(2) B10.9(1) U9.2(2) D75.8(6) S24.2(5) IM3.6(1) NM96.4(0) 0.5X46.1(3) 4X27.4(2) 1X13.8(3) 3X11.8(2) 2X0.9(1)",
-    "tags": [
-      "2P"
-    ],
+    "tags": ["2P"],
     "tagOverrides": {
       "gamemode:ball": true
     },
@@ -259,19 +238,13 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "W55(6) SH25.9(4) C19.1(4) D75.5(3) S24.5(3) IM5.5(11) NM94.5(11) 0.5X74.5(10) 1X21.5(8) 2X2.6(3) 3X1.4(3)",
-    "tags": [
-      "2P",
-      "Spam",
-      "Pre-2.1"
-    ],
+    "tags": ["2P", "Spam", "Pre-2.1"],
     "tagOverrides": {
       "gamemode:cube": false
     },
     "showcaseVideo": "https://www.youtube.com/watch?v=Njhtrg-jPls",
     "image": "",
-    "packs": [
-      "Legend Pack"
-    ],
+    "packs": ["Legend Pack"],
     "victors": [
       {
         "name": "RMGD",
@@ -281,7 +254,6 @@
         "video": "https://www.youtube.com/playlist?list=PLD-C0HMpXWAU"
       }
     ],
-    "tier": "Celestial",
     "scoringBaseline": {
       "timeSeconds": 23410,
       "attempts": 351599
@@ -295,13 +267,10 @@
     "length": "35m 5s",
     "tps": 240,
     "precision": "",
+    "tier": "Transcendent",
     "iaPerSecond": "",
     "ratio": "C68.4(177) SH16.4(141) B8.7(75) U6.5(57) D0.0(0) S100.0(0) IM17.3(67) NM82.7(67) 1X100(0)",
-    "tags": [
-      "Timings",
-      "Spam",
-      "Alignments"
-    ],
+    "tags": ["Timings", "Spam", "Alignments"],
     "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=cVk7cciEarw",
     "image": "",
@@ -330,19 +299,14 @@
     "precision": 10857.39,
     "iaPerSecond": "",
     "ratio": "W42.2(28) C30.1(17) SH16.9(17) B5.9(9) R2.6(3) U2.2(3) D2.6(2) S97.4(2) IM0.0(0) NM100.0(0) 0.5X46.3(19) 3X44.1(18) 1X7(3) 2X2.6(2)",
-    "tags": [
-      "Spam",
-      "Pre-2.1"
-    ],
+    "tags": ["Spam", "Pre-2.1"],
     "tagOverrides": {
       "gamemode:cube": false,
       "gamemode:ship": false
     },
     "showcaseVideo": "https://youtu.be/RC2yvZlTDjM",
     "image": "",
-    "packs": [
-      "KOM Trilogy Pack"
-    ],
+    "packs": ["KOM Trilogy Pack"],
     "victors": [
       {
         "name": "Anceps",
@@ -381,12 +345,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "C49.9(23) W22.3(17) SH13.5(14) U8(7) R5.4(3) B0.8(1) D42.5(14) S57.5(13) IM1.2(1) NM98.8(1) 0.5X50.3(12) 1X31.7(17) 2X10(16) 3X4.6(12) 4X3.3(5)",
-    "tags": [
-      "2P",
-      "TPS Switches",
-      "Chokepoints",
-      "Alignments"
-    ],
+    "tags": ["2P", "TPS Switches", "Chokepoints", "Alignments"],
     "tagOverrides": {
       "gamemode:ship": true
     },
@@ -417,9 +376,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "C51.3(5) SH34.9(6) R6(1) W4.8(2) U2.9(1) D12.2(4) S87.8(4) IM0.0(0) NM100.0(0) 0.5X68.7(5) 2X17.1(7) 1X11.6(4) 3X1.8(1) 4X0.8(1)",
-    "tags": [
-      "2P"
-    ],
+    "tags": ["2P"],
     "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=Vgs90eBQapw",
     "image": "",
@@ -468,9 +425,7 @@
       "timeSeconds": 15703,
       "attempts": 93601
     },
-    "packs": [
-      "Geometry Pack"
-    ]
+    "packs": ["Geometry Pack"]
   },
   {
     "rank": 14,
@@ -496,9 +451,7 @@
       "attempts": 68268
     },
     "packs": [],
-    "tags": [
-      "2P"
-    ]
+    "tags": ["2P"]
   },
   {
     "rank": 15,
@@ -560,10 +513,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "C59.9(3) SH26.5(3) W13.6(3) D60.3(6) S39.7(5) IM0.0(0) NM100.0(0) 0.5X66.3(10) 1X15.7(6) 4X13.3(3) 2X4.3(2) 3X0.3(1)",
-    "tags": [
-      "2P",
-      "Timings"
-    ],
+    "tags": ["2P", "Timings"],
     "tagOverrides": {
       "gamemode:cube": false,
       "gamemode:wave": true
@@ -616,9 +566,7 @@
       "timeSeconds": 11675,
       "attempts": 132344
     },
-    "tags": [
-      "2P"
-    ]
+    "tags": ["2P"]
   },
   {
     "rank": 19,
@@ -630,21 +578,13 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "W65.9(7) C20.2(6) SH8.6(1) U3(1) B2.3(1) D53.0(4) S47.0(3) IM3.4(15) NM96.6(15) 2X71.3(3) 0.5X28.7(2)",
-    "tags": [
-      "2P",
-      "Spam",
-      "Chokepoints",
-      "Pre-2.1"
-    ],
+    "tags": ["2P", "Spam", "Chokepoints", "Pre-2.1"],
     "tagOverrides": {
       "gamemode:cube": false
     },
     "showcaseVideo": "https://youtu.be/brrUD4qsTLY",
     "image": "",
-    "packs": [
-      "IiIOpTiCaLIiI Pack",
-      "Satanic Pack"
-    ],
+    "packs": ["IiIOpTiCaLIiI Pack", "Satanic Pack"],
     "victors": [
       {
         "name": "Anceps",
@@ -669,17 +609,11 @@
     "precision": 5790.365,
     "iaPerSecond": 247.77,
     "ratio": "C36.7(2) W36.6(1) SH16.1(2) B10.6(1) D36.9(4) S63.1(4) IM9.2(6) NM90.8(6) 0.5X41.8(4) 4X37.1(2) 2X8.8(3) 3X7.5(2) 1X4.9(2)",
-    "tags": [
-      "Circles",
-      "2P"
-    ],
+    "tags": ["Circles", "2P"],
     "tagOverrides": {},
     "showcaseVideo": "https://youtu.be/Xspwdvr6m0s",
     "image": "",
-    "packs": [
-      "Rampant Pack",
-      "SLL Nine Circles Pack"
-    ],
+    "packs": ["Rampant Pack", "SLL Nine Circles Pack"],
     "victors": [
       {
         "name": "Anceps",
@@ -704,11 +638,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "W57.6(2) C29.5(2) B9.1(1) SH3.9(1) D79.3(3) S20.7(2) IM0.0(0) NM100.0(0) 0.5X38.8(8) 1X29.1(7) 4X17.9(7) 3X7.5(6) 2X6.8(7)",
-    "tags": [
-      "Circles",
-      "2P",
-      "Spam"
-    ],
+    "tags": ["Circles", "2P", "Spam"],
     "tagOverrides": {
       "gamemode:cube": false,
       "dual": false
@@ -740,15 +670,11 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "W63.9(2) C35.2(0) SH0.9(1) D91.9(1) S8.1(0) IM0.0(0) NM100.0(0) 0.5X49.4(3) 4X43(5) 3X5.6(4) 2X1.7(2) 1X0.3(1)",
-    "tags": [
-      "2P"
-    ],
+    "tags": ["2P"],
     "tagOverrides": {},
     "showcaseVideo": "https://youtu.be/ZzNkYe7WDCc?si=W8kVfNz5XFcTPmI9",
     "image": "",
-    "packs": [
-      "SLL Nine Circles Pack"
-    ],
+    "packs": ["SLL Nine Circles Pack"],
     "victors": [
       {
         "name": "RMGD",
@@ -773,9 +699,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "SH43.8(17) C40.6(20) U8.5(12) B7.1(10) D0.0(0) S100.0(0) IM11.2(19) NM88.8(19) 1X100(1)",
-    "tags": [
-      "Tentative"
-    ],
+    "tags": ["Tentative"],
     "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=v8Rdte-88jo",
     "image": "",
@@ -804,16 +728,11 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "W51.5(5) C33.4(2) SH15.1(3) D8.7(1) S91.3(1) IM0.0(0) NM100.0(0) 0.5X60.5(2) 4X22.6(2) 1X16.9(1)",
-    "tags": [
-      "2P"
-    ],
+    "tags": ["2P"],
     "tagOverrides": {},
     "showcaseVideo": "https://youtu.be/KeB559O9CrQ?si=0Q1krzCmrQSo1Djk",
     "image": "",
-    "packs": [
-      "Legend Pack",
-      "2018 Pack"
-    ],
+    "packs": ["Legend Pack", "2018 Pack"],
     "victors": [
       {
         "name": "RMGD",
@@ -838,20 +757,11 @@
     "precision": 23561.54,
     "iaPerSecond": "",
     "ratio": "C28(3) SH23.6(2) U17.6(2) B10.8(1) SP8.5(1) R6.2(1) W5.3(2) D11.0(1) S89.0(1) IM0.0(0) NM100.0(0) 1X42.6(1) 0.5X41.7(2) 2X15.5(2) 3X0.3(1)",
-    "tags": [
-      "Timings",
-      "TPS Switches",
-      "Swifts",
-      "Chokepoints",
-      "Alignments"
-    ],
+    "tags": ["Timings", "TPS Switches", "Swifts", "Chokepoints", "Alignments"],
     "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=Rl2IALks5_E",
     "image": "",
-    "packs": [
-      "Swift Pack",
-      "ILL Top 1 Pack II"
-    ],
+    "packs": ["Swift Pack", "ILL Top 1 Pack II"],
     "victors": [
       {
         "name": "Natan13",
@@ -876,15 +786,11 @@
     "precision": 4446.734,
     "iaPerSecond": 21.88,
     "ratio": "SH46(4) C32.5(3) W21.5(2) D43.3(4) S56.7(4) IM0.0(0) NM100.0(0) 0.5X62.9(3) 4X14(11) 2X11.2(7) 3X10.4(7) 1X1.5(2)",
-    "tags": [
-      "2P"
-    ],
+    "tags": ["2P"],
     "tagOverrides": {},
     "showcaseVideo": "https://youtu.be/qi5622PJg9Q",
     "image": "",
-    "packs": [
-      "ILL Top 1 Pack"
-    ],
+    "packs": ["ILL Top 1 Pack"],
     "victors": [
       {
         "name": "RMGD",
@@ -941,16 +847,11 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "C31.9(12) B27.6(4) W20.7(9) SH15.9(8) U3.7(3) SP0.3(1) D16.4(5) S83.6(5) IM0.0(0) NM100.0(0) 0.5X74.4(2) 4X19.1(3) 2X3.6(4) 3X1.9(3) 1X1.1(2)",
-    "tags": [
-      "Chokepoints",
-      "Alignments"
-    ],
+    "tags": ["Chokepoints", "Alignments"],
     "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=o0VTALjs7jA",
     "image": "",
-    "packs": [
-      "Grandson Pack"
-    ],
+    "packs": ["Grandson Pack"],
     "victors": [
       {
         "name": "Anceps",
@@ -1002,10 +903,7 @@
       "timeSeconds": 10030,
       "attempts": 28821
     },
-    "packs": [
-      "Mirror Portal Pack",
-      "Silent Clubstep Pack"
-    ],
+    "packs": ["Mirror Portal Pack", "Silent Clubstep Pack"],
     "precision": 1569.7
   },
   {
@@ -1020,9 +918,7 @@
     "ratio": "C80.1(8) SH11.9(6) B5.8(4) W2.1(1) D18.1(4) S81.9(4) IM10.6(4) NM89.4(4) 0.5X48.8(8) 1X38.9(11) 2X6.4(6) 3X5.5(4) 4X0.4(1)",
     "showcaseVideo": "https://www.youtube.com/watch?v=T1g4cTtvr1o",
     "image": "",
-    "packs": [
-      "ILL Top 1 Pack II"
-    ],
+    "packs": ["ILL Top 1 Pack II"],
     "victors": [
       {
         "name": "Natan13",
@@ -1036,9 +932,7 @@
       "timeSeconds": 7437,
       "attempts": 16249
     },
-    "tags": [
-      "2P"
-    ]
+    "tags": ["2P"]
   },
   {
     "rank": 31,
@@ -1076,9 +970,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "SH52.8(39) C47.2(38) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 1X100(1)",
-    "tags": [
-      "Tentative"
-    ],
+    "tags": ["Tentative"],
     "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=pQavsKphLlo",
     "image": "",
@@ -1107,16 +999,11 @@
     "precision": 1262.57,
     "iaPerSecond": "",
     "ratio": "C46.9(14) SH38.2(15) W6.9(6) B5.5(6) U2.5(3) D26.1(11) S73.9(11) IM57.0(31) NM43.0(31) 0.5X47(14) 3X25.9(17) 1X22.9(12) 2X4.2(4)",
-    "tags": [
-      "2P",
-      "Timings"
-    ],
+    "tags": ["2P", "Timings"],
     "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=RnKrxDROIS0",
     "image": "",
-    "packs": [
-      "Silent Clubstep Pack II"
-    ],
+    "packs": ["Silent Clubstep Pack II"],
     "victors": [
       {
         "name": "Anceps",
@@ -1141,22 +1028,13 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "SH31.3(18) C31.2(17) U17.5(8) W15.4(8) B4.6(5) D2.1(1) S97.9(1) IM8.3(31) NM91.7(31) 0.5X67.5(4) 1X31.2(4) 2X0.8(2) 3X0.5(1)",
-    "tags": [
-      "2P",
-      "Timings",
-      "Spam",
-      "Chokepoints",
-      "Pre-2.1"
-    ],
+    "tags": ["2P", "Timings", "Spam", "Chokepoints", "Pre-2.1"],
     "tagOverrides": {
       "gamemode:cube": false
     },
     "showcaseVideo": "https://www.youtube.com/watch?v=plW9H-yBfoE",
     "image": "",
-    "packs": [
-      "IiIOpTiCaLIiI Pack",
-      "Supreme Pack"
-    ],
+    "packs": ["IiIOpTiCaLIiI Pack", "Supreme Pack"],
     "victors": [
       {
         "name": "Anceps",
@@ -1195,9 +1073,7 @@
       "attempts": 17355
     },
     "packs": [],
-    "tags": [
-      "2P"
-    ]
+    "tags": ["2P"]
   },
   {
     "rank": 36,
@@ -1249,10 +1125,7 @@
     "ratio": "C48.3(153) SH15.3(54) W13.6(57) B8.3(35) SP4.7(40) R4(11) U3.7(25) SW2.1(3) D8.6(82) S91.4(82) IM0.0(0) NM100.0(0) 4X50.7(62) 3X23(61) 0.5X10.3(7) 1X9(20) 2X7(25)",
     "showcaseVideo": "https://www.youtube.com/watch?v=hBniXZRbCDM",
     "image": "",
-    "packs": [
-      "XL Pack",
-      "Fast Pack"
-    ],
+    "packs": ["XL Pack", "Fast Pack"],
     "victors": [
       {
         "name": "kyle1saurus",
@@ -1278,10 +1151,7 @@
     "ratio": "W38.1(14) C29.3(7) SH15.1(10) B14.9(4) R1.9(1) U0.7(1) D2.5(1) S97.5(1) IM11.0(87) NM89.0(87) 0.5X69.2(27) 1X20.5(23) 3X10.1(13) 2X0.1(1)",
     "showcaseVideo": "https://youtu.be/L7Wq0IIdCj0",
     "image": "https://github.com/AncepsGD/practice-mode-list/blob/main/thumbnails/Six Paths of Pain (Unnerfed).webp?raw=true",
-    "packs": [
-      "Mirror Portal Pack",
-      "Old Impossible Pack III"
-    ],
+    "packs": ["Mirror Portal Pack", "Old Impossible Pack III"],
     "victors": [
       {
         "name": "Redacted Player #1",
@@ -1340,11 +1210,7 @@
     "precision": "",
     "iaPerSecond": 230.19,
     "ratio": "W55.1(0) SH26(1) C18.9(1) D22.0(1) S78.0(0) IM0.0(0) NM100.0(0) 0.5X100(1)",
-    "tags": [
-      "2P",
-      "Spam",
-      "Chokepoints"
-    ],
+    "tags": ["2P", "Spam", "Chokepoints"],
     "tagOverrides": {
       "gamemode:cube": false
     },
@@ -1424,9 +1290,7 @@
       "timeSeconds": 8518,
       "attempts": 8833
     },
-    "packs": [
-      "XL Pack II"
-    ]
+    "packs": ["XL Pack II"]
   },
   {
     "rank": 43,
@@ -1463,11 +1327,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "W38.9(5) C30.3(5) SH17.7(4) SP7.2(1) U3.1(1) B2.9(1) D48.9(5) S51.1(4) IM0.0(0) NM100.0(0) 0.5X57.9(1) 2X27.4(1) 3X14.7(1)",
-    "tags": [
-      "2P",
-      "Timings",
-      "Chokepoints"
-    ],
+    "tags": ["2P", "Timings", "Chokepoints"],
     "tagOverrides": {
       "gamemode:cube": false
     },
@@ -1498,9 +1358,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "W75.4(2) U12.9(1) C7.7(0) B4(1) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 3X64.8(1) 0.5X35.2(1)",
-    "tags": [
-      "Spam"
-    ],
+    "tags": ["Spam"],
     "tagOverrides": {},
     "showcaseVideo": "https://youtu.be/r09Gtuu79-k?si=AxkCQlzsN-jG8QDY",
     "image": "",
@@ -1530,18 +1388,11 @@
     "precision": 33407.57,
     "iaPerSecond": "",
     "ratio": "W75.4(2) U12.9(1) C7.7(0) B4(1) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 3X64.8(1) 0.5X35.2(1)",
-    "tags": [
-      "Spam",
-      "Pre-2.1"
-    ],
+    "tags": ["Spam", "Pre-2.1"],
     "tagOverrides": {},
     "showcaseVideo": "https://youtu.be/cP0QWX2o4Lg",
     "image": "",
-    "packs": [
-      "Geometry Pack",
-      "PML Day One Pack",
-      "Repetitive Pack"
-    ],
+    "packs": ["Geometry Pack", "PML Day One Pack", "Repetitive Pack"],
     "victors": [
       {
         "name": "Redacted Player #1",
@@ -1666,9 +1517,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "SH46.1(10) W18.7(7) C17.8(8) B8.8(5) U8.6(4) D9.1(7) S90.9(7) IM0.0(0) NM100.0(0) 3X31.2(10) 0.5X26.6(8) 1X24.7(9) 2X17.5(8)",
-    "tags": [
-      "Timings"
-    ],
+    "tags": ["Timings"],
     "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=cGEtTjmEZdw",
     "image": "",
@@ -1699,10 +1548,7 @@
     "ratio": "C26.4(11) W21.4(12) SH21.2(16) B18.4(23) U12.6(11) D79.7(10) S20.3(10) IM31.0(7) NM69.0(7) 2X32.5(8) 3X31.4(13) 1X28.3(7) 0.5X4.1(2) 4X3.7(7)",
     "showcaseVideo": "https://www.youtube.com/watch?v=hHl3pzue0EE",
     "image": "",
-    "packs": [
-      "Never Clear Pack",
-      "Unnerfed Pack II"
-    ],
+    "packs": ["Never Clear Pack", "Unnerfed Pack II"],
     "victors": [
       {
         "name": "kyle1saurus",
@@ -1723,9 +1569,7 @@
       "timeSeconds": 5704,
       "attempts": 4001
     },
-    "tags": [
-      "2P"
-    ]
+    "tags": ["2P"]
   },
   {
     "rank": 50,
@@ -1766,11 +1610,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "W57.8(1) C23.2(1) SH13.6(1) U5.5(1) D48.3(3) S51.7(2) IM0.0(0) NM100.0(0) 0.5X33.1(5) 1X32.9(4) 3X28.4(6) 2X5.6(2)",
-    "tags": [
-      "Circles",
-      "2P",
-      "Spam"
-    ],
+    "tags": ["Circles", "2P", "Spam"],
     "tagOverrides": {
       "gamemode:cube": false
     },
@@ -1801,15 +1641,11 @@
     "precision": 26473.94,
     "iaPerSecond": "",
     "ratio": "C51(11) W25.5(9) SH11.3(7) U4.1(2) R3.4(3) SP2.4(2) B2.3(2) D32.4(2) S67.6(2) IM0.0(0) NM100.0(0) 0.5X36(5) 1X29.3(8) 2X14.5(8) 4X13.8(4) 3X6.4(6)",
-    "tags": [
-      "2P"
-    ],
+    "tags": ["2P"],
     "tagOverrides": {},
     "showcaseVideo": "https://youtu.be/6z4DI13isLc?si=CciUwRgb9NCv6bGm",
     "image": "",
-    "packs": [
-      "ILL Top 1 Pack II"
-    ],
+    "packs": ["ILL Top 1 Pack II"],
     "victors": [
       {
         "name": "RMGD",
@@ -1855,9 +1691,7 @@
       "attempts": 129253
     },
     "packs": [],
-    "tags": [
-      "2P"
-    ]
+    "tags": ["2P"]
   },
   {
     "rank": 54,
@@ -1873,9 +1707,7 @@
     "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=E-R87ZYm6dI",
     "image": "",
-    "packs": [
-      "Polis Pack"
-    ],
+    "packs": ["Polis Pack"],
     "victors": [
       {
         "name": "Name",
@@ -1936,10 +1768,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "W58.1(1) C31.4(1) SH10.5(2) D63.5(3) S36.5(2) IM0.0(0) NM100.0(0) 0.5X62.3(9) 1X19.8(7) 3X14.2(6) 2X3.7(3)",
-    "tags": [
-      "Circles",
-      "2P"
-    ],
+    "tags": ["Circles", "2P"],
     "tagOverrides": {},
     "showcaseVideo": "",
     "image": "",
@@ -1968,10 +1797,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "C50.1(26) SH42(18) B7.9(11) D0.0(0) S100.0(0) IM10.5(9) NM89.5(9) 1X100(1)",
-    "tags": [
-      "Timings",
-      "Alignments"
-    ],
+    "tags": ["Timings", "Alignments"],
     "tagOverrides": {},
     "showcaseVideo": "",
     "image": "",
@@ -2079,12 +1905,7 @@
     "precision": 1124.1,
     "iaPerSecond": "",
     "ratio": "C40.7(20) SH39.9(11) B11(12) W6.1(6) U2.1(3) SP0.4(2) D22.8(10) S77.2(10) IM0.0(0) NM100.0(0) 2X49.6(2) 0.5X27(1) 1X23.4(2)",
-    "tags": [
-      "Timings",
-      "Chokepoints",
-      "Alignments",
-      "Counters"
-    ],
+    "tags": ["Timings", "Chokepoints", "Alignments", "Counters"],
     "tagOverrides": {
       "fast-paced": false
     },
@@ -2122,17 +1943,13 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "W47.2(27) C26.4(17) SH17.4(17) B5(9) R2.2(3) U1.9(3) D2.6(2) S97.4(2) IM0.0(0) NM100.0(0) 0.5X57.8(19) 3X34.1(17) 1X5.9(3) 2X2.2(2)",
-    "tags": [
-      "Spam"
-    ],
+    "tags": ["Spam"],
     "tagOverrides": {
       "gamemode:cube": false
     },
     "showcaseVideo": "https://www.youtube.com/watch?v=NjjRRoun1eg",
     "image": "",
-    "packs": [
-      "PML Day One Pack"
-    ],
+    "packs": ["PML Day One Pack"],
     "victors": [
       {
         "name": "Redacted Player #2",
@@ -2164,10 +1981,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "C38.9(13) SH38(10) B22.5(10) U0.6(3) D12.4(3) S87.6(3) IM11.6(8) NM88.4(8) 1X48.4(15) 0.5X41.8(10) 3X5.6(5) 2X4.2(6)",
-    "tags": [
-      "Timings",
-      "Alignments"
-    ],
+    "tags": ["Timings", "Alignments"],
     "tagOverrides": {
       "mirror-portals": false
     },
@@ -2230,9 +2044,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "C53.2(3) W38.4(4) SH8.4(1) D0.0(0) S100.0(0) IM19.4(10) NM80.6(9) 0.5X47.3(5) 1X24.6(2) 3X21.8(6) 2X6.4(2)",
-    "tags": [
-      "Timings"
-    ],
+    "tags": ["Timings"],
     "tagOverrides": {
       "gamemode:cube": false,
       "fast-paced": true
@@ -2286,9 +2098,7 @@
       "timeSeconds": 2498,
       "attempts": 28362
     },
-    "tags": [
-      "2P"
-    ]
+    "tags": ["2P"]
   },
   {
     "rank": 67,
@@ -2300,10 +2110,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "W63.9(2) C35.2(0) SH0.9(1) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 0.5X49.4(3) 4X43(5) 3X5.6(4) 2X1.7(2) 1X0.3(1)",
-    "tags": [
-      "Spam",
-      "Tentative"
-    ],
+    "tags": ["Spam", "Tentative"],
     "tagOverrides": {
       "gamemode:cube": false
     },
@@ -2367,12 +2174,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "C54.8(12) SH22.1(9) W13.1(10) B10(3) D33.1(9) S66.9(9) IM0.1(2) NM99.9(2) 0.5X78.8(13) 1X13.3(6) 4X7.1(8) 3X0.4(1) 2X0.4(1)",
-    "tags": [
-      "Memory",
-      "2P",
-      "Timings",
-      "Chokepoints"
-    ],
+    "tags": ["Memory", "2P", "Timings", "Chokepoints"],
     "tagOverrides": {
       "gamemode:cube": false,
       "gamemode:wave": true
@@ -2425,10 +2227,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "C73(37) SH27(37) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 1X100(1)",
-    "tags": [
-      "Timings",
-      "Alignments"
-    ],
+    "tags": ["Timings", "Alignments"],
     "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=VeF9RrqB5Ro",
     "image": "",
@@ -2500,15 +2299,11 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "C50.8(38) SH15.7(21) W13.5(23) U5.7(13) B5.1(8) SP4.8(9) R4.3(7) SW0.1(1) D12.7(12) S87.3(12) IM0.0(0) NM100.0(0) 0.5X65.1(28) 1X15.5(14) 4X7.7(15) 2X6.5(12) 3X5.2(14)",
-    "tags": [
-      "Memory"
-    ],
+    "tags": ["Memory"],
     "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=p4SLzJ4FtJ0",
     "image": "",
-    "packs": [
-      "Fanmade Exasperation Pack"
-    ],
+    "packs": ["Fanmade Exasperation Pack"],
     "victors": [
       {
         "name": "kyle1saurus",
@@ -2566,9 +2361,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "C40(133) W21.2(85) SH18.2(48) U8.7(48) B5.3(39) SP3.6(28) R3(21) D16.5(78) S83.5(78) IM2.7(39) NM97.3(39) 4X59.5(31) 0.5X22.8(5) 3X8.3(17) 1X7.5(9) 2X1.9(14)",
-    "tags": [
-      "Flow"
-    ],
+    "tags": ["Flow"],
     "tagOverrides": {
       "gamemode:ball": true,
       "gamemode:ufo": true,
@@ -2615,9 +2408,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "SH45.2(11) C29.1(8) B13.6(6) U12.1(6) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 3X33(2) 0.5X21.3(2) 1X20.8(5) 2X16.3(4) 4X8.5(1)",
-    "tags": [
-      "Alignments"
-    ],
+    "tags": ["Alignments"],
     "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=LJ4JA2k-rmQ",
     "image": "",
@@ -2646,16 +2437,11 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "C59.4(4) W32.1(3) SH5(2) B3.6(2) D18.8(6) S81.2(6) IM4.7(1) NM95.3(1) 0.5X40.2(9) 4X32.9(1) 1X14(1) 2X9.4(8) 3X3.5(2)",
-    "tags": [
-      "Swifts",
-      "2P"
-    ],
+    "tags": ["Swifts", "2P"],
     "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=kbU3-LqYvLQ",
     "image": "",
-    "packs": [
-      "Swift Pack"
-    ],
+    "packs": ["Swift Pack"],
     "victors": [
       {
         "name": "RMGD",
@@ -2714,9 +2500,7 @@
     "ratio": "C100(0) D7.6(1) S92.4(1) IM0.0(0) NM100.0(0) 0.5X100(1)",
     "showcaseVideo": "https://www.youtube.com/watch?v=MXYz01Mi-hg",
     "image": "",
-    "packs": [
-      "One Gamemode Pack"
-    ],
+    "packs": ["One Gamemode Pack"],
     "victors": [
       {
         "name": "kyle1saurus",
@@ -2774,9 +2558,7 @@
     "tagOverrides": {},
     "showcaseVideo": "https://youtu.be/3vlpoX6e2I4?si=oDbKhxk6t6ljZz1Q",
     "image": "",
-    "packs": [
-      "greafer Pack"
-    ],
+    "packs": ["greafer Pack"],
     "victors": [
       {
         "name": "RMGD",
@@ -2808,9 +2590,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "SH54.9(3) SW19(1) W15(1) SP5.5(1) R5.5(1) B0.1(1) D25.9(1) S74.1(1) IM0.0(0) NM100.0(0) 0.5X57.5(4) 1X17.6(3) 3X11.7(6) 4X9.5(3) 2X3.7(1)",
-    "tags": [
-      "2P"
-    ],
+    "tags": ["2P"],
     "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=3bqkQwF0ttg",
     "image": "",
@@ -2868,9 +2648,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "W94.7(3) C3.6(1) R1.7(1) D38.4(1) S61.6(0) IM0.0(0) NM100.0(0) 1X64.1(2) 0.5X21.3(2) 4X14.6(1)",
-    "tags": [
-      "Spam"
-    ],
+    "tags": ["Spam"],
     "tagOverrides": {
       "dual": false
     },
@@ -2901,9 +2679,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "W94.7(3) C3.6(1) R1.7(1) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 1X64.1(2) 0.5X21.3(2) 4X14.6(1)",
-    "tags": [
-      "Spam"
-    ],
+    "tags": ["Spam"],
     "tagOverrides": {},
     "showcaseVideo": "",
     "image": "",
@@ -2939,12 +2715,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "SH31.3(18) C31.2(17) U17.5(8) W15.4(8) B4.6(5) D2.1(1) S97.9(1) IM8.3(31) NM91.7(31) 0.5X67.5(4) 1X31.2(4) 2X0.8(2) 3X0.5(1)",
-    "tags": [
-      "2P",
-      "Timings",
-      "Spam",
-      "Chokepoints"
-    ],
+    "tags": ["2P", "Timings", "Spam", "Chokepoints"],
     "tagOverrides": {
       "gamemode:cube": false
     },
@@ -2975,9 +2746,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "C56.8(3) B22.6(4) SH11.2(3) U9.4(3) D0.0(0) S100.0(0) IM22.5(32) NM77.5(32) 1X100(1)",
-    "tags": [
-      "Timings"
-    ],
+    "tags": ["Timings"],
     "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=Ny4Gnprl7EY",
     "image": "",
@@ -3050,9 +2819,7 @@
     "tagOverrides": {},
     "showcaseVideo": "",
     "image": "",
-    "packs": [
-      "SLL Nine Circles Pack"
-    ],
+    "packs": ["SLL Nine Circles Pack"],
     "victors": [
       {
         "name": "RMGD",
@@ -3119,9 +2886,7 @@
       "timeSeconds": 6956,
       "attempts": 42460
     },
-    "packs": [
-      "Geometry Pack"
-    ]
+    "packs": ["Geometry Pack"]
   },
   {
     "rank": 91,
@@ -3146,9 +2911,7 @@
       "timeSeconds": 4281,
       "attempts": 5428
     },
-    "packs": [
-      "Fanmade Exasperation Pack"
-    ]
+    "packs": ["Fanmade Exasperation Pack"]
   },
   {
     "rank": 92,
@@ -3254,20 +3017,14 @@
     "precision": 849.35,
     "iaPerSecond": "",
     "ratio": "C44.4(6) R23.3(2) SP15.9(3) SH10.5(2) W3.5(3) U2.4(1) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 1X35.5(6) 2X23.5(8) 4X16.7(6) 0.5X15.5(4) 3X8.8(6)",
-    "tags": [
-      "Timings",
-      "Chokepoints",
-      "Alignments"
-    ],
+    "tags": ["Timings", "Chokepoints", "Alignments"],
     "tagOverrides": {
       "gamemode:ship": true,
       "gamemode:spider": false
     },
     "showcaseVideo": "https://youtu.be/FLeS4LOky5A",
     "image": "",
-    "packs": [
-      "Main Level Pack"
-    ],
+    "packs": ["Main Level Pack"],
     "victors": [
       {
         "name": "RMGD",
@@ -3388,9 +3145,7 @@
     "tagOverrides": {},
     "showcaseVideo": "https://youtu.be/G5VQ5iMtWdA",
     "image": "https://levelthumbs.prevter.me/thumbnail/68553037Redacted Player #4",
-    "packs": [
-      "Grandson Pack"
-    ],
+    "packs": ["Grandson Pack"],
     "victors": [
       {
         "name": "Sashozz",
@@ -3616,17 +3371,11 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "W79.3(2) C13.8(1) SH7(1) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 4X81.2(1) 1X18.8(1)",
-    "tags": [
-      "Circles",
-      "Timings"
-    ],
+    "tags": ["Circles", "Timings"],
     "tagOverrides": {},
     "showcaseVideo": "",
     "image": "",
-    "packs": [
-      "Anceps Pack",
-      "Challenge Pack"
-    ],
+    "packs": ["Anceps Pack", "Challenge Pack"],
     "victors": [
       {
         "name": "kyle1saurus",
@@ -3651,11 +3400,7 @@
     "precision": 708.58,
     "iaPerSecond": "",
     "ratio": "C50.7(38) SH25.1(29) B15.3(24) U8.9(13) D6.8(1) S93.2(0) IM1.0(1) NM99.0(1) 1X37(10) 0.5X31.7(7) 2X27.3(10) 3X4(5)",
-    "tags": [
-      "Memory",
-      "Timings",
-      "Chokepoints"
-    ],
+    "tags": ["Memory", "Timings", "Chokepoints"],
     "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=9BXQN8Llp5o",
     "image": "",
@@ -3705,9 +3450,7 @@
       "timeSeconds": 4100,
       "attempts": 10317
     },
-    "tags": [
-      "2P"
-    ]
+    "tags": ["2P"]
   },
   {
     "rank": 105,
@@ -3903,10 +3646,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "W47(2) C23.6(2) SH12.6(2) B11.2(1) R5.6(1) D37.8(2) S62.2(1) IM1.5(1) NM98.5(1) 0.5X56.7(5) 1X28.2(1) 2X9.4(3) 3X5.7(1)",
-    "tags": [
-      "Circles",
-      "2P"
-    ],
+    "tags": ["Circles", "2P"],
     "tagOverrides": {},
     "showcaseVideo": "",
     "image": "",
@@ -3971,9 +3711,7 @@
     "ratio": "W24.5(9) C22.4(12) SH21.6(12) U14.2(6) B10.3(7) R4.6(4) SP2.4(6) D39.6(2) S60.4(1) IM0.5(6) NM99.5(6) 1X94.5(3) 0.5X4.3(2) 2X1(1) 4X0.2(1)",
     "showcaseVideo": "https://www.youtube.com/watch?v=6j1f20EC7As",
     "image": "",
-    "packs": [
-      "Blast Processing Pack"
-    ],
+    "packs": ["Blast Processing Pack"],
     "victors": [
       {
         "name": "kyle1saurus",
@@ -3998,10 +3736,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "W66.6(6) C19.3(5) SH8.8(1) U3(1) B2.3(1) D65.5(5) S34.5(4) IM2.9(1) NM97.1(1) 2X71.4(3) 0.5X28.6(2)",
-    "tags": [
-      "2P",
-      "Spam"
-    ],
+    "tags": ["2P", "Spam"],
     "tagOverrides": {
       "gamemode:cube": false
     },
@@ -4032,11 +3767,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "W44.1(1) C28(2) SH27.9(2) D0.9(1) S99.1(1) IM0.0(0) NM100.0(0) 0.5X47.7(12) 3X22.5(12) 1X15.6(9) 2X14.3(9)",
-    "tags": [
-      "Circles",
-      "TPS Switches",
-      "Alignments"
-    ],
+    "tags": ["Circles", "TPS Switches", "Alignments"],
     "tagOverrides": {
       "gamemode:cube": false
     },
@@ -4067,12 +3798,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "W47(2) C23.6(2) SH12.6(2) B11.2(1) R5.6(1) D37.8(2) S62.2(1) IM0.0(0) NM100.0(0) 0.5X56.7(5) 1X28.2(1) 2X9.4(3) 3X5.7(1)",
-    "tags": [
-      "Circles",
-      "2P",
-      "Spam",
-      "Pre-2.1"
-    ],
+    "tags": ["Circles", "2P", "Spam", "Pre-2.1"],
     "tagOverrides": {
       "gamemode:cube": false
     },
@@ -4167,10 +3893,7 @@
     "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=fNUGRwGkw5g",
     "image": "",
-    "packs": [
-      "Polis Pack",
-      "V2 Pack"
-    ],
+    "packs": ["Polis Pack", "V2 Pack"],
     "victors": [
       {
         "name": "kyle1saurus",
@@ -4195,17 +3918,13 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "W74.6(4) C17.4(4) SH5.3(2) B2.7(2) D6.8(2) S93.2(2) IM2.1(1) NM97.9(1) 0.5X75.6(12) 4X21.1(10) 1X1.5(4) 2X1.1(5) 3X0.7(4)",
-    "tags": [
-      "Spam"
-    ],
+    "tags": ["Spam"],
     "tagOverrides": {
       "gamemode:cube": false
     },
     "showcaseVideo": "",
     "image": "",
-    "packs": [
-      "Fredrick Pack"
-    ],
+    "packs": ["Fredrick Pack"],
     "victors": [
       {
         "name": "Anceps",
@@ -4234,9 +3953,7 @@
     "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=IkMZqLUAVXk",
     "image": "",
-    "packs": [
-      "One Player Dual Pack"
-    ],
+    "packs": ["One Player Dual Pack"],
     "victors": [
       {
         "name": "kyle1saurus",
@@ -4291,10 +4008,7 @@
     "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=kMgfLFnryXk",
     "image": "",
-    "packs": [
-      "XL Pack II",
-      "Fast Pack"
-    ],
+    "packs": ["XL Pack II", "Fast Pack"],
     "victors": [
       {
         "name": "kyle1saurus",
@@ -4374,9 +4088,7 @@
       "timeSeconds": 2811,
       "attempts": 17620
     },
-    "tags": [
-      "2P"
-    ]
+    "tags": ["2P"]
   },
   {
     "rank": 125,
@@ -4388,17 +4100,13 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "SH78.3(8) C20(7) B0.9(1) U0.9(1) D0.0(0) S100.0(0) IM0.1(1) NM99.9(1) 1X60.2(12) 0.5X20.8(7) 2X11.9(7) 3X7.1(2)",
-    "tags": [
-      "Alignments"
-    ],
+    "tags": ["Alignments"],
     "tagOverrides": {
       "gamemode:cube": false
     },
     "showcaseVideo": "https://youtu.be/G8s_0SbNx7A",
     "image": "",
-    "packs": [
-      "Ship Carried Pack"
-    ],
+    "packs": ["Ship Carried Pack"],
     "victors": [
       {
         "name": "kyle1saurus",
@@ -4439,9 +4147,7 @@
     "ratio": "C33(5) W29(6) SH25.4(6) B12.2(2) U0.5(1) D3.2(2) S96.8(2) IM0.0(0) NM100.0(0) 3X45.4(5) 0.5X32.7(6) 2X14.5(1) 1X7.4(2)",
     "showcaseVideo": "https://youtu.be/RDTRk7Nkddg?si=cQJkJuKriOvR3ziH",
     "image": "",
-    "packs": [
-      "Ship Carried Pack"
-    ],
+    "packs": ["Ship Carried Pack"],
     "victors": [
       {
         "name": "kyle1saurus",
@@ -4536,9 +4242,7 @@
       "timeSeconds": 2791,
       "attempts": 2876
     },
-    "packs": [
-      "Fast Pack"
-    ]
+    "packs": ["Fast Pack"]
   },
   {
     "rank": 129,
@@ -4550,11 +4254,7 @@
     "precision": 9940.2,
     "iaPerSecond": "",
     "ratio": "C55.8(3) W16.5(1) SH12.6(1) SP9.7(1) B5.5(1) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 1X42.6(2) 0.5X21.5(2) 2X18.1(1) 4X17.8(2)",
-    "tags": [
-      "Circles",
-      "Spam",
-      "Chokepoints"
-    ],
+    "tags": ["Circles", "Spam", "Chokepoints"],
     "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=aRvd0FLCSnM",
     "image": "",
@@ -4605,9 +4305,7 @@
       "timeSeconds": 2295,
       "attempts": 14674
     },
-    "tags": [
-      "2P"
-    ]
+    "tags": ["2P"]
   },
   {
     "rank": 131,
@@ -4724,9 +4422,7 @@
       "timeSeconds": 1339,
       "attempts": 2169
     },
-    "packs": [
-      "Main Level Pack"
-    ]
+    "packs": ["Main Level Pack"]
   },
   {
     "rank": 133,
@@ -4767,10 +4463,7 @@
     "ratio": "W52.2(5) C45.4(4) SH2.4(2) D21.9(2) S78.1(1) IM0.2(1) NM99.8(1) 0.5X79.6(13) 3X11(7) 1X7.7(8) 2X1.7(3)",
     "showcaseVideo": "https://youtu.be/HJ5cKyKySnQ",
     "image": "",
-    "packs": [
-      "icedcave Pack",
-      "Old Impossible Pack III"
-    ],
+    "packs": ["icedcave Pack", "Old Impossible Pack III"],
     "victors": [
       {
         "name": "totalgd",
@@ -4798,9 +4491,7 @@
       "timeSeconds": 3282,
       "attempts": 9948
     },
-    "tags": [
-      "2P"
-    ]
+    "tags": ["2P"]
   },
   {
     "rank": 135,
@@ -4922,9 +4613,7 @@
     "ratio": "SH64(7) B20.7(2) U10.3(4) C5.1(3) D32.7(6) S67.3(6) IM7.9(4) NM92.1(4) 0.5X54.1(4) 1X37.6(4) 2X8.3(1)",
     "showcaseVideo": "https://youtu.be/1ma05BYm_Wc",
     "image": "",
-    "packs": [
-      "Ship Carried Pack"
-    ],
+    "packs": ["Ship Carried Pack"],
     "victors": [
       {
         "name": "RMGD",
@@ -4995,10 +4684,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "W57.5(3) C15.1(1) R10.8(1) SH9.2(2) B4.7(1) U2.9(1) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 0.5X54.3(9) 3X24.2(9) 1X14(5) 2X7.5(2)",
-    "tags": [
-      "Circles",
-      "Spam"
-    ],
+    "tags": ["Circles", "Spam"],
     "tagOverrides": {
       "gamemode:cube": false
     },
@@ -5050,15 +4736,11 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "C41.8(38) W23.2(33) SH12.9(16) U12.5(11) R5.1(5) B4.6(5) D4.3(3) S95.7(3) IM0.0(0) NM100.0(0) 0.5X50.3(21) 1X33.2(18) 2X7.3(12) 4X6.4(10) 3X2.7(7)",
-    "tags": [
-      "2P"
-    ],
+    "tags": ["2P"],
     "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=n1bqV4sYEk4",
     "image": "",
-    "packs": [
-      "Legend Pack"
-    ],
+    "packs": ["Legend Pack"],
     "victors": [
       {
         "name": "Anceps",
@@ -5098,9 +4780,7 @@
     "ratio": "W37.6(6) SH37.2(5) B18.8(2) C4.6(1) U1.8(1) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 0.5X69.4(2) 3X30(2) 1X0.6(1)",
     "showcaseVideo": "https://youtu.be/9Er7NGnQACg",
     "image": "",
-    "packs": [
-      "Legend Pack"
-    ],
+    "packs": ["Legend Pack"],
     "victors": [
       {
         "name": "Anceps",
@@ -5125,17 +4805,11 @@
     "precision": 525.4,
     "iaPerSecond": "",
     "ratio": "SH36.6(42) C32(47) B9.4(13) R8.5(8) W8.1(12) U5.4(15) D5.5(5) S94.5(5) IM0.0(2) NM100.0(2) 3X40.9(44) 0.5X37.7(31) 1X16.9(22) 2X4.5(18)",
-    "tags": [
-      "Memory",
-      "Chokepoints"
-    ],
+    "tags": ["Memory", "Chokepoints"],
     "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=yR280j42VbY",
     "image": "",
-    "packs": [
-      "XL Pack",
-      "AngelEffect Pack"
-    ],
+    "packs": ["XL Pack", "AngelEffect Pack"],
     "victors": [
       {
         "name": "Anceps",
@@ -5188,11 +4862,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "C32.8(6) SH26.7(6) B19(4) W13.9(2) U7.6(3) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 1X46.6(2) 3X26.3(1) 4X14.1(1) 2X8.6(2) 0.5X4.4(1)",
-    "tags": [
-      "Timings",
-      "Chokepoints",
-      "Alignments"
-    ],
+    "tags": ["Timings", "Chokepoints", "Alignments"],
     "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=9oaLJdaq2zI",
     "image": "",
@@ -5228,9 +4898,7 @@
     "ratio": "SH38.7(23) C35.7(22) U14.5(7) B4.5(5) W4.3(8) R2.2(4) D6.9(4) S93.1(4) IM0.0(0) NM100.0(0) 3X37.6(10) 0.5X29.2(7) 1X28(7) 2X5.2(6)",
     "showcaseVideo": "https://youtu.be/JmwaPRtp-GY",
     "image": "",
-    "packs": [
-      "AngelEffect Pack"
-    ],
+    "packs": ["AngelEffect Pack"],
     "victors": [
       {
         "name": "Anceps",
@@ -5314,9 +4982,7 @@
     "ratio": "W96.7(2) SH2.8(1) C0.5(0) D78.7(1) S21.3(0) IM94.7(6) NM5.3(5) 3X99.5(1) 1X0.5(1)",
     "showcaseVideo": "",
     "image": "",
-    "packs": [
-      "Legend Pack II"
-    ],
+    "packs": ["Legend Pack II"],
     "victors": [
       {
         "name": "Anceps",
@@ -5330,9 +4996,7 @@
       "timeSeconds": 2316,
       "attempts": 70436
     },
-    "tags": [
-      "2P"
-    ]
+    "tags": ["2P"]
   },
   {
     "rank": 149,
@@ -5344,10 +5008,7 @@
     "ratio": "C44(9) SH25.4(5) W20(5) B5.2(2) U4.7(3) R0.6(1) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 0.5X63(8) 4X18.9(4) 1X10.5(1) 2X6.3(5) 3X1.3(2)",
     "showcaseVideo": "https://youtu.be/4t3blGH6Y6E",
     "image": "",
-    "packs": [
-      "Brainrotted Pack",
-      "SupremeSDB's Favorite Pack"
-    ],
+    "packs": ["Brainrotted Pack", "SupremeSDB's Favorite Pack"],
     "victors": [
       {
         "name": "TheEscaderGD",
@@ -5491,10 +5152,7 @@
     "ratio": "C45.4(55) SH23.7(57) W14(43) B9.1(29) U4(18) R3.1(11) SP0.7(6) D10.1(16) S89.9(16) IM0.0(1) NM100.0(1) 0.5X57.5(51) 1X20.1(38) 2X13.8(42) 3X7(36) 4X1.5(13)",
     "showcaseVideo": "https://youtu.be/A-QbAoYh5SI",
     "image": "",
-    "packs": [
-      "Unnerfed Pack",
-      "XL Pack"
-    ],
+    "packs": ["Unnerfed Pack", "XL Pack"],
     "victors": [
       {
         "name": "RMGD",
@@ -5609,9 +5267,7 @@
       "attempts": 9603
     },
     "packs": [],
-    "tags": [
-      "2P"
-    ]
+    "tags": ["2P"]
   },
   {
     "rank": 156,
@@ -5624,9 +5280,7 @@
     "ratio": "C49(34) SP15.7(11) SH9.8(9) W9.6(11) B6.4(8) U4.8(18) R4.8(3) D10.4(4) S89.6(4) IM2.5(1) NM97.5(1) 1X52.4(12) 0.5X36.2(11) 4X6.2(3) 3X2.8(4) 2X2.4(3)",
     "showcaseVideo": "https://youtu.be/H3NK853Uw_0",
     "image": "",
-    "packs": [
-      "Exasperation Pack"
-    ],
+    "packs": ["Exasperation Pack"],
     "victors": [
       {
         "name": "RMGD",
@@ -5666,15 +5320,11 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "C50.7(64) W49.3(64) D85.4(64) S14.6(64) IM0.0(0) NM100.0(0) 0.5X50.7(65) 3X49.3(64)",
-    "tags": [
-      "2P"
-    ],
+    "tags": ["2P"],
     "tagOverrides": {},
     "showcaseVideo": "",
     "image": "",
-    "packs": [
-      "Sakupen Pack"
-    ],
+    "packs": ["Sakupen Pack"],
     "victors": [
       {
         "name": "kyle1saurus",
@@ -5699,19 +5349,11 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "C50(7) SH31.4(8) B12.5(5) U6.1(1) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 1X100(1)",
-    "tags": [
-      "Timings",
-      "TPS Switches",
-      "Chokepoints",
-      "Alignments"
-    ],
+    "tags": ["Timings", "TPS Switches", "Chokepoints", "Alignments"],
     "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=nLtkxV_ms88",
     "image": "",
-    "packs": [
-      "ILL Top 1 Pack",
-      "2017 Pack"
-    ],
+    "packs": ["ILL Top 1 Pack", "2017 Pack"],
     "victors": [
       {
         "name": "Anceps",
@@ -5764,9 +5406,7 @@
       "attempts": null
     },
     "packs": [],
-    "tags": [
-      "2P"
-    ]
+    "tags": ["2P"]
   },
   {
     "rank": 160,
@@ -5831,16 +5471,11 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "C59.3(3) W23.5(1) SH8.6(2) B8.5(1) D2.2(1) S97.8(1) IM0.0(0) NM100.0(0) 1X34.1(5) 0.5X33.1(1) 2X16.2(7) 4X12.5(7) 3X4.1(6)",
-    "tags": [
-      "Swifts"
-    ],
+    "tags": ["Swifts"],
     "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=Hip-msSnBGU",
     "image": "",
-    "packs": [
-      "Swift Pack",
-      "SLL Nine Circles Pack"
-    ],
+    "packs": ["Swift Pack", "SLL Nine Circles Pack"],
     "victors": [
       {
         "name": "RMGD",
@@ -5913,9 +5548,7 @@
       "timeSeconds": 4682,
       "attempts": 9050
     },
-    "tags": [
-      "2P"
-    ]
+    "tags": ["2P"]
   },
   {
     "rank": 165,
@@ -5942,9 +5575,7 @@
       "timeSeconds": 4450,
       "attempts": 27869
     },
-    "tags": [
-      "2P"
-    ]
+    "tags": ["2P"]
   },
   {
     "rank": 166,
@@ -5957,9 +5588,7 @@
     "ratio": "C43.1(5) W22.2(7) SH12.9(6) B11(6) U9.1(4) SP1.7(1) D18.4(10) S81.6(10) IM6.3(2) NM93.7(2) 1X41.8(10) 0.5X27.1(9) 3X12.1(7) 2X9.8(5) 4X9.2(4)",
     "showcaseVideo": "https://www.youtube.com/watch?v=gtD6cHRqjAY",
     "image": "",
-    "packs": [
-      "Blast Processing Pack"
-    ],
+    "packs": ["Blast Processing Pack"],
     "victors": [
       {
         "name": "kyle1saurus",
@@ -5986,10 +5615,7 @@
     "ratio": "C32.7(2) W30.8(2) SH14.6(3) U11.1(2) B10.9(2) D30.8(2) S69.2(2) IM0.0(0) NM100.0(0) 1X100(1)",
     "showcaseVideo": "https://www.youtube.com/watch?v=E29OgEQAGSs",
     "image": "",
-    "packs": [
-      "Sonic Wave Pack",
-      "Blast Processing Pack"
-    ],
+    "packs": ["Sonic Wave Pack", "Blast Processing Pack"],
     "victors": [
       {
         "name": "kyle1saurus",
@@ -6003,9 +5629,7 @@
       "timeSeconds": 3214,
       "attempts": 15262
     },
-    "tags": [
-      "2P"
-    ]
+    "tags": ["2P"]
   },
   {
     "rank": 168,
@@ -6030,9 +5654,7 @@
       "timeSeconds": 4679,
       "attempts": 5007
     },
-    "packs": [
-      "XL Pack II"
-    ]
+    "packs": ["XL Pack II"]
   },
   {
     "rank": 169,
@@ -6118,9 +5740,7 @@
     "tagOverrides": {},
     "showcaseVideo": "",
     "image": "",
-    "packs": [
-      "Repetitive Pack"
-    ],
+    "packs": ["Repetitive Pack"],
     "victors": [
       {
         "name": "Anceps",
@@ -6167,9 +5787,7 @@
       "timeSeconds": 3243,
       "attempts": 40842
     },
-    "tags": [
-      "2P"
-    ]
+    "tags": ["2P"]
   },
   {
     "rank": 173,
@@ -6181,17 +5799,11 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "W57.6(1) SP30.3(1) C12.2(0) D20.1(6) S79.9(6) IM10.6(4) NM89.4(3) 4X58.7(3) 0.5X25.3(1) 1X12.2(1) 3X3.9(1)",
-    "tags": [
-      "2P",
-      "Tentative"
-    ],
+    "tags": ["2P", "Tentative"],
     "tagOverrides": {},
     "showcaseVideo": "",
     "image": "",
-    "packs": [
-      "Brainrotted Pack",
-      "Supreme Pack"
-    ],
+    "packs": ["Brainrotted Pack", "Supreme Pack"],
     "victors": [
       {
         "name": "Stereogamer992",
@@ -6301,18 +5913,13 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "C47.6(12) SH18.4(9) W16.6(6) U8.6(3) R5.2(2) B2.9(2) SP0.8(2) D6.6(2) S93.4(2) IM0.0(0) NM100.0(0) 0.5X62.5(25) 1X19(9) 4X6.5(9) 3X6.1(11) 2X5.9(8)",
-    "tags": [
-      "Timings"
-    ],
+    "tags": ["Timings"],
     "tagOverrides": {
       "gamemode:wave": false
     },
     "showcaseVideo": "https://www.youtube.com/watch?v=8mqG9qISurY",
     "image": "",
-    "packs": [
-      "Ship Carried Pack",
-      "Unnerfed Pack II"
-    ],
+    "packs": ["Ship Carried Pack", "Unnerfed Pack II"],
     "victors": [
       {
         "name": "Skeletonette",
@@ -6399,10 +6006,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "W42.9(36) C37.9(17) SH8.1(33) U4.5(20) SP3.1(9) B2.5(8) R1.1(3) D4.8(4) S95.2(4) IM0.0(0) NM100.0(0) 0.5X41.8(23) 2X25.4(18) 1X16.3(7) 3X12.6(14) 4X3.8(11)",
-    "tags": [
-      "Timings",
-      "Alignments"
-    ],
+    "tags": ["Timings", "Alignments"],
     "tagOverrides": {
       "gamemode:ufo": true,
       "fast-paced": false
@@ -6448,9 +6052,7 @@
       "attempts": 25840
     },
     "packs": [],
-    "tags": [
-      "2P"
-    ]
+    "tags": ["2P"]
   },
   {
     "rank": 181,
@@ -6462,11 +6064,7 @@
     "precision": 1182.7,
     "iaPerSecond": "",
     "ratio": "C71.2(17) SH16.1(10) B9.7(5) U3.1(4) D0.0(0) S100.0(0) IM11.7(4) NM88.3(4) 1X100(1)",
-    "tags": [
-      "Timings",
-      "Chokepoints",
-      "Alignments"
-    ],
+    "tags": ["Timings", "Chokepoints", "Alignments"],
     "tagOverrides": {
       "gamemode:ship": false,
       "gamemode:ufo": true
@@ -6498,17 +6096,11 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "W100(0) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 0.5X58.6(3) 1X25.1(3) 4X7.7(7) 3X5.8(6) 2X2.8(3)",
-    "tags": [
-      "2P",
-      "Timings",
-      "Counters"
-    ],
+    "tags": ["2P", "Timings", "Counters"],
     "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=v7SS2yCz3tc",
     "image": "",
-    "packs": [
-      "One Gamemode Pack II"
-    ],
+    "packs": ["One Gamemode Pack II"],
     "victors": [
       {
         "name": "Anceps",
@@ -6533,21 +6125,13 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "W56(1) C44(1) D39.6(1) S60.4(0) IM0.0(0) NM100.0(0) 0.5X55.6(7) 1X20.6(6) 3X18.3(8) 2X5.6(3)",
-    "tags": [
-      "Circles",
-      "2P",
-      "Spam",
-      "Pre-2.1",
-      "Tentative"
-    ],
+    "tags": ["Circles", "2P", "Spam", "Pre-2.1", "Tentative"],
     "tagOverrides": {
       "gamemode:cube": false
     },
     "showcaseVideo": "https://www.youtube.com/watch?v=XvPH6S_r3eY",
     "image": "",
-    "packs": [
-      "2017 Pack"
-    ],
+    "packs": ["2017 Pack"],
     "victors": [
       {
         "name": "Mariodahan5",
@@ -6572,11 +6156,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "C29.8(5) SH24.6(3) W24.2(3) B15.8(3) U5.5(1) D42.4(2) S57.6(2) IM9.2(5) NM90.8(5) 0.5X41.9(9) 1X31.8(10) 3X17(12) 2X9.2(9)",
-    "tags": [
-      "Circles",
-      "2P",
-      "Spam"
-    ],
+    "tags": ["Circles", "2P", "Spam"],
     "tagOverrides": {
       "gamemode:cube": false,
       "gamemode:ship": false,
@@ -6611,12 +6191,7 @@
     "precision": 575.4,
     "iaPerSecond": "",
     "ratio": "C35.7(4) W32.6(3) SH15(2) B11(2) U5.7(1) D43.3(2) S56.7(2) IM9.8(6) NM90.2(6) 0.5X42.7(9) 1X28.7(9) 3X18.7(12) 2X9.9(9)",
-    "tags": [
-      "Circles",
-      "2P",
-      "Spam",
-      "Pre-2.1"
-    ],
+    "tags": ["Circles", "2P", "Spam", "Pre-2.1"],
     "tagOverrides": {
       "gamemode:cube": false,
       "gamemode:ship": false,
@@ -6624,10 +6199,7 @@
     },
     "showcaseVideo": "https://youtu.be/vGce-8ecomg",
     "image": "",
-    "packs": [
-      "Old Impossible Nine Circles Pack",
-      "PML Day One Pack"
-    ],
+    "packs": ["Old Impossible Nine Circles Pack", "PML Day One Pack"],
     "victors": [
       {
         "name": "Duelo Maestro Guy",
@@ -6659,12 +6231,7 @@
     "precision": 1281.03,
     "iaPerSecond": 23.01,
     "ratio": "W56.6(3) C38.1(2) SH4.7(1) B0.6(1) D52.4(2) S47.6(1) IM52.5(2) NM47.5(1) 0.5X72(7) 3X13.3(6) 2X10.3(4) 1X4.3(1)",
-    "tags": [
-      "Circles",
-      "2P",
-      "Spam",
-      "Pre-2.1"
-    ],
+    "tags": ["Circles", "2P", "Spam", "Pre-2.1"],
     "tagOverrides": {
       "gamemode:cube": false,
       "fast-paced": true
@@ -6743,11 +6310,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "W64.2(2) C34.8(0) SH0.9(1) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 0.5X50(3) 4X42.5(4) 3X5.5(4) 2X1.7(2) 1X0.3(1)",
-    "tags": [
-      "2P",
-      "Spam",
-      "Tentative"
-    ],
+    "tags": ["2P", "Spam", "Tentative"],
     "tagOverrides": {
       "gamemode:cube": false
     },
@@ -6840,9 +6403,7 @@
       "timeSeconds": 2489,
       "attempts": 5424
     },
-    "tags": [
-      "2P"
-    ]
+    "tags": ["2P"]
   },
   {
     "rank": 190,
@@ -6883,17 +6444,11 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "W87.3(4) C8.9(4) U2(1) B1.8(2) D90.6(5) S9.4(4) IM0.0(0) NM100.0(0) 0.5X93.5(5) 3X4.3(6) 1X2.2(3)",
-    "tags": [
-      "2P",
-      "Spam",
-      "Pre-2.1"
-    ],
+    "tags": ["2P", "Spam", "Pre-2.1"],
     "tagOverrides": {},
     "showcaseVideo": "https://youtu.be/Dpl-hX-xNqE",
     "image": "",
-    "packs": [
-      "Old Impossible Pack"
-    ],
+    "packs": ["Old Impossible Pack"],
     "victors": [
       {
         "name": "Anceps",
@@ -6940,9 +6495,7 @@
     "ratio": "C46(13) SH26.4(18) W12.5(11) SP7.2(3) B4.8(5) U2.1(2) R0.9(1) D5.6(6) S94.4(6) IM1.7(4) NM98.3(4) 0.5X40.1(7) 2X21(13) 4X19.9(11) 1X15.4(3) 3X3.7(2)",
     "showcaseVideo": "https://www.youtube.com/watch?v=1LI97TYLxU0",
     "image": "",
-    "packs": [
-      "Fanmade Exasperation Pack"
-    ],
+    "packs": ["Fanmade Exasperation Pack"],
     "victors": [
       {
         "name": "kyle1saurus",
@@ -6992,9 +6545,7 @@
     "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=ZIEIPePFVcM",
     "image": "",
-    "packs": [
-      "One Gamemode Pack II"
-    ],
+    "packs": ["One Gamemode Pack II"],
     "victors": [
       {
         "name": "kyle1saurus",
@@ -7074,12 +6625,8 @@
       "timeSeconds": 1490,
       "attempts": 8716
     },
-    "packs": [
-      "Christmas Pack"
-    ],
-    "tags": [
-      "2P"
-    ]
+    "packs": ["Christmas Pack"],
+    "tags": ["2P"]
   },
   {
     "rank": 195,
@@ -7091,11 +6638,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "W42.5(11) C21.1(9) U13.1(4) SP10.9(4) SH7.5(1) B3.8(2) SW1(1) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 0.5X62.9(12) 1X31.6(12) 2X5(5) 3X0.3(2) 4X0.1(1)",
-    "tags": [
-      "TPS Switches",
-      "Swifts",
-      "Alignments"
-    ],
+    "tags": ["TPS Switches", "Swifts", "Alignments"],
     "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=x6KSQejlO-M",
     "image": "",
@@ -7160,9 +6703,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "C66.5(1) W33.5(1) D75.6(1) S24.4(1) IM0.0(0) NM100.0(0) 0.5X62.4(2) 4X30.4(6) 3X3.8(1) 1X2.4(4) 2X1(3)",
-    "tags": [
-      "2P"
-    ],
+    "tags": ["2P"],
     "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=AjGBHOYY4lA",
     "image": "",
@@ -7214,9 +6755,7 @@
       "timeSeconds": 4858,
       "attempts": 50381
     },
-    "tags": [
-      "2P"
-    ]
+    "tags": ["2P"]
   },
   {
     "rank": 199,
@@ -7228,9 +6767,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "W43.3(2) C24.1(1) U16.5(1) B16.1(1) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 0.5X77.4(1) 3X22.6(1)",
-    "tags": [
-      "Spam"
-    ],
+    "tags": ["Spam"],
     "tagOverrides": {
       "gamemode:cube": false,
       "gamemode:ball": false,
@@ -7238,9 +6775,7 @@
     },
     "showcaseVideo": "https://www.youtube.com/watch?v=LziX7D3EdaQ",
     "image": "",
-    "packs": [
-      "Geometry Pack"
-    ],
+    "packs": ["Geometry Pack"],
     "victors": [
       {
         "name": "Anceps",
@@ -7272,15 +6807,11 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "W48.5(2) C33.5(1) SH17.9(3) D21.5(1) S78.5(0) IM0.0(0) NM100.0(0) 0.5X39.7(5) 1X26.5(4) 4X15.3(3) 2X14.4(4) 3X4.1(2)",
-    "tags": [
-      "2P"
-    ],
+    "tags": ["2P"],
     "tagOverrides": {},
     "showcaseVideo": "https://youtu.be/GRVh6XyrdZE",
     "image": "",
-    "packs": [
-      "SLL Nine Circles Pack"
-    ],
+    "packs": ["SLL Nine Circles Pack"],
     "victors": [
       {
         "name": "RMGD",
@@ -7313,11 +6844,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "W66.6(6) C19.5(5) SH8.6(1) U3(1) B2.3(1) D52.9(4) S47.1(3) IM3.4(15) NM96.6(15) 2X71.3(3) 0.5X28.7(2)",
-    "tags": [
-      "2P",
-      "Spam",
-      "Tentative"
-    ],
+    "tags": ["2P", "Spam", "Tentative"],
     "tagOverrides": {
       "gamemode:cube": false
     },
@@ -7413,9 +6940,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "C28(3) SH23.6(2) U17.6(2) B10.8(1) SP8.5(1) R6.2(1) W5.3(2) D11.0(1) S89.0(1) IM0.0(0) NM100.0(0) 1X42.6(1) 0.5X41.7(2) 2X15.5(2) 3X0.3(1)",
-    "tags": [
-      "Chokepoints"
-    ],
+    "tags": ["Chokepoints"],
     "tagOverrides": {
       "dual": true
     },
@@ -7549,10 +7074,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "SH29(13) W26.7(15) C18(4) B17.5(4) U8.8(8) D1.6(1) S98.4(1) IM0.0(0) NM100.0(0) 0.5X63.3(7) 1X23.2(5) 2X1.6(4) 3X7(6) 4X4.9(2)",
-    "tags": [
-      "2P",
-      "Timings"
-    ],
+    "tags": ["2P", "Timings"],
     "tagOverrides": {
       "gamemode:ship": false,
       "gamemode:ball": false
@@ -7605,9 +7127,7 @@
     "precision": 848.45,
     "iaPerSecond": "",
     "ratio": "SH54.9(3) C24.1(5) U6.7(1) W5.2(2) SP4.6(1) R4.5(1) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 0.5X68.2(4) 4X31.8(3)",
-    "tags": [
-      "Timings"
-    ],
+    "tags": ["Timings"],
     "tagOverrides": {
       "fast-paced": true
     },
@@ -7679,14 +7199,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "W32.5(16) C22.6(8) U15.8(10) SH15.6(12) B12.6(5) R0.9(3) D11.5(5) S88.5(5) IM10.4(4) NM89.6(4) 0.5X57.5(20) 1X22.9(16) 3X15.1(9) 2X4.6(18)",
-    "tags": [
-      "2P",
-      "Timings",
-      "Spam",
-      "Chokepoints",
-      "Pre-2.1",
-      "Alignments"
-    ],
+    "tags": ["2P", "Timings", "Spam", "Chokepoints", "Pre-2.1", "Alignments"],
     "tagOverrides": {
       "gamemode:cube": false
     },
@@ -7724,9 +7237,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "W66.6(6) C19.3(5) SH8.8(1) U3(1) B2.3(1) D0.0(0) S100.0(0) IM2.9(1) NM97.1(1) 2X71.4(3) 0.5X28.6(2)",
-    "tags": [
-      "Spam"
-    ],
+    "tags": ["Spam"],
     "tagOverrides": {
       "gamemode:cube": false
     },
@@ -7790,9 +7301,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "SH35.2(30) C34.7(30) U13.5(12) R7.8(6) B5.6(18) W3.2(12) D24.1(18) S75.9(18) IM0.0(0) NM100.0(0) 0.5X59.9(78) 2X24.2(42) 1X9.6(31) 3X4.8(66) 4X1.5(6)",
-    "tags": [
-      "Tentative"
-    ],
+    "tags": ["Tentative"],
     "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=bKyUy_qiwWk",
     "image": "",
@@ -7854,10 +7363,7 @@
     "tagOverrides": {},
     "showcaseVideo": "https://youtu.be/JHC2QpOcArc",
     "image": "https://levelthumbs.prevter.me/thumbnail/124228891Redacted Player #4",
-    "packs": [
-      "Full Runs by 1 Player Pack",
-      "Old Impossible Pack II"
-    ],
+    "packs": ["Full Runs by 1 Player Pack", "Old Impossible Pack II"],
     "victors": [
       {
         "name": "Sashozz",
@@ -7923,11 +7429,7 @@
     "ratio": "W31.9(15) SH25.7(17) B19(8) C16.2(8) U7.2(4) D10.1(5) S89.9(5) IM0.0(0) NM100.0(0) 0.5X61.8(14) 1X22.6(8) 3X9.6(12) 2X6(8)",
     "showcaseVideo": "https://www.youtube.com/watch?v=GBiTqhZM9tI",
     "image": "",
-    "packs": [
-      "Bloodshadow Pack",
-      "ILL Top 1 Pack",
-      "Old Impossible Pack III"
-    ],
+    "packs": ["Bloodshadow Pack", "ILL Top 1 Pack", "Old Impossible Pack III"],
     "victors": [
       {
         "name": "Anceps",
@@ -7975,9 +7477,7 @@
       "timeSeconds": 1934,
       "attempts": 51284
     },
-    "tags": [
-      "2P"
-    ]
+    "tags": ["2P"]
   },
   {
     "rank": 219,
@@ -8050,9 +7550,7 @@
     "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=XERbLTAFBgc",
     "image": "",
-    "packs": [
-      "2017 Pack"
-    ],
+    "packs": ["2017 Pack"],
     "victors": [
       {
         "name": "Anceps",
@@ -8077,15 +7575,11 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "W100(0) D93.9(1) S6.1(0) IM0.0(0) NM100.0(0) 0.5X100(1)",
-    "tags": [
-      "2P"
-    ],
+    "tags": ["2P"],
     "tagOverrides": {},
     "showcaseVideo": "",
     "image": "",
-    "packs": [
-      "One Gamemode Pack II"
-    ],
+    "packs": ["One Gamemode Pack II"],
     "victors": [
       {
         "name": "CarterTraywick",
@@ -8131,9 +7625,7 @@
       "attempts": 10899
     },
     "packs": [],
-    "tags": [
-      "2P"
-    ]
+    "tags": ["2P"]
   },
   {
     "rank": 223,
@@ -8158,9 +7650,7 @@
       "timeSeconds": 5675,
       "attempts": 6530
     },
-    "packs": [
-      "Mirror Portal Pack"
-    ]
+    "packs": ["Mirror Portal Pack"]
   },
   {
     "rank": 224,
@@ -8172,18 +7662,13 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "W64.4(4) C26.2(3) SH7.5(2) B1.9(1) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 0.5X83.8(13) 3X6(4) 4X5.1(6) 1X2.6(2) 2X2.5(2)",
-    "tags": [
-      "Spam"
-    ],
+    "tags": ["Spam"],
     "tagOverrides": {
       "gamemode:cube": false
     },
     "showcaseVideo": "",
     "image": "https://raw.githubusercontent.com/AncepsGD/practice-mode-list/refs/heads/main/thumbnails/sda7y7sd.webp",
-    "packs": [
-      "Brainrotted Pack",
-      "Fredrick Pack"
-    ],
+    "packs": ["Brainrotted Pack", "Fredrick Pack"],
     "victors": [
       {
         "name": "mewj13",
@@ -8276,9 +7761,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "C62.8(12) SH17(6) W10.8(6) U9.3(6) B0.1(6) D37.5(6) S62.5(6) IM0.0(0) NM100.0(0) 0.5X71.6(19) 1X17(6) 3X11.4(12)",
-    "tags": [
-      "2P"
-    ],
+    "tags": ["2P"],
     "tagOverrides": {
       "gamemode:cube": false,
       "gamemode:ship": false,
@@ -8343,9 +7826,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "W49.6(1) SH27.4(1) C23(1) D71.3(1) S28.7(1) IM0.0(0) NM100.0(0) 0.5X71.2(3) 3X21.8(2) 1X5(1) 2X2(1)",
-    "tags": [
-      "2P"
-    ],
+    "tags": ["2P"],
     "tagOverrides": {},
     "showcaseVideo": "",
     "image": "",
@@ -8374,9 +7855,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "C28.6(17) SH18.4(6) W18.3(6) R18.2(6) B8.6(6) U7.9(6) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 0.5X100(1)",
-    "tags": [
-      "Tentative"
-    ],
+    "tags": ["Tentative"],
     "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=NxiLbAYWCBs",
     "image": "",
@@ -8434,9 +7913,7 @@
       "timeSeconds": 2398,
       "attempts": 5545
     },
-    "tags": [
-      "2P"
-    ]
+    "tags": ["2P"]
   },
   {
     "rank": 232,
@@ -8575,10 +8052,7 @@
     "tagOverrides": {},
     "showcaseVideo": "https://youtu.be/bWqoCZVvLkM",
     "image": "",
-    "packs": [
-      "Silent Clubstep Pack II",
-      "Mirror Portal Pack II"
-    ],
+    "packs": ["Silent Clubstep Pack II", "Mirror Portal Pack II"],
     "victors": [
       {
         "name": "Anceps",
@@ -8650,9 +8124,7 @@
       "attempts": 6700
     },
     "packs": [],
-    "tags": [
-      "2P"
-    ]
+    "tags": ["2P"]
   },
   {
     "rank": 238,
@@ -8693,11 +8165,7 @@
     "ratio": "W34.5(16) SH25.1(17) B17.7(7) C15.6(8) U7.1(4) D9.5(5) S90.5(5) IM0.0(0) NM100.0(0) 0.5X60.5(14) 1X22.3(8) 3X11.2(13) 2X5.9(8)",
     "showcaseVideo": "https://youtu.be/H8dXgd_g3uI",
     "image": "https://levelthumbs.prevter.me/thumbnail/78706057Redacted Player #4",
-    "packs": [
-      "Bloodshadow Pack",
-      "KOM Trilogy Pack",
-      "ILL Top 1 Pack II"
-    ],
+    "packs": ["Bloodshadow Pack", "KOM Trilogy Pack", "ILL Top 1 Pack II"],
     "victors": [
       {
         "name": "RMGD",
@@ -8816,14 +8284,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "C59.5(5) W15.9(6) B10(1) R7(2) SH3.9(3) U3.7(2) D27.7(5) S72.3(5) IM0.0(0) NM100.0(0) 0.5X53.3(2) 1X27.7(2) 3X16(2) 2X3.1(1)",
-    "tags": [
-      "Circles",
-      "2P",
-      "Spam",
-      "Chokepoints",
-      "Pre-2.1",
-      "Alignments"
-    ],
+    "tags": ["Circles", "2P", "Spam", "Chokepoints", "Pre-2.1", "Alignments"],
     "tagOverrides": {
       "gamemode:cube": false
     },
@@ -8861,9 +8322,7 @@
     "ratio": "C43.8(8) W26.8(7) R8.6(2) SH6.8(5) SP6.1(4) U4.8(2) B3.1(2) D3.1(3) S96.9(3) IM0.7(6) NM99.3(6) 1X52.5(12) 0.5X36.8(8) 3X4.4(5) 4X3.3(8) 2X3.1(4)",
     "showcaseVideo": "https://youtu.be/UWl8haXonPg",
     "image": "https://levelthumbs.prevter.me/thumbnail/39685177Redacted Player #4",
-    "packs": [
-      "2017 Pack"
-    ],
+    "packs": ["2017 Pack"],
     "victors": [
       {
         "name": "OtherChris",
@@ -8906,9 +8365,7 @@
       "attempts": 5987
     },
     "precision": 930.007,
-    "tags": [
-      "2P"
-    ]
+    "tags": ["2P"]
   },
   {
     "rank": 244,
@@ -8940,9 +8397,7 @@
       "timeSeconds": 1231,
       "attempts": 4259
     },
-    "packs": [
-      "2019 Pack"
-    ]
+    "packs": ["2019 Pack"]
   },
   {
     "rank": 245,
@@ -9021,9 +8476,7 @@
       "timeSeconds": 2476,
       "attempts": 2594
     },
-    "packs": [
-      "XL Pack II"
-    ]
+    "packs": ["XL Pack II"]
   },
   {
     "rank": 248,
@@ -9144,9 +8597,7 @@
     "tagOverrides": {},
     "showcaseVideo": "https://youtu.be/Lvm6b9Q_OBo",
     "image": "",
-    "packs": [
-      "Mirror Portal Pack II"
-    ],
+    "packs": ["Mirror Portal Pack II"],
     "victors": [
       {
         "name": "kyle1saurus",
@@ -9175,9 +8626,7 @@
     "tagOverrides": {},
     "showcaseVideo": "https://youtu.be/a37y9M8rCIU",
     "image": "https://levelthumbs.prevter.me/thumbnail/77233362Redacted Player #4",
-    "packs": [
-      "Group Beats Pack"
-    ],
+    "packs": ["Group Beats Pack"],
     "victors": [
       {
         "name": "RMGD",
@@ -9361,11 +8810,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "C61.8(4) SH14.3(3) W11.5(4) R7(2) U3.5(2) B1.9(2) D17.7(1) S82.3(1) IM0.0(0) NM100.0(0) 0.5X72(4) 1X14.3(2) 3X13.7(2)",
-    "tags": [
-      "2P",
-      "Chokepoints",
-      "Pre-2.1"
-    ],
+    "tags": ["2P", "Chokepoints", "Pre-2.1"],
     "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=oslDIKafxPs",
     "image": "https://levelthumbs.prevter.me/thumbnail/34679276",
@@ -9594,9 +9039,7 @@
       "attempts": 5408
     },
     "packs": [],
-    "tags": [
-      "2P"
-    ]
+    "tags": ["2P"]
   },
   {
     "rank": 264,
@@ -9663,9 +9106,7 @@
       "attempts": 19385
     },
     "packs": [],
-    "tags": [
-      "2P"
-    ]
+    "tags": ["2P"]
   },
   {
     "rank": 266,
@@ -9759,11 +9200,7 @@
     "ratio": "C37.3(28) SH28.2(28) W20.8(19) U6.1(9) B4.6(6) R1.7(4) SP1.4(3) D3.9(3) S96.1(3) IM0.0(0) NM100.0(0) 0.5X100(1)",
     "showcaseVideo": "https://youtu.be/3JdCgAuTuFQ",
     "image": "https://levelthumbs.prevter.me/thumbnail/36869898Redacted Player #4",
-    "packs": [
-      "Exasperation Pack",
-      "XL Pack",
-      "2017 Pack"
-    ],
+    "packs": ["Exasperation Pack", "XL Pack", "2017 Pack"],
     "victors": [
       {
         "name": "Skinniboi3",
@@ -9963,9 +9400,7 @@
     "ratio": "C84.6(9) SH5.4(8) U5.2(10) W4.6(16) B0.2(1) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 0.5X70(3) 4X10.5(2) 1X8.2(4) 3X6.2(2) 2X5.1(3)",
     "showcaseVideo": "https://youtu.be/i_pzdT9SLMI?si=DrkE0rqa1pNp7tg-",
     "image": "",
-    "packs": [
-      "Unnerfed Pack II"
-    ],
+    "packs": ["Unnerfed Pack II"],
     "victors": [
       {
         "name": "kyle1saurus",
@@ -10037,9 +9472,7 @@
       "attempts": 11149
     },
     "packs": [],
-    "tags": [
-      "2P"
-    ]
+    "tags": ["2P"]
   },
   {
     "rank": 278,
@@ -10105,9 +9538,7 @@
     "tagOverrides": {},
     "showcaseVideo": "https://youtu.be/7y_X1YyrJpk",
     "image": "",
-    "packs": [
-      "One Gamemode Pack II"
-    ],
+    "packs": ["One Gamemode Pack II"],
     "victors": [
       {
         "name": "kyle1saurus",
@@ -10183,9 +9614,7 @@
       "attempts": 3177
     },
     "packs": [],
-    "tags": [
-      "2P"
-    ]
+    "tags": ["2P"]
   },
   {
     "rank": 283,
@@ -10217,9 +9646,7 @@
       "timeSeconds": 2673,
       "attempts": 2744
     },
-    "packs": [
-      "XL Pack II"
-    ]
+    "packs": ["XL Pack II"]
   },
   {
     "rank": 284,
@@ -10231,9 +9658,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "SH45.4(13) C24(12) U23.7(6) B7(4) D0.0(0) S100.0(0) IM30.9(30) NM69.1(30) 1X100(1)",
-    "tags": [
-      "Alignments"
-    ],
+    "tags": ["Alignments"],
     "tagOverrides": {},
     "showcaseVideo": "",
     "image": "",
@@ -10384,9 +9809,7 @@
     "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=yDIupIxomII",
     "image": "",
-    "packs": [
-      "One Gamemode Pack"
-    ],
+    "packs": ["One Gamemode Pack"],
     "victors": [
       {
         "name": "RMGD",
@@ -10425,9 +9848,7 @@
     "ratio": "C47.6(10) SH31.1(9) U10.7(1) B10.6(1) D0.0(0) S100.0(0) IM18.9(30) NM81.1(30) 1X100(1)",
     "showcaseVideo": "",
     "image": "",
-    "packs": [
-      "Anceps Pack"
-    ],
+    "packs": ["Anceps Pack"],
     "victors": [
       {
         "name": "Anceps",
@@ -10452,11 +9873,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "C51.6(7) SH40.4(13) W6.1(6) B2(3) D8.1(3) S91.9(3) IM0.2(1) NM99.8(1) 0.5X44(10) 1X43.4(11) 3X5.8(3) 2X5.4(4) 4X1.5(1)",
-    "tags": [
-      "2P",
-      "Timings",
-      "Chokepoints"
-    ],
+    "tags": ["2P", "Timings", "Chokepoints"],
     "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=riXxF7jDFws",
     "image": "",
@@ -10525,9 +9942,7 @@
     "ratio": "W42(6) SH18.9(7) B16.3(3) C16(4) U6.8(4) D27.5(3) S72.5(3) IM0.0(0) NM100.0(0) 0.5X72.5(11) 3X16.6(10) 1X8(1) 2X2.9(2)",
     "showcaseVideo": "https://www.youtube.com/watch?v=YWrDLDPrwEM",
     "image": "",
-    "packs": [
-      "Old Impossible Pack"
-    ],
+    "packs": ["Old Impossible Pack"],
     "victors": [
       {
         "name": "kyle1saurus",
@@ -10569,9 +9984,7 @@
       "timeSeconds": 2195,
       "attempts": 6444
     },
-    "tags": [
-      "2P"
-    ]
+    "tags": ["2P"]
   },
   {
     "rank": 292,
@@ -10600,9 +10013,7 @@
       "timeSeconds": 1102,
       "attempts": 6741
     },
-    "tags": [
-      "2P"
-    ]
+    "tags": ["2P"]
   },
   {
     "rank": 293,
@@ -10627,9 +10038,7 @@
       "attempts": 11837
     },
     "packs": [],
-    "tags": [
-      "2P"
-    ]
+    "tags": ["2P"]
   },
   {
     "rank": 294,
@@ -10641,20 +10050,13 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "W56.6(3) C38.1(2) SH4.7(1) B0.6(1) D3.8(1) S96.2(1) IM52.5(2) NM47.5(1) 0.5X72(7) 3X13.3(6) 2X10.3(4) 1X4.3(1)",
-    "tags": [
-      "Circles",
-      "2P",
-      "Spam",
-      "Pre-2.1"
-    ],
+    "tags": ["Circles", "2P", "Spam", "Pre-2.1"],
     "tagOverrides": {
       "gamemode:cube": false
     },
     "showcaseVideo": "https://www.youtube.com/watch?v=gJlP-V1DCfo",
     "image": "https://levelthumbs.prevter.me/thumbnail/12995050Redacted Player #4",
-    "packs": [
-      "PML Day One Pack"
-    ],
+    "packs": ["PML Day One Pack"],
     "victors": [
       {
         "name": "Skeletonette",
@@ -10763,12 +10165,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "W56.6(3) C38.1(2) SH4.7(1) B0.6(1) D3.8(1) S96.2(1) IM52.5(2) NM47.5(1) 0.5X72(7) 3X13.3(6) 2X10.3(4) 1X4.3(1)",
-    "tags": [
-      "Circles",
-      "2P",
-      "Spam",
-      "Pre-2.1"
-    ],
+    "tags": ["Circles", "2P", "Spam", "Pre-2.1"],
     "tagOverrides": {
       "gamemode:cube": false
     },
@@ -10929,9 +10326,7 @@
     "ratio": "SH37.7(16) W20.9(14) B18.7(8) C15.7(8) U7.1(4) D9.5(5) S90.5(5) IM0.0(0) NM100.0(0) 0.5X60.4(13) 1X22.3(8) 3X11.3(13) 2X5.9(8)",
     "showcaseVideo": "https://www.youtube.com/watch?v=U-tKiF91BeU",
     "image": "",
-    "packs": [
-      "Bloodshadow Pack"
-    ],
+    "packs": ["Bloodshadow Pack"],
     "victors": [
       {
         "name": "Sashozz",
@@ -10970,9 +10365,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "C35.7(4) W32.6(3) SH15(2) B11(2) U5.7(1) D43.3(2) S56.7(2) IM9.8(6) NM90.2(6) 0.5X42.7(9) 1X28.7(9) 3X18.7(12) 2X9.9(9)",
-    "tags": [
-      "2P"
-    ],
+    "tags": ["2P"],
     "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=J-QyW9aNnOs",
     "image": "",
@@ -11079,9 +10472,7 @@
     },
     "packs": [],
     "precision": 483.4,
-    "tags": [
-      "2P"
-    ]
+    "tags": ["2P"]
   },
   {
     "rank": 302,
@@ -11095,10 +10486,7 @@
     "ratio": "SH45.8(9) C33.8(8) W14.1(6) U2.5(2) R2.1(2) SW1.6(1) B0.1(1) D19.6(2) S80.4(2) IM0.0(0) NM100.0(0) 0.5X45.3(8) 4X34(12) 1X11.5(3) 2X4.8(2) 3X4.4(6)",
     "showcaseVideo": "https://youtu.be/jZenQLxVSyU?si=Gpd01Ugr1ODpZPx7",
     "image": "",
-    "packs": [
-      "V2 Pack",
-      "AngelEffect Pack"
-    ],
+    "packs": ["V2 Pack", "AngelEffect Pack"],
     "victors": [
       {
         "name": "kyle1saurus",
@@ -11133,9 +10521,7 @@
       "timeSeconds": 4699,
       "attempts": 10719
     },
-    "tags": [
-      "2P"
-    ]
+    "tags": ["2P"]
   },
   {
     "rank": 303,
@@ -11147,16 +10533,11 @@
     "precision": 413.2,
     "iaPerSecond": "",
     "ratio": "C40.7(22) SH30.3(24) B14.5(14) U11.1(7) W3.5(6) D15.9(2) S84.1(2) IM4.3(8) NM95.7(8) 0.5X54.2(21) 1X22.3(18) 3X14.4(25) 2X9.1(15)",
-    "tags": [
-      "Timings"
-    ],
+    "tags": ["Timings"],
     "tagOverrides": {},
     "showcaseVideo": "https://youtu.be/YFMHeex1Ypw",
     "image": "",
-    "packs": [
-      "Group Beats Pack",
-      "Silent Clubstep Pack"
-    ],
+    "packs": ["Group Beats Pack", "Silent Clubstep Pack"],
     "victors": [
       {
         "name": "RMGD",
@@ -11302,9 +10683,7 @@
     "tagOverrides": {},
     "showcaseVideo": "https://youtu.be/b1O_UqoUt1M?si=amxZmb3qBQfX_NO1",
     "image": "",
-    "packs": [
-      "Memory Pack"
-    ],
+    "packs": ["Memory Pack"],
     "victors": [
       {
         "name": "arBug",
@@ -11481,9 +10860,7 @@
       "timeSeconds": 2345,
       "attempts": 4486
     },
-    "packs": [
-      "2019 Pack"
-    ]
+    "packs": ["2019 Pack"]
   },
   {
     "rank": 313,
@@ -11587,10 +10964,7 @@
       "timeSeconds": 3077,
       "attempts": 2813
     },
-    "packs": [
-      "Polis Pack",
-      "1Cicl3 Pack"
-    ]
+    "packs": ["Polis Pack", "1Cicl3 Pack"]
   },
   {
     "rank": 317,
@@ -11789,9 +11163,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "C62.6(26) SH25.2(10) R6.1(3) U2.7(9) SP1.3(6) W1.1(7) B0.8(4) SW0.2(2) D8.3(2) S91.7(2) IM0.0(0) NM100.0(0) 1X54(2) 4X14.8(3) 2X13.4(3) 3X10.1(3) 0.5X7.7(1)",
-    "tags": [
-      "Tentative"
-    ],
+    "tags": ["Tentative"],
     "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=Ha5dIdk13f8",
     "image": "",
@@ -11846,9 +11218,7 @@
     "precision": 363.49,
     "iaPerSecond": "",
     "ratio": "",
-    "tags": [
-      "Swifts"
-    ],
+    "tags": ["Swifts"],
     "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=hqB5-7rncdI",
     "image": "",
@@ -11959,9 +11329,7 @@
     "ratio": "R100(0) D4.2(2) S95.8(2) IM0.0(0) NM100.0(0) 1X61.7(21) 0.5X32.9(13) 2X4(8) 3X1.4(4)",
     "showcaseVideo": "https://www.youtube.com/watch?v=mj1RAVc9QL4",
     "image": "",
-    "packs": [
-      "One Gamemode Pack"
-    ],
+    "packs": ["One Gamemode Pack"],
     "victors": [
       {
         "name": "kyle1saurus",
@@ -11994,19 +11362,13 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "W52.2(3) B19(1) SH14.4(2) R13.9(1) C0.5(0) D7.0(2) S93.0(2) IM2.8(1) NM97.2(1) 0.5X76.2(5) 3X19.8(4) 2X2.3(3) 1X1.7(2)",
-    "tags": [
-      "Circles",
-      "Spam",
-      "Pre-2.1"
-    ],
+    "tags": ["Circles", "Spam", "Pre-2.1"],
     "tagOverrides": {
       "gamemode:ball": false
     },
     "showcaseVideo": "https://www.youtube.com/watch?v=2tiI4851XNo",
     "image": "",
-    "packs": [
-      "Old Impossible Nine Circles Pack"
-    ],
+    "packs": ["Old Impossible Nine Circles Pack"],
     "victors": [
       {
         "name": "RMGD",
@@ -12116,10 +11478,7 @@
     "tagOverrides": {},
     "showcaseVideo": "https://youtu.be/xJMDlzGyb6c",
     "image": "",
-    "packs": [
-      "XL Pack",
-      "Sakupen Pack"
-    ],
+    "packs": ["XL Pack", "Sakupen Pack"],
     "victors": [
       {
         "name": "Skeletonette",
@@ -12352,9 +11711,7 @@
     "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=bRrP_QsHuws",
     "image": "",
-    "packs": [
-      "One Gamemode Pack"
-    ],
+    "packs": ["One Gamemode Pack"],
     "victors": [
       {
         "name": "kyle1saurus",
@@ -12379,9 +11736,7 @@
     "precision": 299.3,
     "iaPerSecond": "",
     "ratio": "C49.1(61) SH27.2(31) W10.4(24) B5(11) U3.9(9) SP2.2(7) R2(6) D10.1(8) S89.9(8) IM0.0(0) NM100.0(0) 0.5X55.6(12) 4X21.2(18) 2X12.5(22) 3X6.4(20) 1X4.4(5)",
-    "tags": [
-      "Flow"
-    ],
+    "tags": ["Flow"],
     "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=5AmD0h3g--w",
     "image": "",
@@ -12704,9 +12059,7 @@
       "attempts": 5799
     },
     "packs": [],
-    "tags": [
-      "2P"
-    ]
+    "tags": ["2P"]
   },
   {
     "rank": 343,
@@ -12722,10 +12075,7 @@
     "tagOverrides": {},
     "showcaseVideo": "https://youtu.be/rQJ5ZUFHYGI?si=qRmgUFwxf5CNdc5S",
     "image": "",
-    "packs": [
-      "greafer Pack",
-      "One Player Dual Pack"
-    ],
+    "packs": ["greafer Pack", "One Player Dual Pack"],
     "victors": [
       {
         "name": "kyle1saurus",
@@ -12754,9 +12104,7 @@
     "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=4b4Gi0av1tA",
     "image": "",
-    "packs": [
-      "Fanmade Exasperation Pack"
-    ],
+    "packs": ["Fanmade Exasperation Pack"],
     "victors": [
       {
         "name": "kyle1saurus",
@@ -12813,10 +12161,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "B25(3) W20.4(3) C20(2) SH19.8(2) R10.9(1) SW3.3(1) U0.6(1) D8.0(1) S92.0(1) IM0.0(0) NM100.0(0) 1X79.6(3) 2X16(2) 0.5X4.4(1)",
-    "tags": [
-      "Timings",
-      "Spam"
-    ],
+    "tags": ["Timings", "Spam"],
     "tagOverrides": {
       "gamemode:ball": false
     },
@@ -12890,9 +12235,7 @@
     "tagOverrides": {},
     "showcaseVideo": "https://youtu.be/MsMnDCo_irk",
     "image": "",
-    "packs": [
-      "Memory Pack"
-    ],
+    "packs": ["Memory Pack"],
     "victors": [
       {
         "name": "Sashozz",
@@ -12928,9 +12271,7 @@
     "tagOverrides": {},
     "showcaseVideo": "https://youtu.be/dwtScYqh3gw?si=oqK2o6uoij1ej7V8",
     "image": "",
-    "packs": [
-      "Polis Pack"
-    ],
+    "packs": ["Polis Pack"],
     "victors": [
       {
         "name": "Name",
@@ -12993,10 +12334,7 @@
     "ratio": "C84.5(9) SH5.4(8) U5.2(10) W4.6(16) B0.2(1) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 0.5X70(3) 4X10.4(2) 1X8.2(4) 3X6.1(2) 2X5.2(3)",
     "showcaseVideo": "https://youtu.be/6s-NBTRzspE",
     "image": "",
-    "packs": [
-      "Group Beats Pack",
-      "Unnerfed Pack"
-    ],
+    "packs": ["Group Beats Pack", "Unnerfed Pack"],
     "victors": [
       {
         "name": "RMGD",
@@ -13081,17 +12419,13 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "C50.7(64) W49.3(64) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 0.5X50.7(65) 3X49.3(64)",
-    "tags": [
-      "Circles"
-    ],
+    "tags": ["Circles"],
     "tagOverrides": {
       "gamemode:cube": false
     },
     "showcaseVideo": "",
     "image": "",
-    "packs": [
-      "Sakupen Pack"
-    ],
+    "packs": ["Sakupen Pack"],
     "victors": [
       {
         "name": "RMGD",
@@ -13169,9 +12503,7 @@
     "precision": 413.2,
     "iaPerSecond": "",
     "ratio": "C40.8(22) SH30.1(24) B14.4(13) U11.2(7) W3.5(6) D15.9(2) S84.1(2) IM4.3(8) NM95.7(8) 0.5X54.1(21) 1X22.4(18) 3X14.4(25) 2X9.1(15)",
-    "tags": [
-      "Timings"
-    ],
+    "tags": ["Timings"],
     "tagOverrides": {},
     "showcaseVideo": "https://youtu.be/ByHrcniGsGM",
     "image": "https://levelthumbs.prevter.me/thumbnail/75284290Redacted Player #4",
@@ -13227,9 +12559,7 @@
       "timeSeconds": 1705,
       "attempts": 1477
     },
-    "packs": [
-      "Memory Pack"
-    ]
+    "packs": ["Memory Pack"]
   },
   {
     "rank": 357,
@@ -13559,9 +12889,7 @@
     "tagOverrides": {},
     "showcaseVideo": "",
     "image": "https://levelthumbs.prevter.me/thumbnail/119594032Redacted Player #4",
-    "packs": [
-      "SupremeSDB's Favorite Pack"
-    ],
+    "packs": ["SupremeSDB's Favorite Pack"],
     "victors": [
       {
         "name": "Anceps",
@@ -13670,9 +12998,7 @@
       "timeSeconds": 1625,
       "attempts": 3575
     },
-    "packs": [
-      "ILL Top 1 Pack"
-    ]
+    "packs": ["ILL Top 1 Pack"]
   },
   {
     "rank": 369,
@@ -13818,9 +13144,7 @@
     "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=UzDTGSnQ8tY",
     "image": "",
-    "packs": [
-      "2018 Pack"
-    ],
+    "packs": ["2018 Pack"],
     "victors": [
       {
         "name": "kyle1saurus",
@@ -13970,9 +13294,7 @@
     "ratio": "C63.8(9) SH18.8(6) U15.1(6) B2.3(1) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 1X100(1)",
     "showcaseVideo": "https://youtu.be/7RpCu-lTIFs",
     "image": "https://levelthumbs.prevter.me/thumbnail/114130329Redacted Player #4",
-    "packs": [
-      "Anceps Pack"
-    ],
+    "packs": ["Anceps Pack"],
     "victors": [
       {
         "name": "RMGD",
@@ -14124,9 +13446,7 @@
       "timeSeconds": 419,
       "attempts": 1477
     },
-    "packs": [
-      "Satanic Pack"
-    ]
+    "packs": ["Satanic Pack"]
   },
   {
     "rank": 382,
@@ -14226,9 +13546,7 @@
     "tagOverrides": {},
     "showcaseVideo": "https://youtu.be/jjyrABJpvRM",
     "image": "",
-    "packs": [
-      "AngelEffect Pack"
-    ],
+    "packs": ["AngelEffect Pack"],
     "victors": [
       {
         "name": "Name",
@@ -14286,9 +13604,7 @@
     "ratio": "C51.6(11) SH29.1(8) B11.4(5) U7.9(2) D0.0(0) S100.0(0) IM44.4(23) NM55.6(23) 0.5X56.9(16) 1X39.2(13) 3X3.4(4) 2X0.4(2)",
     "showcaseVideo": "https://youtu.be/aerCn8otINM",
     "image": "",
-    "packs": [
-      "Silent Clubstep Pack II"
-    ],
+    "packs": ["Silent Clubstep Pack II"],
     "victors": [
       {
         "name": "Duelo Maestro Guy",
@@ -14403,9 +13719,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "C55(18) U10.2(15) SP9(5) W8.8(6) SH7(8) B6.3(7) SW3.3(2) R0.4(1) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 1X38.2(10) 4X21.1(2) 0.5X20.6(7) 2X14.5(10) 3X5.6(7)",
-    "tags": [
-      "Timings"
-    ],
+    "tags": ["Timings"],
     "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=N12U_T50XWQ",
     "image": "",
@@ -14434,9 +13748,7 @@
     "precision": 649.5,
     "iaPerSecond": "",
     "ratio": "C55(18) U10.2(15) SP9(5) W8.8(6) SH7(8) B6.3(7) SW3.3(2) R0.4(1) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 1X38.2(10) 4X21.1(2) 0.5X20.6(7) 2X14.5(10) 3X5.6(7)",
-    "tags": [
-      "Timings"
-    ],
+    "tags": ["Timings"],
     "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=h89IX4vjFE4",
     "image": "",
@@ -14556,11 +13868,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "W58.1(1) C31.4(1) SH10.5(2) D3.7(1) S96.3(0) IM0.0(0) NM100.0(0) 0.5X62.3(9) 1X19.8(7) 3X14.2(6) 2X3.7(3)",
-    "tags": [
-      "Circles",
-      "2P",
-      "Spam"
-    ],
+    "tags": ["Circles", "2P", "Spam"],
     "tagOverrides": {
       "gamemode:cube": false
     },
@@ -14653,9 +13961,7 @@
       "timeSeconds": 3212,
       "attempts": 17229
     },
-    "tags": [
-      "2P"
-    ]
+    "tags": ["2P"]
   },
   {
     "rank": 398,
@@ -14667,9 +13973,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "SH58.8(3) W36.8(3) U4.4(1) D22.6(1) S77.4(1) IM0.0(0) NM100.0(0) 0.5X100(1)",
-    "tags": [
-      "2P"
-    ],
+    "tags": ["2P"],
     "tagOverrides": {},
     "showcaseVideo": "https://youtu.be/udFXpjYriEY",
     "image": "",
@@ -14700,10 +14004,7 @@
     "ratio": "W47.2(7) SH28.7(9) C23.2(3) U0.9(1) D13.4(6) S86.6(6) IM6.9(1) NM93.1(1) 0.5X57.4(4) 3X26(4) 1X14.8(2) 4X1.7(2)",
     "showcaseVideo": "https://www.youtube.com/watch?v=UMWym61LxwA",
     "image": "",
-    "packs": [
-      "ILL Top 1 Pack",
-      "2019 Pack"
-    ],
+    "packs": ["ILL Top 1 Pack", "2019 Pack"],
     "victors": [
       {
         "name": "Sashozz",
@@ -14743,10 +14044,7 @@
     "ratio": "W52.1(4) B22.9(1) C21.1(1) SH2.7(2) U1.2(1) D42.8(2) S57.2(1) IM0.0(0) NM100.0(0) 0.5X69.3(8) 3X14.6(3) 2X8.4(2) 1X7.7(3)",
     "showcaseVideo": "https://www.youtube.com/watch?v=i1VdUCxNOTk",
     "image": "",
-    "packs": [
-      "Old Impossible Nine Circles Pack",
-      "Old Impossible Pack III"
-    ],
+    "packs": ["Old Impossible Nine Circles Pack", "Old Impossible Pack III"],
     "victors": [
       {
         "name": "EmpanadR",
@@ -14781,9 +14079,7 @@
       "timeSeconds": 917,
       "attempts": 4165
     },
-    "tags": [
-      "2P"
-    ]
+    "tags": ["2P"]
   },
   {
     "rank": 401,
@@ -14795,17 +14091,13 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "W42.1(3) C38.3(4) B11.6(1) SH8(1) D8.4(3) S91.6(3) IM2.3(9) NM97.7(9) 0.5X34.5(11) 3X28.7(7) 1X24.8(5) 2X12(6)",
-    "tags": [
-      "Circles"
-    ],
+    "tags": ["Circles"],
     "tagOverrides": {
       "gamemode:cube": false
     },
     "showcaseVideo": "https://www.youtube.com/watch?v=JkRR-v2UrqU",
     "image": "",
-    "packs": [
-      "Sonic Wave Pack"
-    ],
+    "packs": ["Sonic Wave Pack"],
     "victors": [
       {
         "name": "RMGD",
@@ -14858,17 +14150,13 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "W42.1(3) C38.3(4) B11.6(1) SH8(1) D8.4(3) S91.6(3) IM2.3(9) NM97.7(9) 0.5X34.5(11) 3X28.7(7) 1X24.8(5) 2X12(6)",
-    "tags": [
-      "Circles"
-    ],
+    "tags": ["Circles"],
     "tagOverrides": {
       "gamemode:cube": false
     },
     "showcaseVideo": "https://youtu.be/fJIYn3Ph_YQ",
     "image": "",
-    "packs": [
-      "Sonic Wave Pack"
-    ],
+    "packs": ["Sonic Wave Pack"],
     "victors": [
       {
         "name": "RMGD",
@@ -14933,9 +14221,7 @@
     "tagOverrides": {},
     "showcaseVideo": "https://youtu.be/w75sKDV2Wcc",
     "image": "",
-    "packs": [
-      "Sonic Wave Pack"
-    ],
+    "packs": ["Sonic Wave Pack"],
     "victors": [
       {
         "name": "RMGD",
@@ -14990,11 +14276,7 @@
     "ratio": "C34.6(33) W27.7(33) SH12.4(10) U9.5(21) B9.4(23) R3.8(5) SP2.6(8) D21.2(38) S78.8(37) IM0.0(0) NM100.0(0) 4X43.6(17) 3X29.8(17) 0.5X18.1(4) 2X5.8(5) 1X2.7(3)",
     "showcaseVideo": "https://youtu.be/RYilXu3xBag",
     "image": "",
-    "packs": [
-      "Possible Pack",
-      "Unnerfed Pack II",
-      "Fast Pack"
-    ],
+    "packs": ["Possible Pack", "Unnerfed Pack II", "Fast Pack"],
     "victors": [
       {
         "name": "RMGD",
@@ -15054,9 +14336,7 @@
       "attempts": 4376
     },
     "packs": [],
-    "tags": [
-      "2P"
-    ]
+    "tags": ["2P"]
   },
   {
     "rank": 406,
@@ -15235,10 +14515,7 @@
     "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=WB40Yh-IABU",
     "image": "https://levelthumbs.prevter.me/thumbnail/80307362Redacted Player #4",
-    "packs": [
-      "icedcave Pack",
-      "Old Impossible Pack"
-    ],
+    "packs": ["icedcave Pack", "Old Impossible Pack"],
     "victors": [
       {
         "name": "RMGD",
@@ -15354,9 +14631,7 @@
       "timeSeconds": 1067,
       "attempts": 1129
     },
-    "packs": [
-      "Polis Pack"
-    ],
+    "packs": ["Polis Pack"],
     "precision": 365.1
   },
   {
@@ -15389,9 +14664,7 @@
       "timeSeconds": 1205,
       "attempts": 1538
     },
-    "packs": [
-      "SupremeSDB's Favorite Pack"
-    ]
+    "packs": ["SupremeSDB's Favorite Pack"]
   },
   {
     "rank": 415,
@@ -15437,9 +14710,7 @@
       "timeSeconds": 982,
       "attempts": 1254
     },
-    "packs": [
-      "Supreme Pack"
-    ]
+    "packs": ["Supreme Pack"]
   },
   {
     "rank": 416,
@@ -15607,9 +14878,7 @@
     "ratio": "SH33.1(4) W27.7(5) C26(5) B8.1(3) U5.1(3) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 3X75.8(1) 0.5X24.2(1)",
     "showcaseVideo": "https://www.youtube.com/watch?v=JclRSW-NchA",
     "image": "",
-    "packs": [
-      "Christmas Pack"
-    ],
+    "packs": ["Christmas Pack"],
     "victors": [
       {
         "name": "kyle1saurus",
@@ -15648,9 +14917,7 @@
       "timeSeconds": 1588,
       "attempts": 6101
     },
-    "tags": [
-      "2P"
-    ]
+    "tags": ["2P"]
   },
   {
     "rank": 422,
@@ -15740,9 +15007,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "SH97.4(5) C2.6(5) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 1X100(1)",
-    "tags": [
-      "Timings"
-    ],
+    "tags": ["Timings"],
     "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=ACDY6x4kFGI",
     "image": "",
@@ -15771,9 +15036,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "C39.5(10) SH35.6(8) B24.9(7) D0.0(0) S100.0(0) IM2.0(3) NM98.0(3) 1X100(1)",
-    "tags": [
-      "Timings"
-    ],
+    "tags": ["Timings"],
     "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=JGl7R9yqPrw",
     "image": "",
@@ -15857,10 +15120,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "C37.5(5) W35(3) SH19.7(3) B7.8(1) D5.4(3) S94.6(3) IM0.0(0) NM100.0(0) 0.5X41.8(4) 1X28.1(3) 3X13.9(8) 2X8.1(6) 4X8(9)",
-    "tags": [
-      "Circles",
-      "Chokepoints"
-    ],
+    "tags": ["Circles", "Chokepoints"],
     "tagOverrides": {
       "gamemode:cube": false
     },
@@ -15945,9 +15205,7 @@
       "attempts": 19323
     },
     "packs": [],
-    "tags": [
-      "2P"
-    ]
+    "tags": ["2P"]
   },
   {
     "rank": 432,
@@ -15959,9 +15217,7 @@
     "ratio": "W42.8(4) C34.6(2) SH12.1(4) B7.8(1) U2.7(2) D25.3(5) S74.7(5) IM0.0(0) NM100.0(0) 3X48.2(3) 0.5X28.7(2) 1X23.1(2)",
     "showcaseVideo": "https://www.youtube.com/watch?v=BsYfjC9Dv_E",
     "image": "",
-    "packs": [
-      "1Cicl3 Pack"
-    ],
+    "packs": ["1Cicl3 Pack"],
     "victors": [
       {
         "name": "Stereogamer992",
@@ -15982,9 +15238,7 @@
       "timeSeconds": 1800,
       "attempts": 22603
     },
-    "tags": [
-      "2P"
-    ]
+    "tags": ["2P"]
   },
   {
     "rank": 433,
@@ -16105,9 +15359,7 @@
     "ratio": "C33(2) W32.7(3) SH14.4(3) B10.9(2) U8.9(2) D4.1(1) S95.9(1) IM2.6(13) NM97.4(13) 1X100(1)",
     "showcaseVideo": "https://youtu.be/sNXYeJYZfP0",
     "image": "",
-    "packs": [
-      "Blast Processing Pack"
-    ],
+    "packs": ["Blast Processing Pack"],
     "victors": [
       {
         "name": "RMGD",
@@ -16146,9 +15398,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "W50.3(3) C17.7(3) SH17.3(3) B10(1) U4.7(1) D11.3(3) S88.7(3) IM4.3(6) NM95.7(6) 1X41.7(1) 3X34.9(2) 0.5X23.4(2)",
-    "tags": [
-      "Circles"
-    ],
+    "tags": ["Circles"],
     "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=3PWl_M8JG0g",
     "image": "",
@@ -16227,9 +15477,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "W52.3(2) SH22.1(2) C13(0) U12.6(1) D30.5(2) S69.5(1) IM0.0(0) NM100.0(0) 0.5X76.2(2) 1X23.8(1)",
-    "tags": [
-      "2P"
-    ],
+    "tags": ["2P"],
     "tagOverrides": {},
     "showcaseVideo": "https://youtu.be/L2_FQ2xltco",
     "image": "",
@@ -16380,10 +15628,7 @@
     "ratio": "SH100(0) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 0.5X31.8(7) 1X25.9(2) 2X23(12) 3X19.3(12)",
     "showcaseVideo": "",
     "image": "",
-    "packs": [
-      "One Gamemode Pack",
-      "Ship Carried Pack"
-    ],
+    "packs": ["One Gamemode Pack", "Ship Carried Pack"],
     "victors": [
       {
         "name": "kyle1saurus",
@@ -16751,9 +15996,7 @@
       "timeSeconds": 1439,
       "attempts": 1802
     },
-    "packs": [
-      "Never Clear Pack"
-    ],
+    "packs": ["Never Clear Pack"],
     "precision": 307.7
   },
   {
@@ -16797,9 +16040,7 @@
     },
     "showcaseVideo": "https://youtu.be/qVAyeDvb0HA",
     "image": "",
-    "packs": [
-      "Group Beats Pack"
-    ],
+    "packs": ["Group Beats Pack"],
     "victors": [
       {
         "name": "Sashozz",
@@ -16849,9 +16090,7 @@
     "tagOverrides": {},
     "showcaseVideo": "",
     "image": "",
-    "packs": [
-      "Repetitive Pack"
-    ],
+    "packs": ["Repetitive Pack"],
     "victors": [
       {
         "name": "kyle1saurus",
@@ -16883,9 +16122,7 @@
     "ratio": "C39.3(9) SH23.5(4) R17.3(2) U8.7(4) W7.6(3) B3.7(1) D6.5(2) S93.5(2) IM4.0(3) NM96.0(3) 3X44.5(9) 1X32.3(10) 0.5X21.5(7) 2X1.7(4)",
     "showcaseVideo": "https://youtu.be/FbDedfazZNw",
     "image": "",
-    "packs": [
-      "Anceps Pack"
-    ],
+    "packs": ["Anceps Pack"],
     "victors": [
       {
         "name": "RMGD",
@@ -16935,10 +16172,7 @@
     "tagOverrides": {},
     "showcaseVideo": "https://youtu.be/mX39H70IiU0",
     "image": "",
-    "packs": [
-      "Never Clear Pack",
-      "Unnerfed Pack"
-    ],
+    "packs": ["Never Clear Pack", "Unnerfed Pack"],
     "victors": [
       {
         "name": "mewj13",
@@ -17021,10 +16255,7 @@
     "ratio": "C36(9) SH20(4) W17.3(9) B15.6(6) SP4.7(2) U4(2) R2.4(1) D2.5(4) S97.5(4) IM0.0(0) NM100.0(0) 4X80.3(1) 0.5X14.1(2) 1X2.3(2) 3X1.7(2) 2X1.5(2)",
     "showcaseVideo": "https://youtu.be/8HQtxMf1bnA?si=z4aR1C-G_NlW4QB6",
     "image": "",
-    "packs": [
-      "Exasperation Pack",
-      "Fast Pack"
-    ],
+    "packs": ["Exasperation Pack", "Fast Pack"],
     "victors": [
       {
         "name": "kyle1saurus",
@@ -17077,20 +16308,13 @@
     "precision": 597.1,
     "iaPerSecond": "",
     "ratio": "SH39.4(8) C32.5(5) W13.9(3) B10.4(4) U3.8(1) D3.2(1) S96.8(1) IM1.9(7) NM98.1(7) 0.5X83.5(2) 3X16.5(1)",
-    "tags": [
-      "Circles",
-      "Spam",
-      "Pre-2.1"
-    ],
+    "tags": ["Circles", "Spam", "Pre-2.1"],
     "tagOverrides": {
       "gamemode:wave": true
     },
     "showcaseVideo": "https://youtu.be/mtVuY_23aA0",
     "image": "",
-    "packs": [
-      "V2 Pack",
-      "Sakupen Pack"
-    ],
+    "packs": ["V2 Pack", "Sakupen Pack"],
     "victors": [
       {
         "name": "TheRealConvi",
@@ -17171,9 +16395,7 @@
     "ratio": "C40.5(3) SH31.9(8) W17.9(4) B6.3(1) R2(1) U1.5(1) D11.8(2) S88.2(2) IM0.0(0) NM100.0(0) 0.5X52.4(4) 3X26.1(5) 1X15.2(4) 2X6.3(3)",
     "showcaseVideo": "https://youtu.be/I0ZZk2_MqNI",
     "image": "",
-    "packs": [
-      "Satanic Pack"
-    ],
+    "packs": ["Satanic Pack"],
     "victors": [
       {
         "name": "RMGD",
@@ -17207,9 +16429,7 @@
     "ratio": "SH44.1(5) C39.8(3) B6.8(1) W6.4(1) U2.9(1) D16.6(2) S83.4(2) IM23.1(6) NM76.9(6) 1X56.4(3) 0.5X43.6(4)",
     "showcaseVideo": "https://youtu.be/ZUGC6Mn_Jz8",
     "image": "https://levelthumbs.prevter.me/thumbnail/14943357Redacted Player #4",
-    "packs": [
-      "Main Level Pack"
-    ],
+    "packs": ["Main Level Pack"],
     "victors": [
       {
         "name": "Sashozz",
@@ -17244,9 +16464,7 @@
       "timeSeconds": 730,
       "attempts": 840
     },
-    "tags": [
-      "2P"
-    ]
+    "tags": ["2P"]
   },
   {
     "rank": 469,
@@ -17287,9 +16505,7 @@
     "tagOverrides": {},
     "showcaseVideo": "",
     "image": "",
-    "packs": [
-      "Repetitive Pack"
-    ],
+    "packs": ["Repetitive Pack"],
     "victors": [
       {
         "name": "RMGD",
@@ -17353,16 +16569,11 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "C45.5(6) SH21.9(4) B17.1(3) W8(1) U7.6(1) D7.4(2) S92.6(2) IM41.0(65) NM59.0(65) 0.5X44.1(5) 1X42.8(5) 4X8(1) 3X5.2(5)",
-    "tags": [
-      "2P"
-    ],
+    "tags": ["2P"],
     "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=XwPiLaejI9o",
     "image": "",
-    "packs": [
-      "Silent Clubstep Pack II",
-      "Mirror Portal Pack II"
-    ],
+    "packs": ["Silent Clubstep Pack II", "Mirror Portal Pack II"],
     "victors": [
       {
         "name": "kyle1saurus",
@@ -17449,15 +16660,11 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "C27.5(6) R21.1(4) B14.7(2) SH13.4(7) W11.2(4) U5.2(2) SP4.3(1) SW2.5(2) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 1X56.2(1) 2X34.8(2) 0.5X7(1) 4X1.4(1) 3X0.6(1)",
-    "tags": [
-      "Timings"
-    ],
+    "tags": ["Timings"],
     "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=RL0xaMgaxTI",
     "image": "",
-    "packs": [
-      "Unnerfed Pack II"
-    ],
+    "packs": ["Unnerfed Pack II"],
     "victors": [
       {
         "name": "Anceps",
@@ -17521,17 +16728,11 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "SH41.6(6) C29.6(6) U11.9(4) W9.5(3) B7.4(2) D12.4(3) S87.6(2) IM12.6(5) NM87.4(5) 0.5X65(8) 1X22.9(10) 2X6.2(6) 3X5.9(5)",
-    "tags": [
-      "Timings",
-      "TPS Switches",
-      "Chokepoints"
-    ],
+    "tags": ["Timings", "TPS Switches", "Chokepoints"],
     "tagOverrides": {},
     "showcaseVideo": "",
     "image": "",
-    "packs": [
-      "Silent Clubstep Pack II"
-    ],
+    "packs": ["Silent Clubstep Pack II"],
     "victors": [
       {
         "name": "Duelo Maestro Guy",
@@ -17564,19 +16765,13 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "W48(5) U25.7(4) C15.6(3) SH4.8(2) B4.4(1) R1.5(1) D8.1(3) S91.9(3) IM83.8(2287) NM16.2(2286) 1X55.3(7) 0.5X32.2(3) 3X11.8(3) 2X0.8(1)",
-    "tags": [
-      "2P",
-      "Spam",
-      "Pre-2.1"
-    ],
+    "tags": ["2P", "Spam", "Pre-2.1"],
     "tagOverrides": {
       "gamemode:cube": false
     },
     "showcaseVideo": "https://www.youtube.com/watch?v=GINui7vCfFk",
     "image": "",
-    "packs": [
-      "Mirror Portal Pack II"
-    ],
+    "packs": ["Mirror Portal Pack II"],
     "victors": [
       {
         "name": "Anceps",
@@ -17628,20 +16823,13 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "C56.9(4) W24(3) SH19.1(2) D7.1(1) S92.9(1) IM0.0(0) NM100.0(0) 0.5X44.6(9) 1X34.4(11) 2X17.7(7) 3X3.2(3)",
-    "tags": [
-      "2P",
-      "Spam",
-      "Pre-2.1"
-    ],
+    "tags": ["2P", "Spam", "Pre-2.1"],
     "tagOverrides": {
       "gamemode:ship": false
     },
     "showcaseVideo": "https://www.youtube.com/watch?v=dsSYviZfV5g",
     "image": "",
-    "packs": [
-      "IiIOpTiCaLIiI Pack",
-      "Satanic Pack"
-    ],
+    "packs": ["IiIOpTiCaLIiI Pack", "Satanic Pack"],
     "victors": [
       {
         "name": "Anceps",
@@ -17851,9 +17039,7 @@
       "timeSeconds": 1046,
       "attempts": 1298
     },
-    "packs": [
-      "Anceps Pack"
-    ]
+    "packs": ["Anceps Pack"]
   },
   {
     "rank": 486,
@@ -17949,11 +17135,7 @@
       "timeSeconds": 886,
       "attempts": 916
     },
-    "packs": [
-      "Possible Pack",
-      "Unnerfed Pack",
-      "One Player Dual Pack"
-    ],
+    "packs": ["Possible Pack", "Unnerfed Pack", "One Player Dual Pack"],
     "precision": 207.1
   },
   {
@@ -17970,9 +17152,7 @@
     "tagOverrides": {},
     "showcaseVideo": "https://youtu.be/vmS8y6f4iN8?si=zT9qTb_TnknVBjKE",
     "image": "",
-    "packs": [
-      "Possible Pack"
-    ],
+    "packs": ["Possible Pack"],
     "victors": [
       {
         "name": "RMGD",
@@ -18018,9 +17198,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "U28.3(5) C28(6) W24.7(5) SH12.4(4) R3.4(1) B3.1(1) D3.6(2) S96.4(2) IM5.1(3) NM94.9(3) 0.5X75.1(12) 3X13(7) 2X8.2(6) 1X3.6(2)",
-    "tags": [
-      "2P"
-    ],
+    "tags": ["2P"],
     "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=ckegGM7RTsQ",
     "image": "",
@@ -18112,9 +17290,7 @@
     "precision": "",
     "iaPerSecond": 10.3,
     "ratio": "W84.3(1) C15.7(1) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 0.5X34.8(4) 3X31.5(3) 4X24.2(5) 2X6(3) 1X3.4(2)",
-    "tags": [
-      "Alignments"
-    ],
+    "tags": ["Alignments"],
     "tagOverrides": {
       "gamemode:cube": false
     },
@@ -18166,9 +17342,7 @@
     "ratio": "C34.1(8) SH30.5(4) W18.2(4) B12.1(3) R5.2(1) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 1X68.1(10) 0.5X26.3(3) 2X4.1(7) 3X1.4(6)",
     "showcaseVideo": "https://youtu.be/_4hG6g37okI",
     "image": "",
-    "packs": [
-      "Full Runs by 1 Player Pack"
-    ],
+    "packs": ["Full Runs by 1 Player Pack"],
     "victors": [
       {
         "name": "OtherChris",
@@ -18319,16 +17493,11 @@
     "precision": 337.2,
     "iaPerSecond": "",
     "ratio": "C60.5(6) SH17.8(5) B11.9(4) U9.1(1) W0.7(1) D6.9(2) S93.1(2) IM44.2(37) NM55.8(36) 0.5X55.9(9) 1X38.4(6) 3X4.6(4) 2X1.1(2)",
-    "tags": [
-      "Timings"
-    ],
+    "tags": ["Timings"],
     "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=_280fmazStc",
     "image": "",
-    "packs": [
-      "Silent Clubstep Pack",
-      "Mirror Portal Pack"
-    ],
+    "packs": ["Silent Clubstep Pack", "Mirror Portal Pack"],
     "victors": [
       {
         "name": "kyle1saurus",
@@ -18455,18 +17624,14 @@
     "precision": 528.1,
     "iaPerSecond": "",
     "ratio": "C37.5(5) W35(3) SH19.7(3) B7.8(1) D5.4(3) S94.6(3) IM0.0(0) NM100.0(0) 0.5X41.8(4) 1X28.1(3) 3X13.9(8) 2X8.1(6) 4X8(9)",
-    "tags": [
-      "Circles"
-    ],
+    "tags": ["Circles"],
     "tagOverrides": {
       "gamemode:cube": false,
       "gamemode:ship": false
     },
     "showcaseVideo": "https://youtu.be/mAJG_i9Vziw",
     "image": "https://levelthumbs.prevter.me/thumbnail/126344104",
-    "packs": [
-      "Group Beats Pack"
-    ],
+    "packs": ["Group Beats Pack"],
     "victors": [
       {
         "name": "Exiled_Shade",
@@ -18605,10 +17770,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "W65.8(1) C18.7(1) B8.7(1) SH6.8(1) D82.1(1) S17.9(0) IM0.0(0) NM100.0(0) 0.5X54.8(4) 3X27.6(3) 1X17.6(2)",
-    "tags": [
-      "Circles",
-      "2P"
-    ],
+    "tags": ["Circles", "2P"],
     "tagOverrides": {
       "gamemode:cube": false
     },
@@ -18674,10 +17836,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "C41(3) W34.8(4) SH14.5(3) B6.6(1) U3.1(3) D6.7(3) S93.3(3) IM0.0(0) NM100.0(0) 3X47.8(2) 0.5X31.1(2) 1X16.4(3) 2X4.6(1)",
-    "tags": [
-      "Circles",
-      "Spam"
-    ],
+    "tags": ["Circles", "Spam"],
     "tagOverrides": {},
     "showcaseVideo": "https://youtu.be/4AJGABF_YwA",
     "image": "https://levelthumbs.prevter.me/thumbnail/78868667Redacted Player #4",
@@ -18773,16 +17932,11 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "C40.8(3) W35(4) SH14.5(3) B6.6(1) U3.1(3) D6.7(3) S93.3(3) IM0.0(0) NM100.0(0) 3X48(2) 0.5X31(2) 1X16.3(3) 2X4.6(1)",
-    "tags": [
-      "Circles",
-      "Spam"
-    ],
+    "tags": ["Circles", "Spam"],
     "tagOverrides": {},
     "showcaseVideo": "",
     "image": "",
-    "packs": [
-      "Christmas Pack"
-    ],
+    "packs": ["Christmas Pack"],
     "victors": [
       {
         "name": "RMGD",
@@ -18808,10 +17962,7 @@
     "ratio": "C52.1(7) SH26.9(6) B11.7(3) U8.8(1) W0.4(1) D12.7(3) S87.3(3) IM46.2(41) NM53.8(40) 0.5X62.2(7) 1X31.4(6) 3X3.8(4) 2X2.6(2)",
     "showcaseVideo": "https://youtu.be/uJaI89P-80I",
     "image": "",
-    "packs": [
-      "Old Impossible Pack II",
-      "Silent Clubstep Pack"
-    ],
+    "packs": ["Old Impossible Pack II", "Silent Clubstep Pack"],
     "victors": [
       {
         "name": "Sashozz",
@@ -18843,9 +17994,7 @@
     "ratio": "C37.2(4) W24.5(4) SP11.6(2) SH11(2) U8.1(1) R4.7(1) B2.9(1) D10.4(2) S89.6(2) IM27.8(5) NM72.2(5) 0.5X56.6(13) 3X16.9(6) 2X13(8) 1X11(7) 4X2.6(1)",
     "showcaseVideo": "https://youtu.be/jvqxtKUZzuQ",
     "image": "",
-    "packs": [
-      "Never Clear Pack"
-    ],
+    "packs": ["Never Clear Pack"],
     "victors": [
       {
         "name": "RMGD",
@@ -18953,9 +18102,7 @@
       "timeSeconds": 237,
       "attempts": 249
     },
-    "packs": [
-      "Full Runs by 1 Player Pack"
-    ]
+    "packs": ["Full Runs by 1 Player Pack"]
   },
   {
     "rank": 510,
@@ -19013,9 +18160,7 @@
       "timeSeconds": 1690,
       "attempts": 11452
     },
-    "tags": [
-      "2P"
-    ]
+    "tags": ["2P"]
   },
   {
     "rank": 512,
@@ -19031,9 +18176,7 @@
     "tagOverrides": {},
     "showcaseVideo": "https://youtu.be/9aaWDJFhEAk",
     "image": "",
-    "packs": [
-      "2018 Pack"
-    ],
+    "packs": ["2018 Pack"],
     "victors": [
       {
         "name": "RMGD",
@@ -19156,16 +18299,11 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "C100(0) D0.0(0) S100.0(0) IM0.0(0) NM100.0(0) 0.5X100(1)",
-    "tags": [
-      "Timings"
-    ],
+    "tags": ["Timings"],
     "tagOverrides": {},
     "showcaseVideo": "",
     "image": "",
-    "packs": [
-      "Supreme Pack",
-      "Repetitive Pack"
-    ],
+    "packs": ["Supreme Pack", "Repetitive Pack"],
     "victors": [
       {
         "name": "Anceps",
@@ -19205,9 +18343,7 @@
       "timeSeconds": 837,
       "attempts": 5380
     },
-    "tags": [
-      "2P"
-    ]
+    "tags": ["2P"]
   },
   {
     "rank": 517,
@@ -19240,9 +18376,7 @@
       "attempts": 1432
     },
     "packs": [],
-    "tags": [
-      "2P"
-    ]
+    "tags": ["2P"]
   },
   {
     "rank": 518,
@@ -19385,9 +18519,7 @@
       "Old Impossible Pack II"
     ],
     "precision": 539.4,
-    "tags": [
-      "2P"
-    ]
+    "tags": ["2P"]
   },
   {
     "rank": 523,
@@ -19454,9 +18586,7 @@
       "timeSeconds": 875,
       "attempts": 1126
     },
-    "packs": [
-      "Unnerfed Pack"
-    ],
+    "packs": ["Unnerfed Pack"],
     "precision": 286.4
   },
   {
@@ -19469,16 +18599,11 @@
     "precision": 204.4,
     "iaPerSecond": "",
     "ratio": "C59.1(47) W9.4(22) B9.2(13) R8(13) SH6.1(16) U4.4(15) SP3.8(7) D8.0(9) S92.0(9) IM0.0(0) NM100.0(0) 0.5X59.4(40) 3X18.9(35) 2X10.9(19) 4X8.3(35) 1X2.4(9)",
-    "tags": [
-      "Flow"
-    ],
+    "tags": ["Flow"],
     "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=COgfilwUVDQ",
     "image": "",
-    "packs": [
-      "Possible Pack",
-      "2018 Pack"
-    ],
+    "packs": ["Possible Pack", "2018 Pack"],
     "victors": [
       {
         "name": "Exiled_Shade",
@@ -19805,9 +18930,7 @@
       "timeSeconds": 2341,
       "attempts": 11900
     },
-    "tags": [
-      "2P"
-    ]
+    "tags": ["2P"]
   },
   {
     "rank": 534,
@@ -19903,9 +19026,7 @@
       "timeSeconds": 976,
       "attempts": 1065
     },
-    "packs": [
-      "AngelEffect Pack"
-    ]
+    "packs": ["AngelEffect Pack"]
   },
   {
     "rank": 537,
@@ -19917,10 +19038,7 @@
     "ratio": "C88.7(21) SH5.8(14) W2.5(8) B1.7(4) U1(7) SP0.2(2) D36.6(4) S63.4(3) IM0.0(0) NM100.0(0) 0.5X82.6(22) 4X7.7(15) 1X7.3(15) 3X1.3(13) 2X1(12)",
     "showcaseVideo": "https://youtu.be/xCVLSlk_d8E",
     "image": "",
-    "packs": [
-      "Full Runs by 1 Player Pack",
-      "greafer Pack"
-    ],
+    "packs": ["Full Runs by 1 Player Pack", "greafer Pack"],
     "victors": [
       {
         "name": "RMGD",
@@ -20086,9 +19204,7 @@
       "timeSeconds": 908,
       "attempts": 6950
     },
-    "packs": [
-      "Challenge Pack"
-    ]
+    "packs": ["Challenge Pack"]
   },
   {
     "rank": 543,
@@ -20217,9 +19333,7 @@
     "precision": "",
     "iaPerSecond": "",
     "ratio": "C24.5(2) SH23.3(1) R14.3(1) B14(1) W12.9(1) U6.5(1) SP4.4(1) D50.1(1) S49.9(1) IM0.0(0) NM100.0(0) 1X42.5(1) 0.5X30.2(3) 4X19.4(1) 2X4.4(1) 3X3.6(1)",
-    "tags": [
-      "2P"
-    ],
+    "tags": ["2P"],
     "tagOverrides": {},
     "showcaseVideo": "https://youtu.be/dFMpfHipN-U",
     "image": "",
@@ -20312,9 +19426,7 @@
     "ratio": "C57.2(7) SH11.1(5) R10(6) U7.7(3) W7.6(6) B6.4(2) D2.2(1) S97.8(1) IM0.0(0) NM100.0(0) 0.5X58.8(3) 3X25.5(3) 1X15.7(3)",
     "showcaseVideo": "https://www.youtube.com/watch?v=PlQZ8ccethc",
     "image": "",
-    "packs": [
-      "Never Clear Pack"
-    ],
+    "packs": ["Never Clear Pack"],
     "victors": [
       {
         "name": "kyle1saurus",
@@ -20377,9 +19489,7 @@
     "tagOverrides": {},
     "showcaseVideo": "https://www.youtube.com/watch?v=5DJKv4_COX4",
     "image": "https://levelthumbs.prevter.me/thumbnail/1244896Redacted Player #4",
-    "packs": [
-      "Mirror Portal Pack II"
-    ],
+    "packs": ["Mirror Portal Pack II"],
     "victors": [
       {
         "name": "kangerlussuaq",
@@ -20440,18 +19550,14 @@
     "precision": 367.22,
     "iaPerSecond": 4.14,
     "ratio": "C39.1(12) SH33.8(12) U10.7(5) W10.4(9) B5.9(3) D4.0(1) S96.0(1) IM0.0(0) NM100.0(0) 4X34(17) 1X33.8(5) 0.5X19.4(4) 3X8.1(13) 2X4.7(2)",
-    "tags": [
-      "Timings"
-    ],
+    "tags": ["Timings"],
     "tagOverrides": {
       "gamemode:cube": false,
       "gamemode:wave": true
     },
     "showcaseVideo": "https://www.youtube.com/watch?v=H0WIku2Yjg8",
     "image": "",
-    "packs": [
-      "Possible Pack"
-    ],
+    "packs": ["Possible Pack"],
     "victors": [
       {
         "name": "RMGD",
